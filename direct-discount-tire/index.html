@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direct Discount Tire | Tires &amp; Auto Repair in Stillwater, OK</title>
+<meta name="description" content="Tires and auto repair in Stillwater, OK. Oil changes, brakes, alignments, tire installation, batteries and more. Call (405) 533-8473.">
+<meta name="theme-color" content="#14213d">
+<style>
+  :root{
+    --ink:#14213d; --ink-2:#2b3a5c; --text:#1d2330; --muted:#4a5468;
+    --bg:#ffffff; --soft:#f3f5f9; --line:#dde2eb;
+    --accent:#e4572e; --accent-dark:#b93d18; --gold:#ffc145;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--bg);padding-bottom:72px}
+  @media (min-width:760px){body{padding-bottom:0}}
+  a{color:var(--accent-dark)}
+  img,svg{display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+  /* Header */
+  header.top{background:var(--ink);color:#fff;position:sticky;top:0;z-index:50}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.2px;font-size:1.05rem;line-height:1.1}
+  .brand small{display:block;font-weight:500;font-size:.75rem;color:#c9d2e6;letter-spacing:.3px}
+  .mark{width:38px;height:38px;flex:none}
+  nav.main ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+  nav.main a{color:#e6ebf5;text-decoration:none;font-weight:600;font-size:.95rem}
+  nav.main a:hover{color:var(--gold)}
+  .hdr-call{display:none}
+  @media (min-width:900px){nav.main ul{display:flex}.hdr-call{display:inline-flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;border:2px solid transparent;min-height:48px}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-dark)}
+  .btn-ghost{border-color:#fff;color:#fff}
+  .btn-ghost:hover{background:#fff;color:var(--ink)}
+  .btn svg{width:20px;height:20px}
+
+  /* Hero */
+  .hero{background:linear-gradient(135deg,var(--ink) 0%,var(--ink-2) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{padding-top:48px;padding-bottom:56px;position:relative;z-index:1}
+  .hero .tread{position:absolute;right:-120px;top:50%;transform:translateY(-50%);width:420px;height:420px;opacity:.12}
+  @media (min-width:760px){.hero .tread{right:-40px;width:520px;height:520px;opacity:.18}}
+  .eyebrow{display:inline-block;background:rgba(255,193,69,.15);color:var(--gold);font-weight:700;font-size:.8rem;letter-spacing:.8px;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+  .hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:16px 0 14px;max-width:16ch}
+  .hero p.lead{font-size:1.15rem;color:#d7deec;max-width:46ch;margin:0 0 26px}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .open-now{margin-top:22px;font-size:.95rem;color:#d7deec;display:flex;align-items:center;gap:8px}
+  .dot{width:10px;height:10px;border-radius:50%;background:#9aa6bd;flex:none}
+  .dot.on{background:#3ddc84}
+
+  /* Quick facts strip */
+  .facts{background:var(--soft);border-bottom:1px solid var(--line)}
+  .facts ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (min-width:760px){.facts ul{grid-template-columns:repeat(4,1fr)}}
+  .facts li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--muted)}
+  .facts strong{display:block;color:var(--ink);font-size:1rem}
+  .facts svg{width:26px;height:26px;flex:none;color:var(--accent-dark)}
+
+  section{padding:56px 0}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.15;color:var(--ink);margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 28px;max-width:60ch}
+
+  /* Services */
+  .featured{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:30px}
+  @media (min-width:560px){.featured{grid-template-columns:1fr 1fr}}
+  @media (min-width:960px){.featured{grid-template-columns:repeat(5,1fr)}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:8px}
+  .card .ic{width:44px;height:44px;border-radius:12px;background:#fdebe5;color:var(--accent-dark);display:grid;place-items:center}
+  .card .ic svg{width:24px;height:24px}
+  .card h3{margin:4px 0 0;font-size:1.08rem;color:var(--ink)}
+  .card p{margin:0;font-size:.93rem;color:var(--muted)}
+  .groups{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:760px){.groups{grid-template-columns:repeat(3,1fr)}}
+  details{background:var(--soft);border-radius:var(--radius);padding:4px 18px}
+  summary{cursor:pointer;font-weight:700;color:var(--ink);padding:14px 0;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;color:var(--accent-dark);line-height:1}
+  details[open] summary::after{content:"–"}
+  details ul{margin:0 0 16px;padding-left:18px;color:var(--muted)}
+  details li{padding:3px 0}
+  @media (min-width:760px){details{padding:4px 22px}}
+
+  /* About */
+  .about{background:var(--ink);color:#e6ebf5}
+  .about h2{color:#fff}
+  .about-grid{display:grid;gap:28px}
+  @media (min-width:860px){.about-grid{grid-template-columns:1.2fr 1fr;align-items:center}}
+  .quote{font-size:1.35rem;line-height:1.4;font-weight:700;color:#fff;border-left:4px solid var(--gold);padding-left:18px;margin:0 0 18px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .stat{background:rgba(255,255,255,.07);border-radius:var(--radius);padding:18px}
+  .stat b{display:block;font-size:1.7rem;color:var(--gold);line-height:1.1}
+  .stat span{font-size:.9rem;color:#c9d2e6}
+  .areas{margin-top:18px;color:#c9d2e6;font-size:.95rem}
+
+  /* Reviews placeholder */
+  .placeholder{border:2px dashed #b8c0d0;border-radius:var(--radius);padding:28px;text-align:center;color:var(--muted);background:var(--soft)}
+
+  /* Visit */
+  .visit-grid{display:grid;gap:18px}
+  @media (min-width:860px){.visit-grid{grid-template-columns:1fr 1fr}}
+  .panel{border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .panel h3{margin:0 0 12px;color:var(--ink)}
+  table.hours{width:100%;border-collapse:collapse}
+  .hours th,.hours td{text-align:left;padding:9px 0;border-bottom:1px solid var(--line)}
+  .hours th{font-weight:600;color:var(--ink)}
+  .hours td{text-align:right;color:var(--muted)}
+  .hours tr.today th,.hours tr.today td{color:var(--accent-dark);font-weight:700}
+  address{font-style:normal;line-height:1.8}
+  .contact-list{list-style:none;padding:0;margin:0 0 18px}
+  .contact-list li{padding:4px 0}
+  .pay{font-size:.92rem;color:var(--muted);margin-top:14px}
+  .tag{display:inline-block;background:#fff3cd;color:#6b4e00;border:1px solid #e8cf7a;font-size:.8rem;padding:1px 8px;border-radius:6px;font-weight:600}
+
+  footer{background:#0d1629;color:#aeb8cd;padding:28px 0;font-size:.9rem}
+  footer a{color:#e6ebf5}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+
+  /* Mobile sticky action bar */
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 18px rgba(20,33,61,.08)}
+  .mbar a{min-height:48px;border-radius:12px;font-weight:700;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px}
+  .mbar .call{background:var(--accent);color:#fff}
+  .mbar .dir{background:var(--ink);color:#fff}
+  .mbar svg{width:20px;height:20px}
+  @media (min-width:760px){.mbar{display:none}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Direct Discount Tire. This is not Direct Discount Tire's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=direct-discount-tire" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M12 3v5M12 16v5M3 12h5M16 12h5"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="currentColor" d="M22.7 19.3 13.6 10.2a6 6 0 0 0-7.8-7.6l3.9 3.9-2.8 2.8-4-3.9a6 6 0 0 0 7.6 7.8l9.1 9.1a1 1 0 0 0 1.4 0l1.7-1.6a1 1 0 0 0 0-1.4z"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3s-6 6.6-6 11a6 6 0 0 0 12 0c0-4.4-6-11-6-11zm0 15a3 3 0 0 1-3-3h2a1 1 0 0 0 1 1z"/></symbol>
+  <symbol id="i-brake" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M5.5 8.5a7.5 7.5 0 0 1 4-3.6"/></symbol>
+  <symbol id="i-align" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h16M4 18h16M8 3v6M16 3v6M8 15v6M16 15v6M12 9v6"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path stroke="currentColor" stroke-width="2" d="M7 4v3M15 4v3M7 13h4M9 11v4M13 13h3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Direct Discount Tire, home">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#e4572e"/><circle cx="20" cy="20" r="11" fill="#14213d"/><circle cx="20" cy="20" r="4" fill="#ffc145"/></svg>
+      <span>Direct Discount Tire<small>Tires &amp; Auto Repair · Stillwater, OK</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Hours &amp; Location</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary hdr-call" href="tel:+14055338473"><svg aria-hidden="true"><use href="#i-phone"/></svg>(405) 533-8473</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <svg class="tread" viewBox="0 0 200 200" aria-hidden="true">
+      <circle cx="100" cy="100" r="92" fill="none" stroke="#fff" stroke-width="16" stroke-dasharray="14 8"/>
+      <circle cx="100" cy="100" r="62" fill="none" stroke="#fff" stroke-width="6"/>
+      <circle cx="100" cy="100" r="22" fill="#fff"/>
+    </svg>
+    <div class="wrap">
+      <span class="eyebrow">Stillwater, OK · Founded 1978</span>
+      <h1 id="hero-h">Tires and auto repair in Stillwater, OK.</h1>
+      <p class="lead">A full service tire and automotive repair facility for cars, trucks, mini-vans and SUVs. All makes and models, foreign and domestic.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:+14055338473"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (405) 533-8473</a>
+        <a class="btn btn-ghost" href="#services">See our services</a>
+      </div>
+      <p class="open-now" id="open-now" aria-live="polite"><span class="dot" aria-hidden="true"></span><span>Mon–Fri 7:30 AM–6:00 PM · Sat 8:00 AM–3:00 PM</span></p>
+    </div>
+  </section>
+
+  <div class="facts">
+    <div class="wrap">
+      <ul>
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg><span><strong>601 S Main St</strong>Stillwater, OK 74074</span></li>
+        <li><svg aria-hidden="true"><use href="#i-clock"/></svg><span><strong>Open 6 days</strong>Closed Sundays</span></li>
+        <li><svg aria-hidden="true"><use href="#i-tire"/></svg><span><strong>Over 10,000 tires</strong>in stock at all times</span></li>
+        <li><svg aria-hidden="true"><use href="#i-shield"/></svg><span><strong>30 day tire guarantee</strong>on new tires</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h">What we do</h2>
+      <p class="sub">From a quick oil change to engine diagnostics, here's how we keep Stillwater drivers on the road.</p>
+
+      <div class="featured">
+        <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-oil"/></svg></div><h3>Oil Changes</h3><p>Routine oil service to keep your engine running clean.</p></article>
+        <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-brake"/></svg></div><h3>Brake Repair</h3><p>Inspection and repair when your brakes squeal, grind or feel soft.</p></article>
+        <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-align"/></svg></div><h3>Wheel Alignment</h3><p>Four wheel computerized alignments.</p></article>
+        <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-tire"/></svg></div><h3>Tire Installation</h3><p>Each new set of tires is computerized spin balanced and mounted.</p></article>
+        <article class="card"><div class="ic"><svg aria-hidden="true"><use href="#i-battery"/></svg></div><h3>Batteries</h3><p>Battery testing and replacement.</p></article>
+      </div>
+
+      <div class="groups">
+        <details open>
+          <summary>Tires &amp; wheels</summary>
+          <ul>
+            <li>Tire Installation</li><li>Tire Balancing</li><li>Tire Rotation</li><li>Tire Repair</li>
+            <li>Wheel Alignments</li><li>TPMS Service</li><li>Nitrogen</li><li>Commercial &amp; forklift tires</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Repair &amp; diagnostics</summary>
+          <ul>
+            <li>Engine Repair and Diagnostics</li><li>Brake Repair</li><li>Suspension Repair</li><li>Driveline Repair</li>
+            <li>Cooling System Repair</li><li>Radiators</li><li>Fuel System Service</li><li>Lift Kits</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Maintenance</summary>
+          <ul>
+            <li>Oil Changes</li><li>Preventative Maintenance</li><li>Tune Up</li><li>Batteries</li>
+            <li>Belts and Hoses</li><li>Air Filters</li><li>Windshield Wiper Blades</li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="wrap about-grid">
+      <div>
+        <h2 id="about-h">Customer service isn't a thing of the past</h2>
+        <p class="quote">"Our mission is to prove that customer service really isn't a thing of the past."</p>
+        <p>Direct Discount Tire was founded in 1978 by Garth Williams in Stillwater, OK. Every business claims to be the best. At Direct Discount Tire, we'd rather let our work and loyal customers speak for us.</p>
+        <p class="areas">Proudly serving Stillwater, Perkins, Perry, Pawnee and Glencoe.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1978</b><span>Founded in Stillwater</span></div>
+        <div class="stat"><b>40+ yrs</b><span>Serving our communities</span></div>
+        <div class="stat"><b>100+ yrs</b><span>Combined technician experience</span></div>
+        <div class="stat"><b>10,000+</b><span>Tires in stock</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">What customers say</h2>
+      <div class="placeholder">
+        <p><strong>[Your reviews here]</strong></p>
+        <p>Placeholder: we'll add your real customer reviews here, with permission, in your customers' own words.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-h" style="background:var(--soft)">
+    <div class="wrap">
+      <h2 id="visit-h">Hours &amp; location</h2>
+      <p class="sub">Stop by the shop on South Main, or call ahead and we'll be ready for you.</p>
+      <div class="visit-grid">
+        <div class="panel" style="background:#fff">
+          <h3>Store hours</h3>
+          <table class="hours" aria-label="Store hours">
+            <tbody>
+              <tr data-d="1"><th scope="row">Monday</th><td>7:30 AM – 6:00 PM</td></tr>
+              <tr data-d="2"><th scope="row">Tuesday</th><td>7:30 AM – 6:00 PM</td></tr>
+              <tr data-d="3"><th scope="row">Wednesday</th><td>7:30 AM – 6:00 PM</td></tr>
+              <tr data-d="4"><th scope="row">Thursday</th><td>7:30 AM – 6:00 PM</td></tr>
+              <tr data-d="5"><th scope="row">Friday</th><td>7:30 AM – 6:00 PM</td></tr>
+              <tr data-d="6"><th scope="row">Saturday</th><td>8:00 AM – 3:00 PM</td></tr>
+              <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="panel" style="background:#fff">
+          <h3>Contact</h3>
+          <address>
+            <strong>Direct Discount Tire</strong><br>
+            601 S Main St<br>
+            Stillwater, OK 74074
+          </address>
+          <ul class="contact-list">
+            <li>Phone: <a href="tel:+14055338473">(405) 533-8473</a></li>
+            <li>Fax: 405-533-8476</li>
+            <li>Email: <span class="tag">[Your email here]</span></li>
+          </ul>
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=601+S+Main+St+Stillwater+OK+74074" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Get directions</a>
+          <p class="pay">We accept cash, check, Visa, Mastercard, Discover and American Express.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Direct Discount Tire · 601 S Main St, Stillwater, OK 74074</span>
+    <span>Sample homepage concept, not the official site.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a class="call" href="tel:+14055338473"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call now</a>
+  <a class="dir" href="https://www.google.com/maps/search/?api=1&amp;query=601+S+Main+St+Stillwater+OK+74074" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-pin"/></svg>Directions</a>
+</nav>
+
+<script>
+(function(){
+  // Shop hours in Stillwater (America/Chicago). Minutes from midnight; null = closed.
+  var H={0:null,1:[450,1080],2:[450,1080],3:[450,1080],4:[450,1080],5:[450,1080],6:[480,900]};
+  try{
+    var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+    var g=function(t){for(var i=0;i<p.length;i++)if(p[i].type===t)return p[i].value};
+    var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));
+    var m=(+g('hour'))*60+(+g('minute'));
+    var row=document.querySelector('tr[data-d="'+d+'"]'); if(row) row.className='today';
+    var h=H[d], open=h&&m>=h[0]&&m<h[1];
+    var el=document.getElementById('open-now');
+    el.querySelector('.dot').className='dot'+(open?' on':'');
+    el.lastElementChild.textContent=open?'Open now · until '+(d===6?'3:00 PM':'6:00 PM')+' today':'Closed now · Mon–Fri 7:30 AM–6:00 PM · Sat 8:00 AM–3:00 PM';
+  }catch(e){}
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
