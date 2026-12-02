@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eastside Automotive Garage | Auto Repair in Stillwater, OK</title>
+<meta name="description" content="Eastside Automotive Garage in Stillwater, Oklahoma. Locally owned and operated: front end, diesel, fleet, brakes, A/C, transmission and more. Call (405) 780-0311.">
+<meta name="theme-color" content="#14213d">
+<style>
+:root{
+  --navy:#14213d; --navy-2:#1d2e52; --orange:#f28c18; --orange-dk:#b85f00;
+  --ink:#1b1f27; --muted:#4a5363; --bg:#ffffff; --soft:#f3f5f8; --line:#dde2ea;
+  --ph-bg:#fff4d6; --ph-ink:#6b4b00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);padding-bottom:72px}
+@media (min-width:760px){body{padding-bottom:0}}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+
+/* sample notice */
+.notice{background:#0b1428;color:#dfe6f3;font-size:.85rem;text-align:center;padding:8px 16px}
+.notice a{color:#ffc477;font-weight:600}
+
+/* header */
+header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em;line-height:1.1}
+.brand small{display:block;font-weight:500;font-size:.75rem;color:#b9c4d8;letter-spacing:.08em;text-transform:uppercase}
+.mark{width:40px;height:40px;border-radius:8px;background:var(--orange);display:grid;place-items:center;flex:none}
+nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+nav a{text-decoration:none;color:#dfe6f3;font-weight:600}
+nav a:hover{color:#fff}
+@media (min-width:860px){nav ul{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 20px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent;min-height:48px}
+.btn-call{background:var(--orange);color:#1b1200}
+.btn-call:hover{background:#ffa53d}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.hdr-call{display:none}
+@media (min-width:600px){.hdr-call{display:inline-flex}}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 60%,#27406e 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;bottom:-120px;width:360px;height:360px;border-radius:50%;border:40px solid rgba(242,140,24,.18)}
+.hero .wrap{padding-top:56px;padding-bottom:64px;position:relative;z-index:1}
+.tag{display:inline-block;background:rgba(242,140,24,.15);color:#ffc477;border:1px solid rgba(242,140,24,.5);padding:4px 12px;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.1;margin:16px 0 12px;max-width:16ch}
+.hero p.lead{font-size:1.15rem;color:#d4dcea;max-width:52ch;margin:0 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.quick{display:flex;flex-wrap:wrap;gap:10px 24px;margin:28px 0 0;padding:0;list-style:none;color:#d4dcea;font-size:.95rem}
+.quick li{display:flex;align-items:center;gap:8px}
+.quick svg{flex:none}
+
+/* sections */
+section{padding:56px 0}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.2;margin:0 0 8px;color:var(--navy)}
+.sub{color:var(--muted);margin:0 0 28px;max-width:60ch}
+.alt{background:var(--soft)}
+
+.grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:560px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;gap:14px;align-items:flex-start}
+.ico{width:44px;height:44px;border-radius:10px;background:var(--navy);display:grid;place-items:center;flex:none}
+.card h3{margin:0 0 4px;font-size:1.1rem;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+
+.fleet{background:var(--navy);color:#fff;border-radius:16px;padding:32px;display:grid;gap:20px;align-items:center}
+@media (min-width:760px){.fleet{grid-template-columns:1.6fr 1fr}}
+.fleet h2{color:#fff}
+.fleet p{color:#d4dcea;margin:0}
+
+.two{display:grid;gap:24px}
+@media (min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px}
+.panel h3{margin:0 0 12px;color:var(--navy)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:8px 0;border-bottom:1px solid var(--line)}
+th{font-weight:600}
+td{text-align:right;color:var(--muted)}
+.today th,.today td{color:var(--orange-dk);font-weight:700}
+address{font-style:normal;font-size:1.05rem;margin-bottom:16px}
+.big-phone{display:block;font-size:1.6rem;font-weight:800;color:var(--navy);text-decoration:none;margin:4px 0 16px}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+.btn-outline{border-color:var(--navy);color:var(--navy)}
+.stack{display:flex;flex-wrap:wrap;gap:10px}
+
+.ph{background:var(--ph-bg);color:var(--ph-ink);border:2px dashed #d9a400;border-radius:12px;padding:24px;text-align:center;font-weight:600}
+.note{font-size:.85rem;color:var(--muted);margin-top:10px}
+mark.p{background:var(--ph-bg);color:var(--ph-ink);padding:0 4px;border-radius:3px;font-size:.85em}
+
+footer{background:#0b1428;color:#b9c4d8;padding:32px 0;font-size:.9rem}
+footer a{color:#fff}
+footer .wrap{display:grid;gap:8px}
+
+/* mobile sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -2px 10px rgba(0,0,0,.25)}
+.callbar .btn{padding:10px}
+@media (min-width:760px){.callbar{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Eastside Automotive Garage. This is not Eastside Automotive Garage's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=eastside-automotive-garage" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="notice" role="note">
+  Free sample homepage made for Eastside Automotive Garage. Not their official site.
+  <a href="#make-it-yours">Like it? Make it yours</a>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Eastside Automotive Garage, home">
+      <span class="mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#14213d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.5-.6-.6-2.5z"/></svg>
+      </span>
+      <span>EASTSIDE AUTOMOTIVE<small>Garage &middot; Stillwater, OK</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#fleet">Fleet &amp; Diesel</a></li>
+        <li><a href="#visit">Hours &amp; Location</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call hdr-call" href="tel:+14057800311">Call (405) 780-0311</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <span class="tag">Locally owned &amp; operated</span>
+      <h1>Auto repair on the east side of Stillwater</h1>
+      <p class="lead">Front end, diesel, fleet &amp; more. From routine maintenance to brakes, A/C and transmission work, call us and tell us what your vehicle is doing.</p>
+      <div class="cta">
+        <a class="btn btn-call" href="tel:+14057800311">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call (405) 780-0311
+        </a>
+        <a class="btn btn-ghost" href="#services">See our services</a>
+      </div>
+      <ul class="quick">
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon&ndash;Fri 7:00 AM &ndash; 6:00 PM</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> 4004 E 6th Ave, Stillwater</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h">What we work on</h2>
+      <p class="sub">Not sure what's wrong? Give us a call and describe the problem. We'll tell you whether it's something we can help with.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span>
+          <div><h3>Front end</h3><p>Steering and suspension work to keep your vehicle tracking straight and riding right.</p></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2"><rect x="3" y="7" width="13" height="10" rx="1"/><path d="M16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg></span>
+          <div><h3>Diesel</h3><p>Service and repair for diesel trucks and vehicles.</p></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>
+          <div><h3>Brakes</h3><p>Squealing, grinding or a soft pedal? Have your brakes checked and repaired.</p></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg></span>
+          <div><h3>Air conditioning</h3><p>A/C repair for those Oklahoma summers.</p></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M6 8.5v7M18 8.5V12H6"/></svg></span>
+          <div><h3>Transmission</h3><p>Transmission repair when shifting doesn't feel right.</p></div>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f28c18" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8 6.2 21l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.5-.6-.6-2.5z"/></svg></span>
+          <div><h3>Maintenance &amp; repairs</h3><p>Routine maintenance and general auto repair, plus small engine repair.</p></div>
+        </article>
+      </div>
+      <p class="note"><mark class="p">Placeholder</mark> Service list is based on public directory listings. Please confirm or edit the services and descriptions.</p>
+    </div>
+  </section>
+
+  <section id="fleet" class="alt" aria-labelledby="fleet-h">
+    <div class="wrap">
+      <div class="fleet">
+        <div>
+          <h2 id="fleet-h">Running a fleet?</h2>
+          <p>We work on fleet vehicles too. Call to talk about keeping your work trucks and company vehicles on the road.</p>
+        </div>
+        <div class="stack"><a class="btn btn-call" href="tel:+14057800311">Call about fleet service</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">What customers say</h2>
+      <div class="ph">[Your reviews here] Real customer reviews, added with your permission.</div>
+    </div>
+  </section>
+
+  <section id="visit" class="alt" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Hours &amp; location</h2>
+      <p class="sub">On East 6th Avenue in Stillwater, Oklahoma.</p>
+      <div class="two">
+        <div class="panel">
+          <h3>Shop hours</h3>
+          <table aria-label="Shop hours">
+            <tbody id="hours">
+              <tr data-d="1"><th scope="row">Monday</th><td>7:00 AM &ndash; 6:00 PM</td></tr>
+              <tr data-d="2"><th scope="row">Tuesday</th><td>7:00 AM &ndash; 6:00 PM</td></tr>
+              <tr data-d="3"><th scope="row">Wednesday</th><td>7:00 AM &ndash; 6:00 PM</td></tr>
+              <tr data-d="4"><th scope="row">Thursday</th><td>7:00 AM &ndash; 6:00 PM</td></tr>
+              <tr data-d="5"><th scope="row">Friday</th><td>7:00 AM &ndash; 6:00 PM</td></tr>
+              <tr data-d="6"><th scope="row">Saturday</th><td>Closed</td></tr>
+              <tr data-d="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+          <p class="note"><mark class="p">Placeholder</mark> Hours taken from online directory listings. Please confirm.</p>
+        </div>
+        <div class="panel">
+          <h3>Find us</h3>
+          <address>Eastside Automotive Garage<br>4004 E 6th Ave<br>Stillwater, OK 74074</address>
+          <a class="big-phone" href="tel:+14057800311">(405) 780-0311</a>
+          <div class="stack">
+            <a class="btn btn-navy" href="tel:+14057800311">Call now</a>
+            <a class="btn btn-outline" href="https://maps.google.com/?q=4004+E+6th+Ave,+Stillwater,+OK+74074" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="make-it-yours" aria-labelledby="mine-h">
+    <div class="wrap">
+      <div class="panel">
+        <h2 id="mine-h">About this sample</h2>
+        <p>This is a free, no-obligation sample homepage made for Eastside Automotive Garage by Ashton Haynes, a web developer. If you like it, it can become your real website on your own web address, from $750.</p>
+        <div class="stack"><a class="btn btn-navy" href="{{GET_STARTED_URL}}">Get started</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:#fff">Eastside Automotive Garage</strong>
+    <span>4004 E 6th Ave, Stillwater, OK 74074 &middot; <a href="tel:+14057800311">(405) 780-0311</a></span>
+    <span>Locally owned &amp; operated in Stillwater, Oklahoma.</span>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+14057800311">Call now</a>
+  <a class="btn btn-ghost" href="https://maps.google.com/?q=4004+E+6th+Ave,+Stillwater,+OK+74074" rel="noopener">Directions</a>
+</div>
+
+<script>
+// Highlight today's hours (Stillwater is US Central time).
+try{
+  var d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Chicago"})).getDay();
+  var r=document.querySelector('#hours tr[data-d="'+d+'"]');
+  if(r){r.className="today";r.querySelector("th").insertAdjacentHTML("beforeend"," (today)");}
+}catch(e){}
+</script>
+</body>
+</html>
