@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foulks Performance and Automotive | Stillwater, Oklahoma</title>
+<meta name="description" content="Engine builds, drag racing support, EFI and dyno tuning, transmission service and diesel truck repair in Stillwater, Oklahoma. Call or text Tony at (405) 714-8364.">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    --bg:#111315; --panel:#1a1d20; --panel-2:#22262a; --line:#2f3439;
+    --text:#f2f2f0; --muted:#b9bdc1; --accent:#ff6a13; --accent-ink:#1a0e05;
+    --max:1120px; --r:10px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    padding-bottom:72px}
+  @media (min-width:760px){body{padding-bottom:0}}
+  a{color:var(--accent)}
+  h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem)}
+  p{margin:0 0 1em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-ink);padding:8px 12px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  .sample{background:#2a2410;color:#ffe9a8;font-size:.85rem;text-align:center;padding:6px 16px}
+
+  header{position:sticky;top:0;z-index:50;background:rgba(17,19,21,.96);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:800;line-height:1.1}
+  .brand small{display:block;font-weight:500;color:var(--muted);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase}
+  .mark{width:38px;height:38px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:var(--accent-ink);font-weight:900;font-size:1.2rem;flex:none}
+  nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+  nav a{color:var(--text);text-decoration:none;font-weight:600}
+  nav a:hover{color:var(--accent)}
+  @media (min-width:900px){nav ul{display:flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 20px;border-radius:var(--r);
+    font-weight:800;text-decoration:none;border:2px solid var(--accent);transition:background .15s,color .15s}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-solid{background:var(--accent);color:var(--accent-ink)}
+  .btn-solid:hover{background:#ff8540}
+  .btn-ghost{color:var(--text);background:transparent}
+  .btn-ghost:hover{background:var(--accent);color:var(--accent-ink)}
+  .hdr-call{display:none}
+  @media (min-width:760px){.hdr-call{display:inline-flex}}
+
+  .hero{position:relative;overflow:hidden;padding:56px 0 64px;
+    background:
+      repeating-linear-gradient(135deg,transparent 0 22px,rgba(255,255,255,.025) 22px 44px),
+      radial-gradient(ellipse at 85% 10%,rgba(255,106,19,.22),transparent 55%),
+      var(--bg)}
+  .hero .stripe{position:absolute;right:-60px;bottom:-40px;width:340px;height:110px;background:var(--accent);transform:skewX(-24deg);opacity:.9}
+  .hero .stripe::after{content:"";position:absolute;left:-60px;top:0;width:30px;height:100%;background:var(--accent);opacity:.55}
+  @media (max-width:600px){.hero .stripe{width:200px;height:60px}}
+  .eyebrow{display:inline-block;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;margin-bottom:12px}
+  .hero h1{font-size:clamp(2.1rem,7vw,3.8rem);max-width:15ch;position:relative}
+  .hero .lead{font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:44ch;position:relative}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;position:relative}
+  .avail{display:flex;align-items:center;gap:10px;margin-top:22px;color:var(--muted);font-size:.95rem;position:relative}
+  .dot{width:10px;height:10px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.18);flex:none}
+
+  section{padding:64px 0}
+  .alt{background:var(--panel)}
+  .intro{max-width:60ch;color:var(--muted)}
+
+  .grid{display:grid;gap:16px;grid-template-columns:1fr}
+  @media (min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:960px){.grid{grid-template-columns:repeat(4,1fr)}}
+  .card{background:var(--panel-2);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column}
+  .alt .card{background:var(--bg)}
+  .card .ico{width:44px;height:44px;border-radius:8px;background:rgba(255,106,19,.14);color:var(--accent);display:grid;place-items:center;margin-bottom:14px}
+  .card .ico svg{width:24px;height:24px}
+  .card h3{font-size:1.1rem}
+  .card p{color:var(--muted);font-size:.95rem;margin:0}
+
+  .split{display:grid;gap:32px;align-items:start}
+  @media (min-width:860px){.split{grid-template-columns:1.2fr 1fr}}
+  .ticks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start}
+  .ticks svg{width:22px;height:22px;color:var(--accent);flex:none;margin-top:2px}
+  .tony{background:var(--panel-2);border-left:4px solid var(--accent);border-radius:var(--r);padding:24px}
+  .tony blockquote{margin:0;font-size:1.2rem;font-weight:700;line-height:1.4}
+
+  .steps{counter-reset:s;display:grid;gap:16px;grid-template-columns:1fr;list-style:none;padding:0;margin:0}
+  @media (min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .steps li{background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:22px;position:relative}
+  .steps li::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;margin-bottom:12px}
+  .steps h3{font-size:1.05rem}
+  .steps p{color:var(--muted);margin:0;font-size:.95rem}
+
+  .placeholder{border:2px dashed #6b6f73;border-radius:var(--r);padding:28px;text-align:center;color:var(--muted)}
+
+  .towns{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:16px 0 0}
+  .towns li{background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.95rem}
+  .towns li:first-child{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:800}
+
+  .contact{background:var(--accent);color:var(--accent-ink)}
+  .contact h2{color:var(--accent-ink)}
+  .contact p{color:#2b1606}
+  .contact .btn-solid{background:var(--accent-ink);color:#fff;border-color:var(--accent-ink)}
+  .contact .btn-solid:hover{background:#000}
+  .contact .btn-ghost{color:var(--accent-ink);border-color:var(--accent-ink)}
+  .contact .btn-ghost:hover{background:var(--accent-ink);color:#fff}
+  .phone-big{font-size:clamp(2rem,8vw,3.4rem);font-weight:900;color:var(--accent-ink);text-decoration:none;display:inline-block;margin:4px 0 12px}
+  .contact a.plain{color:var(--accent-ink);font-weight:700}
+
+  footer{padding:32px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+  footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+
+  .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px;background:rgba(17,19,21,.97);border-top:1px solid var(--line)}
+  .mobile-bar .btn{min-height:52px}
+  @media (min-width:760px){.mobile-bar{display:none}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Foulks Performance and Automotive. This is not Foulks Performance and Automotive's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=foulks-performance-and-automotive" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="sample">Sample homepage design prepared for Foulks Performance and Automotive. This is not the official website.</p>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Foulks Performance and Automotive, home">
+      <span class="mark" aria-hidden="true">F</span>
+      <span>Foulks Performance<small>&amp; Automotive</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-solid hdr-call" href="tel:+14057148364">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      (405) 714-8364
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="stripe" aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow">Stillwater, Oklahoma performance shop</span>
+      <h1 id="hero-h">Built for drag racing pressure and real-world reliability.</h1>
+      <p class="lead">Engine builds, EFI and dyno tuning, transmissions and diesel truck repair. No runaround, just honest work that holds up.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="tel:+14057148364">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call Tony
+        </a>
+        <a class="btn btn-ghost" href="sms:+14057148364">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2z"/></svg>
+          Text for a free estimate
+        </a>
+      </div>
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Call or text Tony any time, 24/7.</p>
+    </div>
+  </section>
+
+  <section id="services" class="alt" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h">What we work on</h2>
+      <p class="intro">From a weekend street car to a dedicated drag build to the diesel truck you depend on for work.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="7" width="13" height="10" rx="1"/><path d="M17 10h3v4h-3M7 7V4h6v3M2 10v4"/></svg></div>
+          <h3>Engine builds &amp; rebuilds</h3>
+          <p>Small-block and big-block builds, rebuilds and engine swaps, done for power you can actually use.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 21V4M5 4h12l-2 4 2 4H5"/></svg></div>
+          <h3>Drag racing support</h3>
+          <p>Setup, tuning and track-day prep for cars that need to perform when the light turns green.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 14l3-4 3 2 4-5M8 21h8"/></svg></div>
+          <h3>EFI tuning</h3>
+          <p>Electronic fuel injection setup and tuning so your engine starts, idles and pulls the way it should.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 18a8 8 0 1 1 16 0"/><path d="M12 18l4-6"/></svg></div>
+          <h3>Dyno tuning</h3>
+          <p>Measured tuning to dial in power and drivability with numbers, not guesswork.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div>
+          <h3>Transmission service</h3>
+          <p>Service and repair for common automatic and performance transmissions.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16V8h11v8M13 11h4l3 3v2h-7"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+          <h3>Diesel truck repair</h3>
+          <p>Repair and performance work on the diesel pickups that haul, tow and work every day.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <h3>Wiring, swaps &amp; electrical</h3>
+          <p>Harness work, swap wiring and tracking down the electrical gremlins other shops give up on.</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg></div>
+          <h3>Performance diagnostics</h3>
+          <p>Finding out why it's down on power, running rough or just not right, before parts get thrown at it.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap split">
+      <div>
+        <h2 id="about-h">Small shop attention with serious performance knowledge.</h2>
+        <p class="intro">This is not a drop-your-keys-and-hope-for-the-best shop. Foulks Performance is owner-operated, so the person who talks through your build is the person who does the work.</p>
+        <ul class="ticks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Owner-operated by Tony Foulks</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Free estimates: call or text to get started</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Street, strip and work trucks</span></li>
+        </ul>
+      </div>
+      <aside class="tony" aria-label="From the shop">
+        <blockquote>“You are dealing with Tony, not getting lost in a chain-shop handoff.”</blockquote>
+      </aside>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">How it works</h2>
+      <ol class="steps">
+        <li><h3>Call or text Tony</h3><p>Tell him what you drive and what's going on, or what you want it to do.</p></li>
+        <li><h3>Get a free estimate</h3><p>Talk through options and what it'll take before any work starts.</p></li>
+        <li><h3>Get it done right</h3><p>Honest work that holds up on the street, at the track or on the job.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">What customers say</h2>
+      <div class="placeholder">[Your reviews here: real customer reviews, quoted exactly as posted, with the customer's permission]</div>
+    </div>
+  </section>
+
+  <section id="area" class="alt" aria-labelledby="area-h">
+    <div class="wrap">
+      <h2 id="area-h">Serving Stillwater and nearby towns</h2>
+      <p class="intro">Based in the Stillwater, Oklahoma area and working with customers across north-central Oklahoma.</p>
+      <ul class="towns">
+        <li>Stillwater</li><li>Perry</li><li>Cushing</li><li>Ponca City</li><li>Perkins</li>
+        <li>Glencoe</li><li>Yale</li><li>Pawnee</li><li>Guthrie</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h">Ready to talk about your build?</h2>
+      <p>Call or text Tony any time, 24/7.</p>
+      <a class="phone-big" href="tel:+14057148364">(405) 714-8364</a>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="tel:+14057148364">Call now</a>
+        <a class="btn btn-ghost" href="sms:+14057148364">Send a text</a>
+      </div>
+      <p style="margin-top:20px">Prefer email? <a class="plain" href="mailto:tony.foulks@yahoo.com">tony.foulks@yahoo.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span>© 2026 Foulks Performance and Automotive · Stillwater, Oklahoma</span>
+    <span>Sample design. Not the official website.</span>
+  </div>
+</footer>
+
+<div class="mobile-bar" role="navigation" aria-label="Quick contact">
+  <a class="btn btn-solid" href="tel:+14057148364">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-ghost" href="sms:+14057148364">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H8l-5 4V5a2 2 0 0 1 1-2z"/></svg>
+    Text
+  </a>
+</div>
+</body>
+</html>
