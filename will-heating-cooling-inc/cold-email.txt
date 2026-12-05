@@ -1,0 +1,11 @@
+Subject: A sample homepage for Will Heating & Cooling
+
+Hi,
+
+My name is Ashton Haynes. I'm a web developer in Manassas Park, Virginia, who works with small businesses across the US, with a background in IT security (B.A.S. in Information Management, Security & Network Assurance (IT forensics), Palm Beach State College).
+
+I noticed your website address is a subdomain on an equipment manufacturer's dealer program, which makes it harder for customers to remember and share.
+
+I put together a free sample homepage for Will Heating & Cooling: heating and cooling for homes and businesses up front, a tap-to-call button for phones, and room for your own story. You can see it here: {{PREVIEW_URL}}. No obligation.
+
+Would you be open to a quick call about it?
