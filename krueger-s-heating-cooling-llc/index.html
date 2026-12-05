@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krueger's Heating &amp; Cooling LLC | HVAC in Wausau, WI</title>
+<meta name="description" content="Krueger's Heating &amp; Cooling LLC: residential heating and air conditioning service in the Wausau, Wisconsin area. Call (715) 581-4855.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --navy:#12324f;--navy-2:#0b2238;--red:#c0392b;--red-d:#9e2c20;--sky:#e8f1f8;
+  --ink:#1c2430;--muted:#4a5666;--line:#d8e0e8;--bg:#ffffff;--warm:#fdf3ef;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:1.0625rem}
+a{color:var(--navy)}
+img,svg{display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid #f5b041;outline-offset:2px}
+
+/* sample notice */
+.sample{background:#fff7d6;color:#4d3b00;font-size:.875rem;text-align:center;padding:8px 16px;border-bottom:1px solid #ecd98a}
+.sample a{color:#4d3b00;font-weight:600}
+
+/* header */
+header.site{background:var(--navy-2);color:#fff;position:sticky;top:0;z-index:50}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.2px;line-height:1.15}
+.brand small{display:block;font-weight:500;font-size:.75rem;opacity:.8;letter-spacing:.5px;text-transform:uppercase}
+.mark{width:38px;height:38px;flex:none}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:22px}
+nav.main a{color:#dbe7f2;text-decoration:none;font-size:.95rem}
+nav.main a:hover{color:#fff;text-decoration:underline}
+.call-btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:8px;white-space:nowrap}
+.call-btn:hover{background:var(--red-d)}
+.call-btn svg{width:18px;height:18px}
+@media (max-width:820px){nav.main{display:none}}
+@media (max-width:420px){.call-btn .lbl{display:none}.brand small{display:none}}
+
+/* hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(192,57,43,.35),rgba(192,57,43,0) 70%)}
+.hero .wrap{position:relative;z-index:1;padding-top:64px;padding-bottom:72px;display:grid;gap:40px;grid-template-columns:1.3fr 1fr;align-items:center}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:999px;font-size:.85rem;letter-spacing:.3px}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.1;margin:16px 0 14px}
+.hero p.lead{font-size:1.15rem;color:#d6e3ef;max-width:34em;margin:0 0 28px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;font-size:1.05rem}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-ghost{border:2px solid rgba(255,255,255,.7);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:20px;height:20px}
+.hero-card{background:#fff;color:var(--ink);border-radius:16px;padding:26px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+.hero-card h2{margin:0 0 6px;font-size:1.2rem}
+.hero-card .num{font-size:1.7rem;font-weight:800;color:var(--navy);text-decoration:none;display:block;margin:4px 0 14px}
+.hero-card ul{margin:0;padding:0;list-style:none;font-size:.97rem;color:var(--muted)}
+.hero-card li{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.hero-card li svg{width:20px;height:20px;flex:none;color:var(--red);margin-top:3px}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:52px}}
+
+/* split temp strip */
+.strip{display:grid;grid-template-columns:1fr 1fr}
+.strip div{padding:14px 20px;font-weight:700;text-align:center;color:#fff;font-size:.98rem}
+.strip .warm{background:var(--red)}
+.strip .cool{background:#1f6fa8}
+
+section{padding:72px 0}
+.sec-head{max-width:640px;margin:0 0 36px}
+.sec-head h2{font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.2;margin:0 0 10px;color:var(--navy-2)}
+.sec-head p{margin:0;color:var(--muted)}
+
+/* services */
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{border:1px solid var(--line);border-radius:14px;padding:24px;background:#fff}
+.card .ic{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;margin-bottom:14px}
+.card .ic svg{width:28px;height:28px}
+.ic.heat{background:var(--warm);color:var(--red)}
+.ic.cool{background:var(--sky);color:#1f6fa8}
+.card h3{margin:0 0 6px;font-size:1.15rem;color:var(--navy-2)}
+.card p{margin:0;color:var(--muted);font-size:.98rem}
+.ph{display:inline-block;background:#fff2b8;color:#4d3b00;border:1px dashed #c9a400;border-radius:6px;padding:1px 8px;font-size:.85rem;font-weight:600}
+.note{margin-top:18px;font-size:.9rem;color:var(--muted)}
+
+/* why */
+.alt{background:#f5f8fb}
+.why{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.why div h3{margin:10px 0 6px;font-size:1.08rem;color:var(--navy-2)}
+.why div p{margin:0;color:var(--muted);font-size:.98rem}
+.why svg{width:36px;height:36px;color:var(--navy)}
+
+/* reviews placeholder */
+.ph-box{border:2px dashed #c9a400;background:#fffbea;border-radius:14px;padding:32px;text-align:center;color:#4d3b00}
+.ph-box strong{display:block;font-size:1.15rem;margin-bottom:6px}
+
+/* contact */
+.contact{display:grid;gap:28px;grid-template-columns:1fr 1fr}
+.info dl{margin:0}
+.info dt{font-weight:700;color:var(--navy-2);margin-top:16px}
+.info dd{margin:2px 0 0;color:var(--muted)}
+.info dd a{font-weight:600}
+.cta-panel{background:var(--navy-2);color:#fff;border-radius:16px;padding:32px}
+.cta-panel h3{margin:0 0 8px;font-size:1.4rem}
+.cta-panel p{color:#cddbe8;margin:0 0 20px}
+.cta-panel .btn{width:100%;margin-bottom:12px}
+@media (max-width:820px){.contact{grid-template-columns:1fr}}
+
+footer{background:var(--navy-2);color:#b9c9d8;font-size:.9rem;padding:28px 0 96px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:#fff}
+
+/* mobile sticky call bar */
+.mobile-call{display:none}
+@media (max-width:640px){
+  .mobile-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:0;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+  .mobile-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 8px;font-weight:700;text-decoration:none;color:#fff}
+  .mobile-call a svg{width:20px;height:20px}
+  .mobile-call .c1{background:var(--red)}
+  .mobile-call .c2{background:var(--navy)}
+  section{padding:52px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Krueger's Heating &amp; Cooling LLC. This is not Krueger's Heating &amp; Cooling LLC's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=krueger-s-heating-cooling-llc" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample" role="note">
+  This is a free sample homepage made for Krueger's Heating &amp; Cooling LLC. It is not their official website.
+  <a href="#get-started">Like it? Here's how to make it yours.</a>
+</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Krueger's Heating and Cooling, home">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="9" fill="#c0392b"/>
+        <path d="M20 7c4 5 7 8.5 7 13a7 7 0 0 1-14 0c0-3 1.5-5 3-6.5.3 2.5 1.5 4 3 4.5-1-4 .2-7.6 1-11z" fill="#fff"/>
+        <path d="M20 23v10M15.7 25.5l8.6 5M24.3 25.5l-8.6 5" stroke="#9fd0f2" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>Krueger's Heating &amp; Cooling<small>Wausau, Wisconsin</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Krueger's</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="call-btn" href="tel:+17155814855">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span class="lbl">(715) 581-4855</span><span class="sr-only" style="position:absolute;left:-9999px">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Residential HVAC · Wausau area</span>
+        <h1>Warm through Wisconsin winters. Cool when summer hits.</h1>
+        <p class="lead">Krueger's Heating &amp; Cooling LLC handles home heating and air conditioning for families in and around Wausau. One call reaches a local contractor.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="tel:+17155814855">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call (715) 581-4855
+          </a>
+          <a class="btn btn-ghost" href="#services">See services</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="quick-h">
+        <h2 id="quick-h">Furnace or AC acting up?</h2>
+        <a class="num" href="tel:+17155814855">(715) 581-4855</a>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>902 Parcher St, Wausau, WI 54403</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Hours: <span class="ph">[Your business hours]</span></span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg><span>Residential heating &amp; cooling</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <div class="warm">Heating</div>
+    <div class="cool">Cooling</div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Home heating and cooling services</h2>
+        <p>Krueger's works on residential HVAC systems in the Wausau area. Call to talk through what your home needs.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="ic heat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3c3 4 5 6.5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5.3 1.8 1 2.8 2 3.2-.6-3 .3-5.8 1-8.7z"/></svg></div>
+          <h3>Heating</h3>
+          <p>Help keeping your home warm when Wausau winters set in. <span class="ph">[List your heating services, e.g. furnace repair, installs]</span></p>
+        </article>
+        <article class="card">
+          <div class="ic cool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></div>
+          <h3>Air conditioning</h3>
+          <p>Comfort for humid summer days. <span class="ph">[List your cooling services, e.g. AC repair, new systems]</span></p>
+        </article>
+        <article class="card">
+          <div class="ic heat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Service &amp; maintenance</h3>
+          <p>Keep your system running right season after season. <span class="ph">[Describe your tune-up or service offerings]</span></p>
+        </article>
+      </div>
+      <p class="note">Yellow boxes mark details to fill in with Krueger's own wording.</p>
+    </div>
+  </section>
+
+  <section id="why" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why homeowners call Krueger's</h2>
+      </div>
+      <div class="why">
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <h3>Based in Wausau</h3>
+          <p>Krueger's is based right here in Wausau, on Parcher Street.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10l9-6 9 6v10H3z"/><path d="M9 20v-6h6v6"/></svg>
+          <h3>Focused on homes</h3>
+          <p>Residential heating and cooling is the work Krueger's does.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          <h3>Easy to reach</h3>
+          <p>Call (715) 581-4855 and talk to the people who'll do the work. <span class="ph">[Confirm or edit]</span></p>
+        </div>
+        <div>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2 8 12.7 4 8.8 9.5 8z"/></svg>
+          <h3><span class="ph">[What sets you apart]</span></h3>
+          <p><span class="ph">[e.g. how long you've served Wausau, brands you install, licenses you hold]</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What customers say</h2>
+      </div>
+      <div class="ph-box" role="note">
+        <strong>[Your reviews here]</strong>
+        Real customer reviews (with permission) would go in this space.
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap contact">
+      <div class="info">
+        <div class="sec-head" style="margin-bottom:8px">
+          <h2>Contact Krueger's</h2>
+          <p>Serving homeowners in the Wausau, Wisconsin area.</p>
+        </div>
+        <dl>
+          <dt>Phone</dt>
+          <dd><a href="tel:+17155814855">(715) 581-4855</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:llllkrueg2@gmail.com">llllkrueg2@gmail.com</a></dd>
+          <dt>Address</dt>
+          <dd>902 Parcher St<br>Wausau, WI 54403</dd>
+          <dt>Hours</dt>
+          <dd><span class="ph">[Your business hours]</span></dd>
+          <dt>Emergency service</dt>
+          <dd><span class="ph">[Say whether you take after-hours calls]</span></dd>
+        </dl>
+      </div>
+      <div class="cta-panel" id="get-started">
+        <h3>Need heat or AC help?</h3>
+        <p>The fastest way to reach Krueger's is by phone.</p>
+        <a class="btn btn-red" href="tel:+17155814855">Call (715) 581-4855</a>
+        <a class="btn btn-ghost" href="mailto:llllkrueg2@gmail.com">Send an email</a>
+        <p style="margin:18px 0 0;font-size:.85rem;border-top:1px solid rgba(255,255,255,.2);padding-top:14px">
+          <strong>For Krueger's:</strong> this sample can become your real website on your own web address. Just reply to Ashton's email to get started.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; Krueger's Heating &amp; Cooling LLC · 902 Parcher St, Wausau, WI 54403</span>
+    <span><a href="tel:+17155814855">(715) 581-4855</a></span>
+  </div>
+</footer>
+
+<nav class="mobile-call" aria-label="Quick contact">
+  <a class="c1" href="tel:+17155814855"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call now</a>
+  <a class="c2" href="mailto:llllkrueg2@gmail.com">Email</a>
+</nav>
+</body>
+</html>
