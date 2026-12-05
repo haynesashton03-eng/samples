@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Larson Heating &amp; Cooling LLC | Furnace &amp; A/C Service in Wausau, WI</title>
+<meta name="description" content="Larson Heating & Cooling LLC is owned and operated by Ron Larson in Wausau, Wisconsin. Residential furnace and air conditioner maintenance, cleaning and installation. Call (715) 842-3622.">
+<meta name="theme-color" content="#12304f">
+<style>
+:root{
+  --navy:#12304f; --navy-2:#0b2238; --blue:#1f5f99; --ice:#e8f1f9;
+  --flame:#c2410c; --flame-dark:#9a3412; --warm:#fff4ec;
+  --ink:#1b2430; --muted:#4a5868; --line:#d9e2ec; --bg:#ffffff;
+  --radius:14px; --wrap:1120px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+img,svg{display:block}
+a{color:var(--blue)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--navy);padding:10px 14px;z-index:100}
+.skip:focus{left:10px;top:10px}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+
+/* sample notice */
+.notice{background:#fef3c7;color:#713f12;font-size:14px;text-align:center;padding:8px 16px}
+
+/* header */
+header.site{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.2px;line-height:1.15}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.8;letter-spacing:.6px;text-transform:uppercase}
+.mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,var(--flame) 0 50%,#3b82c4 50% 100%);display:grid;place-items:center;flex:none}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:22px}
+nav.main a{color:#dbe7f3;text-decoration:none;font-weight:600;font-size:15px}
+nav.main a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;text-decoration:none;border-radius:999px;padding:13px 22px;font-size:16px;border:2px solid transparent;transition:background .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--flame);color:#fff}
+.btn-call:hover{background:var(--flame-dark)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.head-call{padding:10px 18px;font-size:15px}
+@media (max-width:860px){nav.main{display:none}}
+@media (max-width:520px){.head-call .num{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 400px at 85% -10%,rgba(194,65,12,.35),transparent 60%),linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;margin:0 0 18px}
+.hero h1{font-size:clamp(32px,5.2vw,52px);line-height:1.1;margin:0 0 16px;letter-spacing:-.5px}
+.hero h1 span{color:#fdba74}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);color:#d6e2ee;margin:0 0 28px;max-width:34em}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:24px}
+.hero-card h2{font-size:18px;margin:0 0 14px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.facts li{display:flex;gap:12px;align-items:flex-start;color:#e5edf5;font-size:16px}
+.facts svg{flex:none;margin-top:3px}
+@media (max-width:860px){.hero{padding:44px 0 52px}.hero-grid{grid-template-columns:1fr}}
+
+/* sections */
+section{padding:72px 0}
+.sec-head{max-width:40em;margin:0 0 36px}
+.sec-head h2{font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin:0 0 10px;color:var(--navy);letter-spacing:-.3px}
+.sec-head p{margin:0;color:var(--muted)}
+.kicker{font-size:13px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--flame);margin:0 0 8px}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{border:1px solid var(--line);border-radius:var(--radius);padding:26px;background:#fff;box-shadow:0 1px 2px rgba(16,40,70,.05)}
+.svc h3{margin:14px 0 8px;font-size:20px;color:var(--navy)}
+.svc p{margin:0;color:var(--muted);font-size:16px}
+.ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center}
+.ico.heat{background:var(--warm);color:var(--flame)}
+.ico.cool{background:var(--ice);color:var(--blue)}
+.ico.tool{background:#eef2f6;color:var(--navy)}
+@media (max-width:900px){.services{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.services{grid-template-columns:1fr}section{padding:52px 0}}
+
+.split{background:var(--ice)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.about p{margin:0 0 14px}
+.points{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.points li{display:flex;gap:10px;align-items:flex-start}
+.points svg{flex:none;margin-top:4px;color:var(--blue)}
+.ph{border:2px dashed #94a3b8;border-radius:var(--radius);padding:22px;background:#fff;color:#475569;font-size:15px}
+.ph strong{color:var(--ink)}
+.ph + .ph{margin-top:16px}
+@media (max-width:860px){.about{grid-template-columns:1fr}}
+
+.season{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.season div{border-radius:var(--radius);padding:26px}
+.season .fall{background:var(--warm)}
+.season .spring{background:var(--ice)}
+.season h3{margin:0 0 8px;color:var(--navy);font-size:20px}
+.season p{margin:0;color:var(--muted)}
+@media (max-width:700px){.season{grid-template-columns:1fr}}
+
+.contact{background:var(--navy);color:#fff}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#cfdbe7}
+.contact .kicker{color:#fdba74}
+.c-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.c-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:24px}
+.c-card h3{margin:0 0 8px;font-size:17px;color:#fdba74}
+.c-card p{margin:0;color:#e5edf5}
+.c-card a{color:#fff;font-weight:700}
+.big-phone{font-size:26px;text-decoration:none;display:inline-block;margin-top:2px}
+.tbd{display:block;font-size:13px;color:#fde68a;margin-top:6px}
+@media (max-width:860px){.c-grid{grid-template-columns:1fr}}
+
+footer{background:var(--navy-2);color:#a9bccf;font-size:14px;padding:28px 0 96px}
+footer p{margin:4px 0}
+
+/* mobile sticky call bar */
+.callbar{display:none}
+@media (max-width:700px){
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,34,56,.97);gap:10px}
+  .callbar a{flex:1;padding:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Larson Heating &amp; Cooling LLC. This is not Larson Heating &amp; Cooling LLC's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=larson-heating-cooling-llc" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="notice" role="note">Sample homepage concept prepared for Larson Heating &amp; Cooling LLC. Items in [brackets] are placeholders to confirm.</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Larson Heating and Cooling, home">
+      <span class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7l14 10M19 7L5 17"/></svg>
+      </span>
+      <span>Larson Heating &amp; Cooling<small>Wausau, Wisconsin</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About Ron</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Hours &amp; Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call head-call" href="tel:+17158423622" aria-label="Call (715) 842-3622">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span>Call</span><span class="num">&nbsp;(715) 842-3622</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Owner-operated in Wausau, Wisconsin</p>
+        <h1 id="hero-title">Friendly, timely <span>furnace &amp; A/C care</span> in Wausau.</h1>
+        <p class="lead">Larson Heating &amp; Cooling LLC is owned and operated by Ron Larson. Friendly, timely maintenance for residential heating and cooling equipment, plus newer, efficiently designed furnaces and air conditioners.</p>
+        <div class="cta-row">
+          <a class="btn btn-call" href="tel:+17158423622">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call (715) 842-3622
+          </a>
+          <a class="btn btn-ghost" href="#services">See services</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="glance">
+        <h2 id="glance">At a glance</h2>
+        <ul class="facts">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Residential heating &amp; cooling</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Cleaning &amp; maintenance</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Furnace &amp; air conditioner installation</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fdba74" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Mon&ndash;Fri, 8:00 am &ndash; 5:00 pm [confirm]</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Services</p>
+        <h2 id="svc-title">Keeping Wausau homes comfortable year-round</h2>
+        <p>Residential heating and cooling, handled personally. [Add or remove services to match exactly what you offer.]</p>
+      </div>
+      <div class="services">
+        <article class="svc">
+          <div class="ico tool" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+          <h3>Cleaning &amp; Maintenance</h3>
+          <p>Friendly, timely maintenance for your home's furnace and air conditioner, so your equipment runs the way it should.</p>
+        </article>
+        <article class="svc">
+          <div class="ico heat" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.2 1-3.6 2-4.6.3 1.6 1 2.6 2 3.1C11 9 11 6 12 3z"/></svg></div>
+          <h3>Furnaces &amp; Heating</h3>
+          <p>Service for residential heating equipment, plus installation of newer, efficiently designed furnaces when it's time to replace.</p>
+        </article>
+        <article class="svc">
+          <div class="ico cool" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6l14.2 12M19.1 6L4.9 18M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></svg></div>
+          <h3>Air Conditioning</h3>
+          <p>Care for residential air conditioning systems, and newer, efficiently designed air conditioners for Wisconsin summers.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <p class="kicker">About</p>
+        <h2 id="about-title" style="font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin:0 0 14px;color:var(--navy)">A personal relationship with every client</h2>
+        <p>Larson Heating &amp; Cooling LLC is owned and operated by Ron Larson in Wausau, Wisconsin. When you call, you're dealing directly with the owner.</p>
+        <p>[Add a few sentences in Ron's own words: how you got started, what you enjoy about the work, and what customers can expect on a visit.]</p>
+        <ul class="points">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Residential heating &amp; cooling, start to finish</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Payment by check or cash [confirm]</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>[Service area: list the towns you cover]</li>
+        </ul>
+      </div>
+      <div>
+        <div class="ph" role="note">
+          <strong>[Licensing &amp; insurance]</strong><br>
+          [Add your Wisconsin contractor license, refrigerant certification and insurance details here, worded exactly as you'd like them stated.]
+        </div>
+        <div class="ph" role="note">
+          <strong>[Experience]</strong><br>
+          [Add how long you've worked in the field, in your own words.]
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="season-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Plan ahead</p>
+        <h2 id="season-title">Book maintenance before the busy season</h2>
+        <p>A quick call now beats a cold house in January or a hot one in July.</p>
+      </div>
+      <div class="season">
+        <div class="fall"><h3>Before heating season</h3><p>Get your furnace cleaned and checked before the first cold snap. Call (715) 842-3622 to set a time.</p></div>
+        <div class="spring"><h3>Before cooling season</h3><p>Have your air conditioner looked over in spring so it's ready when summer arrives.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="reviews" aria-labelledby="rev-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Reviews</p>
+        <h2 id="rev-title">What customers say</h2>
+      </div>
+      <div class="ph" role="note"><strong>[Your reviews here]</strong><br>[Add real customer reviews, with their permission, or link to where customers have reviewed you.]</div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Hours &amp; Contact</p>
+        <h2 id="contact-title">Call Ron to schedule service</h2>
+        <p>The fastest way to reach Larson Heating &amp; Cooling is by phone.</p>
+      </div>
+      <div class="c-grid">
+        <div class="c-card">
+          <h3>Phone</h3>
+          <p><a class="big-phone" href="tel:+17158423622">(715) 842-3622</a></p>
+        </div>
+        <div class="c-card">
+          <h3>Hours</h3>
+          <p>Monday &ndash; Friday<br>8:00 am &ndash; 5:00 pm<span class="tbd">[Confirm hours]</span></p>
+        </div>
+        <div class="c-card">
+          <h3>Address</h3>
+          <address style="font-style:normal">8503 Lori Jody Ln<br>Wausau, WI 54403</address>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#fff">Larson Heating &amp; Cooling LLC</strong> &middot; 8503 Lori Jody Ln, Wausau, WI 54403 &middot; <a href="tel:+17158423622" style="color:#fff">(715) 842-3622</a></p>
+    <p>&copy; <span id="yr">2026</span> Larson Heating &amp; Cooling LLC</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+17158423622">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Tap to call (715) 842-3622
+  </a>
+</div>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
