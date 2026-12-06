@@ -1,0 +1,13 @@
+Subject: Your special orders link, and a sample homepage
+
+Hi Brenda,
+
+I'm Ashton Haynes, a web developer in Manassas Park, Virginia. I work with small businesses across the US, and my background is in IT security (B.A.S. in Information Management, Security & Network Assurance (IT forensics), Palm Beach State College).
+
+I noticed two small things. The downtown blog post's link to your special orders page shows "page not found." Your order page still says you're fully booked for 11/7.
+
+So I made a free sample homepage that puts your Sunday Afternoon Tea, frill cakes and tea party baskets up front, plus an order request form: {{PREVIEW_URL}}. No obligation.
+
+If you like it, I'd be glad to help bring those ideas to your site. You can reply, book a quick call, or get started from the sample page.
+
+Would a quick call this week be useful?
