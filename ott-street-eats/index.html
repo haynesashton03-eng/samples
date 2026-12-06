@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ott Street Eats | Food Truck &amp; Catering in Harrisonburg, VA</title>
+<meta name="description" content="Ott Street Eats is a Harrisonburg, Virginia food truck with a menu that changes every week. Food truck catering for weddings, parties and private events. Call (540) 830-9689.">
+<meta name="theme-color" content="#1f3a34">
+<style>
+  :root{
+    --ink:#1d1b18; --muted:#55504a; --paper:#fbf6ee; --card:#ffffff;
+    --green:#1f3a34; --green-2:#2c5047; --tomato:#c8462b; --tomato-dark:#a5361f;
+    --mustard:#e9b949; --line:#e6dccb; --radius:14px;
+    --wrap:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);padding-bottom:72px}
+  @media (min-width:800px){body{padding-bottom:0}}
+  img,svg{display:block}
+  a{color:var(--tomato-dark)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--mustard);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+  .skip{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-family:Georgia,"Times New Roman",serif}
+  h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+  h3{font-size:1.25rem}
+  p{margin:0 0 1em}
+  .eyebrow{font:700 .8rem/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--tomato-dark);margin-bottom:.8em;display:block}
+  .ph{background:#fff3c4;border:1px dashed #b08a1e;color:#5c4708;padding:0 .35em;border-radius:4px;font-size:.92em;white-space:normal}
+
+  /* header */
+  header.top{background:var(--green);color:#fff;position:sticky;top:0;z-index:50}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 1.15rem/1 Georgia,serif}
+  .brand .mark{width:38px;height:38px;border-radius:50%;background:var(--mustard);display:grid;place-items:center;color:var(--green);font:800 .85rem/1 system-ui,sans-serif}
+  nav ul{list-style:none;margin:0;padding:0;display:none;gap:22px}
+  nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem}
+  nav a:hover{text-decoration:underline}
+  .top .call{display:none}
+  @media (min-width:800px){nav ul{display:flex}.top .call{display:inline-flex}}
+
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:1rem}
+  .btn svg{width:20px;height:20px}
+  .btn-primary{background:var(--tomato);color:#fff}
+  .btn-primary:hover{background:var(--tomato-dark)}
+  .btn-ghost{border-color:#fff;color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-dark{background:var(--green);color:#fff}
+  .btn-dark:hover{background:var(--green-2)}
+  .top .call{min-height:40px;padding:0 16px;font-size:.95rem}
+
+  /* hero */
+  .hero{background:var(--green);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;gap:32px;padding-top:48px;padding-bottom:64px;align-items:center}
+  @media (min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr;padding-top:72px;padding-bottom:88px}}
+  .hero h1{font-size:clamp(2.2rem,6.5vw,3.9rem);margin-bottom:.35em}
+  .hero h1 em{font-style:normal;color:var(--mustard)}
+  .hero p.lead{font-size:1.15rem;max-width:36ch;color:#e8efe9}
+  .hero .eyebrow{color:var(--mustard)}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .truck{width:100%;max-width:440px;margin:0 auto}
+  .stripe{height:14px;background:repeating-linear-gradient(90deg,var(--tomato) 0 40px,var(--mustard) 40px 80px,var(--paper) 80px 120px)}
+
+  /* facts strip */
+  .facts{background:var(--card);border-bottom:1px solid var(--line)}
+  .facts ul{list-style:none;margin:0;padding:20px 0;display:grid;gap:14px;grid-template-columns:1fr}
+  @media (min-width:700px){.facts ul{grid-template-columns:repeat(3,1fr)}}
+  .facts li{display:flex;gap:12px;align-items:flex-start}
+  .facts svg{flex:none;width:28px;height:28px;color:var(--tomato)}
+  .facts strong{display:block}
+  .facts span{color:var(--muted);font-size:.95rem}
+
+  section{padding:64px 0}
+  .alt{background:#f3ebdd}
+
+  /* menu */
+  .menu-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+  .menu-head p{max-width:52ch;color:var(--muted);margin:0}
+  .menu-grid{display:grid;gap:16px;grid-template-columns:1fr}
+  @media (min-width:700px){.menu-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (min-width:1000px){.menu-grid{grid-template-columns:repeat(4,1fr)}}
+  .dish{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:6px}
+  .dish .tag{align-self:flex-start;font:700 .72rem/1 system-ui;letter-spacing:.1em;text-transform:uppercase;background:var(--green);color:#fff;padding:6px 10px;border-radius:999px}
+  .dish p{color:var(--muted);font-size:.95rem;margin:0}
+  .note{margin-top:20px;font-size:.95rem;color:var(--muted)}
+
+  /* schedule */
+  .two{display:grid;gap:32px}
+  @media (min-width:900px){.two{grid-template-columns:1fr 1fr;align-items:start}}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+  th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:var(--green);color:#fff;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+  tr:last-child td{border-bottom:0}
+  td:first-child{font-weight:700;white-space:nowrap}
+
+  /* catering */
+  .cater{background:var(--tomato);color:#fff}
+  .cater .eyebrow{color:#ffe7a3}
+  .cater-grid{display:grid;gap:16px;margin:28px 0;grid-template-columns:1fr}
+  @media (min-width:700px){.cater-grid{grid-template-columns:repeat(3,1fr)}}
+  .cater-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);padding:22px}
+  .cater-card svg{width:32px;height:32px;margin-bottom:10px;color:var(--mustard)}
+  .cater-card p{margin:0;color:#fff4ee}
+  blockquote{margin:0 0 24px;padding:0 0 0 18px;border-left:4px solid var(--mustard);font:italic 1.2rem/1.5 Georgia,serif;max-width:60ch}
+  blockquote cite{display:block;font:normal .85rem/1.4 system-ui,sans-serif;margin-top:6px;color:#ffe2d8}
+  .cater .btn-primary{background:#fff;color:var(--tomato-dark)}
+  .cater .btn-primary:hover{background:#ffe9e2}
+
+  /* about */
+  .about p{max-width:62ch}
+  .badge-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;padding:0;list-style:none}
+  .badge-row li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.95rem}
+
+  .reviews{border:2px dashed #b08a1e;background:#fffaf0;border-radius:var(--radius);padding:28px;text-align:center;color:#5c4708}
+
+  /* contact */
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .contact-card dl{margin:0;display:grid;gap:14px}
+  .contact-card dt{font:700 .78rem/1 system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .contact-card dd{margin:4px 0 0;font-size:1.05rem}
+  .map{aspect-ratio:4/3;border-radius:var(--radius);background:
+      linear-gradient(90deg,transparent 46%,#d9cdb7 46% 54%,transparent 54%),
+      linear-gradient(0deg,transparent 30%,#d9cdb7 30% 36%,transparent 36%),
+      linear-gradient(0deg,transparent 68%,#e3d8c4 68% 72%,transparent 72%),
+      #efe6d6;display:grid;place-items:center;border:1px solid var(--line)}
+  .map .pin{background:var(--tomato);color:#fff;padding:10px 16px;border-radius:999px;font-weight:700;box-shadow:0 4px 12px rgba(0,0,0,.15);text-decoration:none}
+
+  footer{background:var(--green);color:#dfe8e3;padding:32px 0;font-size:.92rem}
+  footer a{color:#fff}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+
+  /* mobile action bar */
+  .actionbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  .actionbar .btn{min-height:50px;padding:0 10px}
+  @media (min-width:800px){.actionbar{display:none}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Ott Street Eats. This is not Ott Street Eats's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=ott-street-eats" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Ott Street Eats home">
+      <span class="mark" aria-hidden="true">OSE</span>
+      Ott Street Eats
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#menu">This Week</a></li>
+        <li><a href="#find">Find the Truck</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary call" href="tel:+15408309689">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      (540) 830-9689
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Food truck &amp; catering · Harrisonburg, VA</span>
+        <h1 id="hero-title">A new menu <em>every week.</em></h1>
+        <p class="lead">Made-from-scratch food with global flavors, using local ingredients whenever possible. Catch the truck around town, or bring it to your wedding, party or private event.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#menu">See this week's menu</a>
+          <a class="btn btn-ghost" href="#catering">Book catering</a>
+        </div>
+      </div>
+      <!-- Illustration built from simple shapes (no client photos/logo used) -->
+      <svg class="truck" viewBox="0 0 440 280" role="img" aria-label="Illustration of a food truck">
+        <rect x="20" y="70" width="290" height="150" rx="16" fill="#fbf6ee"/>
+        <path d="M310 110h60l45 55v55H310z" fill="#e9b949"/>
+        <rect x="325" y="122" width="45" height="38" rx="6" fill="#1f3a34" opacity=".85"/>
+        <rect x="50" y="95" width="180" height="70" rx="8" fill="#1f3a34"/>
+        <path d="M40 95h210l-15 22H55z" fill="#c8462b"/>
+        <path d="M55 95h20l-5 22h-15zm40 0h20l-5 22h-20zm40 0h20l-5 22h-20zm40 0h20l-5 22h-20z" fill="#fbf6ee" opacity=".9"/>
+        <rect x="20" y="190" width="395" height="30" rx="8" fill="#c8462b"/>
+        <text x="140" y="148" text-anchor="middle" fill="#e9b949" font-family="Georgia,serif" font-size="22" font-weight="700">OTT ST.</text>
+        <circle cx="95" cy="225" r="30" fill="#1d1b18"/><circle cx="95" cy="225" r="12" fill="#e6dccb"/>
+        <circle cx="345" cy="225" r="30" fill="#1d1b18"/><circle cx="345" cy="225" r="12" fill="#e6dccb"/>
+        <path d="M120 60c0-14 10-14 10-28M150 60c0-14 10-14 10-28M180 60c0-14 10-14 10-28" stroke="#e9b949" stroke-width="5" fill="none" stroke-linecap="round" opacity=".8"/>
+      </svg>
+    </div>
+    <div class="stripe" aria-hidden="true"></div>
+  </section>
+
+  <div class="facts">
+    <ul class="wrap">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>
+        <div><strong>Menu changes weekly</strong><span>Something new every time you visit.</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <div><strong>Harrisonburg, Virginia</strong><span>304 S Main St · truck travels around the area</span></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg>
+        <div><strong>Catering &amp; events</strong><span>Weddings, parties and private events.</span></div>
+      </li>
+    </ul>
+  </div>
+
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="menu-head">
+        <div>
+          <span class="eyebrow">On the truck this week</span>
+          <h2 id="menu-title">This Week's Menu</h2>
+        </div>
+        <p>We change the menu every week, so check back here before you head out. Updated <span class="ph">[date]</span>.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="dish">
+          <span class="tag">Main</span>
+          <h3><span class="ph">[Dish name]</span></h3>
+          <p><span class="ph">[Short description of this week's dish]</span></p>
+        </article>
+        <article class="dish">
+          <span class="tag">Main</span>
+          <h3><span class="ph">[Dish name]</span></h3>
+          <p><span class="ph">[Short description]</span></p>
+        </article>
+        <article class="dish">
+          <span class="tag">Side</span>
+          <h3><span class="ph">[Side name]</span></h3>
+          <p><span class="ph">[Short description]</span></p>
+        </article>
+        <article class="dish">
+          <span class="tag">Sweet</span>
+          <h3><span class="ph">[Dessert name]</span></h3>
+          <p><span class="ph">[Short description]</span></p>
+        </article>
+      </div>
+      <p class="note">Recent specials have included beef wellington pinwheels. Have an allergy or dietary question? Call us at <a href="tel:+15408309689">(540) 830-9689</a>. <span class="ph">[Prices to be added by owner]</span></p>
+    </div>
+  </section>
+
+  <section id="find" class="alt" aria-labelledby="find-title">
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow">Where we'll be</span>
+        <h2 id="find-title">Find the Truck</h2>
+        <p>The truck moves around the Harrisonburg area, popping up at events and spots around town. Here's where to find us this week.</p>
+        <a class="btn btn-dark" href="tel:+15408309689">Call to check today's spot</a>
+      </div>
+      <table>
+        <caption class="sr-only">Truck schedule for this week</caption>
+        <thead><tr><th scope="col">Day</th><th scope="col">Where &amp; when</th></tr></thead>
+        <tbody>
+          <tr><td>Wednesday</td><td><span class="ph">[Location] · [Hours]</span></td></tr>
+          <tr><td>Thursday</td><td><span class="ph">[Location] · [Hours]</span></td></tr>
+          <tr><td>Friday</td><td><span class="ph">[Location] · [Hours]</span></td></tr>
+          <tr><td>Saturday</td><td><span class="ph">[Location] · [Hours]</span></td></tr>
+          <tr><td>Sun–Tue</td><td><span class="ph">[Private events / closed]</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="catering" class="cater" aria-labelledby="cater-title">
+    <div class="wrap">
+      <span class="eyebrow">Bring the truck to you</span>
+      <h2 id="cater-title">Food Truck Catering</h2>
+      <p style="max-width:60ch">Ott Street Eats started as a catering gig for a birthday party, and catering is still a big part of what we do. Instead of a fixed catering menu, we build one around your event.</p>
+      <blockquote>
+        "We can come up with a variety of menu ideas that work in a client's price range."
+        <cite>Owner John McMurray, as quoted in the Harrisonburg Citizen, March 2025</cite>
+      </blockquote>
+      <div class="cater-grid">
+        <div class="cater-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg>
+          <h3>Weddings</h3>
+          <p>A food truck at your reception, with a menu planned around you.</p>
+        </div>
+        <div class="cater-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21h16M6 21V11h12v10M12 11V7M12 4.5v.01"/></svg>
+          <h3>Parties</h3>
+          <p>Birthdays and other celebrations. That's how we got our start.</p>
+        </div>
+        <div class="cater-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+          <h3>Private &amp; work events</h3>
+          <p>Team lunches, open houses and community events. <span class="ph">[Confirm event types]</span></p>
+        </div>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+15408309689">Call (540) 830-9689</a>
+        <span class="btn btn-ghost">[Email button: add your address]</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="wrap two">
+      <div>
+        <span class="eyebrow">Our story</span>
+        <h2 id="about-title">Named for a Harrisonburg street</h2>
+        <p>Ott Street Eats grew out of a love for sharing the food we made in our own home kitchen. The name comes from a residential street in downtown Harrisonburg.</p>
+        <p>Everything is made from scratch, blending comfort food with global flavors. Because the menu changes every week, there's always a reason to come back.</p>
+        <ul class="badge-row" aria-label="What we're about">
+          <li>From scratch</li>
+          <li>Local ingredients when possible</li>
+          <li>Weekly menu</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What customers say</h3>
+        <div class="reviews">
+          <p style="margin:0"><strong>[Your reviews here]</strong><br>Add a few real customer reviews (with their permission) or link to your Google reviews.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt" aria-labelledby="contact-title">
+    <div class="wrap two">
+      <div class="contact-card">
+        <span class="eyebrow">Get in touch</span>
+        <h2 id="contact-title">Contact</h2>
+        <dl>
+          <div><dt>Phone</dt><dd><a href="tel:+15408309689">(540) 830-9689</a></dd></div>
+          <div><dt>Address</dt><dd>304 S Main St<br>Harrisonburg, VA 22801</dd></div>
+          <div><dt>Email</dt><dd><span class="ph">[Email address]</span></dd></div>
+          <div><dt>Follow along</dt><dd><span class="ph">[Instagram / Facebook links for weekly menu posts]</span></dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <a class="pin" href="https://maps.google.com/?q=304+S+Main+St,+Harrisonburg,+VA+22801">Open in Maps →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0">© Ott Street Eats · Harrisonburg, Virginia</p>
+    <p style="margin:0"><a href="tel:+15408309689">(540) 830-9689</a> · 304 S Main St, Harrisonburg, VA 22801</p>
+  </div>
+</footer>
+
+<div class="actionbar" role="navigation" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15408309689">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+    Call
+  </a>
+  <a class="btn btn-dark" href="#menu">This Week's Menu</a>
+</div>
+</body>
+</html>
