@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schaeferville Landscaping | Landscaping &amp; Hardscaping in Rapid City, SD</title>
+<meta name="description" content="Schaeferville Landscaping builds patios, retaining walls, fire pits, pergolas, decks, irrigation and new lawns for homes in Rapid City, Box Elder, Rapid Valley, Summerset and nearby. Call (605) 391-4287.">
+<meta name="theme-color" content="#1f4d3a">
+<style>
+  :root{
+    --green:#1f4d3a; --green-dk:#163a2b; --green-lt:#e7f0ea;
+    --stone:#f6f1e8; --sand:#c9a46a; --ink:#1d2420; --muted:#4a554f;
+    --white:#fff; --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white)}
+  a{color:var(--green)}
+  img,svg{display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--white);padding:10px 14px;z-index:100}
+  .skip:focus{left:10px;top:10px}
+  :focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+
+  /* sample bar */
+  .sample{background:#2b2b2b;color:#f2f2f2;font-size:.9rem;text-align:center;padding:8px 16px}
+  .sample a{color:#ffd58a}
+
+  /* header */
+  header{background:var(--white);border-bottom:1px solid #e5e5e0;position:sticky;top:0;z-index:50}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green-dk);font-weight:800;font-size:1.1rem;line-height:1.15}
+  .brand small{display:block;font-weight:600;color:var(--muted);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase}
+  .nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+  .nav ul a{text-decoration:none;color:var(--ink);font-weight:600}
+  .nav ul a:hover{color:var(--green)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem}
+  .btn-primary{background:var(--green);color:var(--white)}
+  .btn-primary:hover{background:var(--green-dk)}
+  .btn-light{background:var(--white);color:var(--green-dk)}
+  .btn-outline{border-color:var(--white);color:var(--white)}
+  .btn-outline:hover{background:rgba(255,255,255,.12)}
+  .call-sm{padding:10px 16px;min-height:44px;font-size:.95rem}
+  @media(min-width:880px){.nav ul{display:flex}}
+  @media(max-width:479px){.hide-sm{display:none}}
+
+  /* hero */
+  .hero{background:var(--green);color:var(--white);position:relative;overflow:hidden}
+  .hero .wrap{position:relative;padding-top:64px;padding-bottom:72px}
+  .hero h1{font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.1;margin:0 0 16px;max-width:15ch}
+  .hero p{font-size:clamp(1.05rem,2.2vw,1.25rem);max-width:56ch;margin:0 0 28px;color:#e3efe7}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .eyebrow{display:inline-block;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:#ffd58a;margin-bottom:12px}
+  .hills{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;pointer-events:none}
+
+  /* sections */
+  section{padding:64px 0}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);line-height:1.2;margin:0 0 12px;color:var(--green-dk)}
+  .lead{color:var(--muted);max-width:62ch;margin:0 0 32px;font-size:1.08rem}
+
+  .grid{display:grid;gap:18px;grid-template-columns:1fr}
+  @media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(min-width:960px){.grid-3{grid-template-columns:repeat(3,1fr)}}
+  .card{background:var(--white);border:1px solid #e3e3dc;border-radius:var(--radius);padding:24px}
+  .card h3{margin:12px 0 6px;font-size:1.15rem;color:var(--green-dk)}
+  .card p{margin:0;color:var(--muted)}
+  .icon{width:48px;height:48px;border-radius:12px;background:var(--green-lt);display:grid;place-items:center}
+  .icon svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+  .stone{background:var(--stone)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+  .chips li{background:var(--white);border:1px solid #e0d7c6;border-radius:999px;padding:8px 14px;font-weight:600;font-size:.95rem}
+
+  .split{display:grid;gap:32px;align-items:center}
+  @media(min-width:880px){.split{grid-template-columns:1.1fr .9fr}}
+  .steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+  .steps li{counter-increment:s;position:relative;padding-left:56px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--white);display:grid;place-items:center;font-weight:800}
+  .steps strong{display:block;color:var(--green-dk)}
+
+  .placeholder{border:2px dashed #b9ae98;background:#fffdf8;border-radius:var(--radius);padding:24px;color:#5d533f;text-align:center;font-weight:600}
+  .ph{background:#fff3cd;color:#5c4400;padding:1px 6px;border-radius:4px;font-weight:600}
+
+  .art{background:var(--green-lt);border-radius:var(--radius);aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden}
+  .art svg{width:100%;height:100%}
+
+  /* contact */
+  .contact{background:var(--green-dk);color:var(--white)}
+  .contact h2{color:var(--white)}
+  .contact .lead{color:#d5e5db}
+  .contact-grid{display:grid;gap:18px}
+  @media(min-width:780px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+  .contact .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:var(--white)}
+  .contact .card h3{color:#ffd58a;margin-top:0}
+  .contact .card p{color:#e3efe7}
+  .contact .card a{color:var(--white);font-weight:700}
+  .big-phone{font-size:1.6rem;font-weight:800;text-decoration:none}
+
+  #get-started{background:var(--stone)}
+  #get-started .box{background:var(--white);border:1px solid #e0d7c6;border-radius:var(--radius);padding:28px;max-width:760px}
+
+  footer{background:#111a15;color:#b8c7be;padding:28px 0;font-size:.92rem}
+  footer a{color:#e3efe7}
+
+  /* sticky mobile call */
+  .mobile-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+  @media(min-width:880px){.mobile-call{display:none}}
+  body{padding-bottom:84px}
+  @media(min-width:880px){body{padding-bottom:0}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Schaeferville Landscaping. This is not Schaeferville Landscaping's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=schaeferville-landscaping" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample" role="note">
+  Free sample homepage prepared for Schaeferville Landscaping. <a href="#get-started">Like it? Here's how to make it yours.</a>
+</div>
+
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Schaeferville Landscaping, home">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#1f4d3a"/><path d="M6 30 L15 17 L21 24 L26 18 L34 30 Z" fill="#c9a46a"/><path d="M6 30 H34" stroke="#fff" stroke-width="2"/></svg>
+      <span>Schaeferville<small>Landscaping</small></span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#area">Service area</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary call-sm" href="tel:+16053914287" aria-label="Call (605) 391-4287">Call<span class="hide-sm">&nbsp;(605) 391-4287</span></a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <span class="eyebrow">Rapid City, South Dakota</span>
+      <h1 id="hero-title">Patios, walls and yards built to enjoy</h1>
+      <p>Schaeferville Landscaping handles landscape construction and hardscaping for homes around Rapid City: pavers, retaining walls, fire pits, pergolas, decks, irrigation and new sod.</p>
+      <div class="ctas">
+        <a class="btn btn-light" href="tel:+16053914287">Call for an estimate</a>
+        <a class="btn btn-outline" href="#services">See our services</a>
+      </div>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 80 L180 40 L330 78 L520 20 L700 70 L880 36 L1060 82 L1240 30 L1440 70 L1440 120 Z" fill="#163a2b" opacity=".6"/><path d="M0 120 L0 100 C240 70 480 112 720 96 C960 80 1200 110 1440 92 L1440 120 Z" fill="#fff"/></svg>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">What we build</h2>
+      <p class="lead">From the first sketch to the last row of sod, one crew can take care of your outdoor project.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8"/></svg></div>
+          <h3>Hardscaping &amp; pavers</h3>
+          <p>Paver patios, walkways and other hard surfaces that make your yard easier to use.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M4 16h16M5 12h14M6 8h12"/></svg></div>
+          <h3>Retaining walls</h3>
+          <p>Walls that hold back slopes, level out a yard and create space for planting beds.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c2 3 4 5 4 8a4 4 0 0 1-8 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 0-7z"/><path d="M4 20h16"/></svg></div>
+          <h3>Custom fire pits</h3>
+          <p>A built-in fire pit for cool Black Hills evenings with family and friends.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M5 8v12M19 8v12M12 8v12M3 4h18"/></svg></div>
+          <h3>Pergolas &amp; decks</h3>
+          <p>Pergola construction and deck building for shade, seating and outdoor living.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/></svg></div>
+          <h3>Irrigation &amp; drainage</h3>
+          <p>Irrigation system installation, plus dry wells to move water away from where it doesn't belong.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 20v-5M9 20v-8M12 20v-6M15 20v-9M18 20v-5"/></svg></div>
+          <h3>Sod &amp; garden design</h3>
+          <p>Sod installation, garden design and planter boxes to finish the space.</p>
+        </article>
+      </div>
+      <p style="margin-top:20px;color:var(--muted)">Also offered: landscape construction and ice removal. <span class="ph">[Confirm or edit the full services list]</span></p>
+    </div>
+  </section>
+
+  <section class="stone" id="area" aria-labelledby="area-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="area-title">Serving Rapid City and nearby</h2>
+        <p class="lead">We work throughout the Rapid City area, including:</p>
+        <ul class="chips">
+          <li>Rapid City</li><li>Rapid Valley</li><li>Box Elder</li><li>Black Hawk</li>
+          <li>Summerset</li><li>Ellsworth AFB</li><li>Green Valley</li><li>Colonial Pine Hills</li><li>Ashland Heights</li>
+        </ul>
+        <p style="margin-top:20px;color:var(--muted)">Not sure if you're in range? Give us a call at <a href="tel:+16053914287">(605) 391-4287</a>.</p>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+          <rect width="400" height="300" fill="#dfeadf"/>
+          <path d="M0 170 L70 110 L130 150 L200 80 L270 140 L330 100 L400 150 L400 300 L0 300 Z" fill="#7d9b85"/>
+          <path d="M0 210 C100 180 300 230 400 200 L400 300 L0 300 Z" fill="#3e7457"/>
+          <g fill="#c9a46a"><rect x="60" y="230" width="60" height="16" rx="2"/><rect x="124" y="230" width="60" height="16" rx="2"/><rect x="188" y="230" width="60" height="16" rx="2"/><rect x="92" y="250" width="60" height="16" rx="2"/><rect x="156" y="250" width="60" height="16" rx="2"/><rect x="220" y="250" width="60" height="16" rx="2"/></g>
+          <circle cx="320" cy="245" r="22" fill="#8a6a3d"/><circle cx="320" cy="245" r="12" fill="#f0b64a"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="process-title">How it works</h2>
+        <ol class="steps">
+          <li><strong>Call or text us</strong>Tell us what you have in mind: a patio, a wall, a new lawn, or a whole backyard.</li>
+          <li><strong>We look at your yard</strong>We talk through options and put together an estimate for your project. <span class="ph">[Confirm how estimates work]</span></li>
+          <li><strong>We build it</strong>Our crew does the work and leaves you with a space you'll actually use.</li>
+        </ol>
+      </div>
+      <div>
+        <h2 style="font-size:1.4rem">What customers say</h2>
+        <div class="placeholder">[Your customer reviews here. Add real reviews only, with permission.]</div>
+        <div class="placeholder" style="margin-top:14px">[Your project photos here: patios, walls, fire pits, planter boxes]</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Ready to start your project?</h2>
+      <p class="lead">Call for an estimate on your patio, retaining wall, fire pit or yard project.</p>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Phone</h3>
+          <p><a class="big-phone" href="tel:+16053914287">(605) 391-4287</a></p>
+        </div>
+        <div class="card">
+          <h3>Location</h3>
+          <p>Rapid City, South Dakota</p>
+        </div>
+        <div class="card">
+          <h3>Hours &amp; email</h3>
+          <p><span class="ph">[Your hours here]</span><br><span class="ph">[your email here]</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="get-started" aria-labelledby="gs-title">
+    <div class="wrap">
+      <div class="box">
+        <h2 id="gs-title">About this sample</h2>
+        <p>This homepage is a free, no-obligation sample made for Schaeferville Landscaping by Ashton Haynes, a web developer. Services, service area and phone number come from the business's public directory listing. Anything in <span class="ph">[brackets]</span> is a placeholder to fill in.</p>
+        <p>Like it? It can become your real website on your own web address, starting at $750. To get started, just reply to Ashton's email or ask for a quick call.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; <span id="y">2026</span> Schaeferville Landscaping &middot; Rapid City, South Dakota &middot; <a href="tel:+16053914287">(605) 391-4287</a></p>
+  </div>
+</footer>
+
+<a class="btn btn-primary mobile-call" href="tel:+16053914287">Call (605) 391-4287</a>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
