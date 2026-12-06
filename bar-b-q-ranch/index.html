@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar-B-Q Ranch | Pork Barbecue in Harrisonburg, VA Since 1947</title>
+<meta name="description" content="Bar-B-Q Ranch on Route 11 North in Harrisonburg, Virginia. Pork barbecue, fried chicken, ribs and milkshakes since 1947. Dining room, curb service, take-out and catering. Open daily 11 a.m. to 8 p.m.">
+<meta name="theme-color" content="#7a1f12">
+<style>
+:root{
+  --red:#7a1f12; --red-2:#9c2a17; --ember:#e07a2c; --cream:#fbf5ea; --paper:#fffdf8;
+  --ink:#221a15; --muted:#5c4f45; --line:#e6dccb; --ok:#1d6b3a;
+  --radius:14px; --max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(1.7rem,4vw,2.4rem);color:var(--red)}
+h3{font-size:1.2rem}
+p{margin:0 0 1em}
+a{color:var(--red-2)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ember);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+
+/* sample notice */
+.sample{background:#2d241e;color:#f3e9da;font-size:.85rem;text-align:center;padding:6px 16px}
+.sample a{color:#ffd9a8}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:var(--red);color:#fff;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{color:#fff;text-decoration:none;font-family:Georgia,serif;font-weight:700;font-size:1.35rem;letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.brand svg{flex:none}
+nav ul{list-style:none;margin:0;padding:0;display:none;gap:22px}
+nav a{color:#fff;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+@media (min-width:860px){nav ul{display:flex}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer}
+.btn-call{background:#fff;color:var(--red)}
+.btn-primary{background:var(--ember);color:#1e1209}
+.btn-primary:hover{background:#ef8c3e}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-dark{background:var(--red);color:#fff}
+.btn-dark:hover{background:var(--red-2)}
+
+/* hero */
+.hero{background:
+  radial-gradient(ellipse at 80% 120%,rgba(224,122,44,.55),transparent 60%),
+  linear-gradient(160deg,#5a160c 0%,#7a1f12 55%,#8f2a14 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:999px;font-size:.9rem;margin-bottom:16px}
+.hero h1{font-size:clamp(2.2rem,7vw,4rem);margin-bottom:.3em}
+.hero p.lead{font-size:clamp(1.05rem,2.5vw,1.3rem);max-width:36em;color:#fde9d6}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-flames{position:absolute;right:-40px;bottom:-30px;opacity:.16;width:320px;height:320px;pointer-events:none}
+.status{margin-top:22px;font-weight:600;color:#fde9d6;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:#bbb;display:inline-block}
+.dot.open{background:#5fd38a;box-shadow:0 0 0 4px rgba(95,211,138,.25)}
+.dot.closed{background:#f2a08a}
+
+/* quick facts */
+.facts{margin-top:-28px;position:relative;z-index:2}
+.facts ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (min-width:760px){.facts ul{grid-template-columns:repeat(4,1fr)}}
+.facts li{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 4px 14px rgba(60,30,10,.06)}
+.facts svg{flex:none;color:var(--red)}
+.facts strong{display:block;font-size:1rem}
+.facts span{font-size:.9rem;color:var(--muted)}
+
+section{padding:64px 0}
+.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.intro{max-width:44em;color:var(--muted);font-size:1.05rem}
+
+/* favorites */
+.cards{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.cards{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column}
+.card .icon{width:52px;height:52px;border-radius:12px;background:#f6e3cf;color:var(--red);display:grid;place-items:center;margin-bottom:12px}
+.card p{color:var(--muted);font-size:.95rem;flex:1}
+.price{font-weight:700;color:var(--red)}
+
+/* menu */
+.menu-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.menu-tools a{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 14px;text-decoration:none;color:var(--ink);font-weight:600;font-size:.92rem}
+.menu-tools a:hover{border-color:var(--red)}
+.menu-grid{display:grid;gap:16px}
+@media (min-width:900px){.menu-grid{grid-template-columns:1fr 1fr}}
+details{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:16px 20px;font-family:Georgia,serif;font-size:1.25rem;font-weight:700;color:var(--red);display:flex;justify-content:space-between;align-items:center;min-height:56px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:system-ui,sans-serif;font-size:1.5rem;line-height:1;color:var(--ember)}
+details[open] summary::after{content:"\2212"}
+.menu-list{list-style:none;margin:0;padding:0 20px 16px}
+.menu-list li{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px dashed var(--line)}
+.menu-list li:first-child{border-top:0}
+.menu-list .n{font-weight:600}
+.menu-list .d{display:block;font-size:.88rem;color:var(--muted);font-weight:400}
+.menu-list .lead-dots{flex:1;border-bottom:1px dotted #c9b9a2;transform:translateY(-4px);min-width:12px}
+.menu-list .p{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.note{font-size:.88rem;color:var(--muted);padding:0 20px 16px;margin:0}
+.menu-foot{margin-top:18px;font-size:.92rem;color:var(--muted)}
+
+/* services */
+.svc{display:grid;gap:16px;grid-template-columns:1fr}
+@media (min-width:700px){.svc{grid-template-columns:repeat(3,1fr)}}
+.svc .card h3{display:flex;align-items:center;gap:10px}
+
+/* catering band */
+.band{background:linear-gradient(135deg,#2d241e,#4a2a1a);color:#f8ecdc}
+.band h2{color:#ffd9a8}
+.band .grid{display:grid;gap:28px;align-items:center}
+@media (min-width:860px){.band .grid{grid-template-columns:3fr 2fr}}
+.band ul{padding-left:1.2em}
+.band .panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius);padding:22px}
+.band .panel p{margin-bottom:.6em}
+.band .btn-primary{width:100%}
+
+/* history */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--ember);max-width:44em}
+.timeline li{position:relative;padding:0 0 22px 22px}
+.timeline li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.timeline b{display:block;color:var(--red);font-family:Georgia,serif;font-size:1.2rem}
+
+/* placeholder */
+.placeholder{border:2px dashed #c9a57d;background:#fff6e8;border-radius:var(--radius);padding:28px;text-align:center;color:#6b4a26}
+.placeholder strong{display:block;font-size:1.1rem;margin-bottom:4px}
+
+/* visit */
+.visit{display:grid;gap:24px}
+@media (min-width:860px){.visit{grid-template-columns:1fr 1fr}}
+.hours{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.hours th,.hours td{text-align:left;padding:12px 16px;border-top:1px solid var(--line)}
+.hours tr:first-child th,.hours tr:first-child td{border-top:0}
+.hours tr.today{background:#fdebd6}
+.map-card{background:repeating-linear-gradient(45deg,#efe3d0 0 12px,#f6ecdc 12px 24px);border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;justify-content:center;gap:12px;min-height:240px}
+.map-card address{font-style:normal;font-size:1.15rem;font-weight:600;background:var(--paper);padding:14px 16px;border-radius:10px;border:1px solid var(--line)}
+.btn-row{display:flex;flex-wrap:wrap;gap:10px}
+
+footer{background:#1d1612;color:#d9ccba;padding:36px 0 96px;font-size:.92rem}
+footer a{color:#ffd9a8}
+footer .cols{display:grid;gap:20px}
+@media (min-width:760px){footer .cols{grid-template-columns:2fr 1fr 1fr}footer{padding-bottom:36px}}
+
+/* mobile sticky action bar */
+.actionbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1fr;background:var(--paper);border-top:1px solid var(--line);box-shadow:0 -4px 14px rgba(0,0,0,.08);padding:8px 8px calc(8px + env(safe-area-inset-bottom))}
+.actionbar a{display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--red);font-weight:700;font-size:.8rem;padding:6px 0;min-height:48px;justify-content:center}
+.actionbar a.main{background:var(--red);color:#fff;border-radius:12px}
+@media (min-width:760px){.actionbar{display:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Bar-B-Q Ranch. This is not Bar-B-Q Ranch's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=bar-b-q-ranch" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample" role="note">Sample homepage design prepared for Bar-B-Q Ranch. This is not the restaurant's official website. <a href="[GET-STARTED-LINK]">Like it? Get started</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Bar-B-Q Ranch home">
+      <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 3 4 4.5 4 8a4 4 0 0 1-8 0c0-1.6.8-2.6 1.6-3.4C10 8 10.5 9.5 11 10c.3-2.6.2-5.4 1-8z"/><path d="M4 21h16M6 17h12"/></svg>
+      Bar-B-Q Ranch
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#services">Dine-in &amp; Take-out</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#visit">Hours &amp; Directions</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call" href="tel:+15404343296" aria-label="Call Bar-B-Q Ranch at (540) 434-3296">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      <span>(540) 434-3296</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <svg class="hero-flames" viewBox="0 0 24 24" aria-hidden="true" fill="#fff"><path d="M12 1c1.2 3.6 5 5.4 5 9.6a5 5 0 0 1-10 0c0-2 1-3.2 2-4.2.5 1.6 1.1 3.4 1.7 4 .4-3.2.3-6.6 1.3-9.4z"/></svg>
+    <div class="wrap">
+      <span class="tag">On Route 11 North in Harrisonburg</span>
+      <h1 id="hero-title">Good Food. Quick Service. Since 1947.</h1>
+      <p class="lead">Harrisonburg's pork barbecue landmark. Bar-B-Q sandwiches with cole slaw on a warm bun, country-style fried chicken, ribs and real ice cream milkshakes, served in our dining room, at your car, or to go.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="tel:+15404343296">Call ahead to order</a>
+        <a class="btn btn-ghost" href="#menu">See the menu</a>
+      </div>
+      <p class="status" id="open-status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span>Open daily, 11 a.m. to 8 p.m.</span></p>
+    </div>
+  </section>
+
+  <div class="wrap facts">
+    <ul>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>Open daily</strong><span>11 a.m. to 8 p.m.</span></div></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><div><strong>Dining room</strong><span>Plus outdoor dining</span></div></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/><path d="M7 11l1.5-4h7L17 11"/></svg><div><strong>Curb service</strong><span>Order from your car</span></div></li>
+      <li><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><div><strong>Take-out</strong><span>Bulk orders &amp; delivery too</span></div></li>
+    </ul>
+  </div>
+
+  <section aria-labelledby="fav-title">
+    <div class="wrap">
+      <h2 id="fav-title">Ranch favorites</h2>
+      <p class="intro">We're famous for pork barbecue sandwiches, and we've been specializing in pork barbeque, cole slaw and lots of other menu favorites ever since.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 10c0-3 4-5 9-5s9 2 9 5z"/><path d="M3 14h18M4 18c0 1 1 1.5 2 1.5h12c1 0 2-.5 2-1.5v-1H4z"/></svg></div>
+          <h3>Bar-B-Q Sandwich</h3>
+          <p>Pork barbecue served with cole slaw on a warm bun.</p>
+          <span class="price">$5.60</span>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h16l-1.5 7h-13z"/><path d="M8 12c0-3 1-5 4-5s4 2 4 5"/></svg></div>
+          <h3>Bar-B-Q Dinner</h3>
+          <p>Served with fries, cole slaw and hush puppies.</p>
+          <span class="price">$12.40</span>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 4a5 5 0 0 1 3 9l-6 6-3-3 1-2-2-2-2 1-1-1c3-3 5-8 10-8z"/></svg></div>
+          <h3>Country Fried Chicken</h3>
+          <p>Quarter or half chicken, served with fries, cole slaw and a dinner roll.</p>
+          <span class="price">From $12.40</span>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 8h10l-1.5 13h-7z"/><path d="M6 8c0-2.5 2.7-4 6-4s6 1.5 6 4M12 4l2-3"/></svg></div>
+          <h3>Milk Shakes</h3>
+          <p>Made with real milk and flavored with real ice cream. Malt is 50&cent; extra.</p>
+          <span class="price">$6.00</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <h2 id="menu-title">Our menu</h2>
+      <p class="intro">The whole menu, easy to read on your phone. No PDF to download or pinch-zoom. All prices include tax.</p>
+      <nav class="menu-tools" aria-label="Menu sections">
+        <a href="#m-sandwiches">Sandwiches</a><a href="#m-dinners">Dinners</a><a href="#m-sides">Sides</a><a href="#m-sweets">Shakes &amp; Sweets</a><a href="#m-bulk">Bulk Take-Out</a><a href="#m-drinks">Drinks</a>
+      </nav>
+      <div class="menu-grid">
+        <details id="m-sandwiches" open>
+          <summary>Sandwiches</summary>
+          <ul class="menu-list">
+            <li><span class="n">Bar-B-Q<span class="d">Pork barbecue served with cole slaw on a warm bun</span></span><span class="lead-dots"></span><span class="p">$5.60</span></li>
+            <li><span class="n">Beef Brisket</span><span class="lead-dots"></span><span class="p">$7.00</span></li>
+            <li><span class="n">Bar-B-Q Rib Sandwich</span><span class="lead-dots"></span><span class="p">$8.40</span></li>
+            <li><span class="n">Steak Sub<span class="d">With peppers, onions &amp; cheese</span></span><span class="lead-dots"></span><span class="p">$8.50</span></li>
+            <li><span class="n">Hot Dog<span class="d">With chili $4.00 &middot; with chili &amp; cole slaw $4.25</span></span><span class="lead-dots"></span><span class="p">$3.30</span></li>
+            <li><span class="n">Foot Long Hot Dog<span class="d">With chili $6.15 &middot; with chili &amp; cole slaw $6.65</span></span><span class="lead-dots"></span><span class="p">$5.15</span></li>
+            <li><span class="n">Hamburger</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Cheeseburger</span><span class="lead-dots"></span><span class="p">$6.50</span></li>
+            <li><span class="n">Grilled Chicken</span><span class="lead-dots"></span><span class="p">$7.00</span></li>
+            <li><span class="n">Chicken Breast Fillet</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Fish Fillet</span><span class="lead-dots"></span><span class="p">$7.40</span></li>
+            <li><span class="n">Bacon, Lettuce and Tomato</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Ham and Cheese</span><span class="lead-dots"></span><span class="p">$5.20</span></li>
+            <li><span class="n">Grilled Cheese</span><span class="lead-dots"></span><span class="p">$3.50</span></li>
+            <li><span class="n">Peanut Butter and Jelly</span><span class="lead-dots"></span><span class="p">$3.50</span></li>
+          </ul>
+          <p class="note">Extra tomato $0.75 &middot; Extra cheese $0.50</p>
+        </details>
+
+        <details id="m-dinners" open>
+          <summary>Dinners</summary>
+          <ul class="menu-list">
+            <li><span class="n">Bar-B-Q<span class="d">Served with fries, cole slaw and hush puppies</span></span><span class="lead-dots"></span><span class="p">$12.40</span></li>
+            <li><span class="n">Country Fried Chicken, &frac14;</span><span class="lead-dots"></span><span class="p">$12.40</span></li>
+            <li><span class="n">Country Fried Chicken, &frac12;<span class="d">All breast meat $1.80 extra per piece</span></span><span class="lead-dots"></span><span class="p">$15.55</span></li>
+            <li><span class="n">&frac12; Bar-B-Q Chicken</span><span class="lead-dots"></span><span class="p">$19.85</span></li>
+            <li><span class="n">Bar-B-Q Pork Ribs<span class="d">&frac12; rack $23.00</span></span><span class="lead-dots"></span><span class="p">Full $39.00</span></li>
+            <li><span class="n">Sizzling Rib Eye Steak</span><span class="lead-dots"></span><span class="p">$35.00</span></li>
+            <li><span class="n">Chicken Tenders</span><span class="lead-dots"></span><span class="p">$12.40</span></li>
+            <li><span class="n">Chicken Nuggets</span><span class="lead-dots"></span><span class="p">$9.50</span></li>
+            <li><span class="n">Wing Dings</span><span class="lead-dots"></span><span class="p">$20.50</span></li>
+            <li><span class="n">Flounder Dinner</span><span class="lead-dots"></span><span class="p">$16.10</span></li>
+            <li><span class="n">Shrimp Basket</span><span class="lead-dots"></span><span class="p">$15.50</span></li>
+            <li><span class="n">Oyster Basket</span><span class="lead-dots"></span><span class="p">$18.75</span></li>
+            <li><span class="n">Clam Dinner</span><span class="lead-dots"></span><span class="p">$9.95</span></li>
+          </ul>
+          <p class="note">Except for the Bar-B-Q dinner, the dinners above come with fries, cole slaw and a dinner roll.</p>
+          <ul class="menu-list">
+            <li><span class="n">Beef Brisket</span><span class="lead-dots"></span><span class="p">$13.80</span></li>
+            <li><span class="n">Grilled Chicken Sandwich</span><span class="lead-dots"></span><span class="p">$12.50</span></li>
+            <li><span class="n">Fish Fillet Sandwich</span><span class="lead-dots"></span><span class="p">$12.90</span></li>
+            <li><span class="n">Chicken Breast Sandwich</span><span class="lead-dots"></span><span class="p">$11.50</span></li>
+            <li><span class="n">Cheeseburger</span><span class="lead-dots"></span><span class="p">$12.00</span></li>
+            <li><span class="n">Hamburger</span><span class="lead-dots"></span><span class="p">$11.50</span></li>
+          </ul>
+          <p class="note">Sandwich dinners above are served with fries and cole slaw.</p>
+          <ul class="menu-list">
+            <li><span class="n">Fish &amp; Chips</span><span class="lead-dots"></span><span class="p">$13.00</span></li>
+            <li><span class="n">Open Face Hot Roast Beef Sandwich<span class="d">Served with mashed potatoes &amp; gravy</span></span><span class="lead-dots"></span><span class="p">$12.95</span></li>
+            <li><span class="n">Soup of the Day<span class="d">Bowl &middot; extra package of crackers $0.25</span></span><span class="lead-dots"></span><span class="p">$5.00</span></li>
+          </ul>
+          <p class="note">Substitute seasoned fries for $1.75.</p>
+        </details>
+
+        <details id="m-sides">
+          <summary>Side Orders</summary>
+          <ul class="menu-list">
+            <li><span class="n">French Fries<span class="d">Basket $10.80</span></span><span class="lead-dots"></span><span class="p">$3.00</span></li>
+            <li><span class="n">Seasoned French Fries<span class="d">Basket $12.85</span></span><span class="lead-dots"></span><span class="p">$4.75</span></li>
+            <li><span class="n">Onion Rings<span class="d">Basket $12.85</span></span><span class="lead-dots"></span><span class="p">$4.75</span></li>
+            <li><span class="n">Cheese Fries</span><span class="lead-dots"></span><span class="p">$5.00</span></li>
+            <li><span class="n">Mac &amp; Cheese</span><span class="lead-dots"></span><span class="p">$4.75</span></li>
+            <li><span class="n">Baked Potato</span><span class="lead-dots"></span><span class="p">$3.00</span></li>
+            <li><span class="n">Hash Browns (1)</span><span class="lead-dots"></span><span class="p">$1.20</span></li>
+            <li><span class="n">Fried Okra</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Fried Green Beans</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Fried Mushrooms</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Fried Zucchini Sticks</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Cheesesticks</span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Fried Pickles</span><span class="lead-dots"></span><span class="p">$7.00</span></li>
+            <li><span class="n">Jalape&ntilde;o Poppers</span><span class="lead-dots"></span><span class="p">$7.00</span></li>
+            <li><span class="n">Cole Slaw</span><span class="lead-dots"></span><span class="p">$2.50</span></li>
+            <li><span class="n">Applesauce</span><span class="lead-dots"></span><span class="p">$2.50</span></li>
+            <li><span class="n">Fruit Cup</span><span class="lead-dots"></span><span class="p">$5.75</span></li>
+            <li><span class="n">Side Salad</span><span class="lead-dots"></span><span class="p">$4.00</span></li>
+            <li><span class="n">Tossed Salad</span><span class="lead-dots"></span><span class="p">$7.00</span></li>
+            <li><span class="n">Chef Salad</span><span class="lead-dots"></span><span class="p">$13.00</span></li>
+          </ul>
+          <p class="note">Extra dressing (2 oz. cup) $1.50</p>
+        </details>
+
+        <details id="m-sweets">
+          <summary>Shakes &amp; Sweets</summary>
+          <ul class="menu-list">
+            <li><span class="n">Milk Shakes<span class="d">Made with real milk and flavored with real ice cream. Malt 50&cent; extra</span></span><span class="lead-dots"></span><span class="p">$6.00</span></li>
+            <li><span class="n">Ice Cream, Small Cone or Cup</span><span class="lead-dots"></span><span class="p">$3.00</span></li>
+            <li><span class="n">Ice Cream, Large Cone or Cup</span><span class="lead-dots"></span><span class="p">$4.00</span></li>
+            <li><span class="n">Funnel Cake<span class="d">With powdered sugar or cinnamon &middot; Large $5.50</span></span><span class="lead-dots"></span><span class="p">$4.50</span></li>
+            <li><span class="n">Delicious Pie<span class="d">With ice cream $7.75</span></span><span class="lead-dots"></span><span class="p">$5.25</span></li>
+          </ul>
+          <p class="note">Ask about our other desserts!</p>
+        </details>
+
+        <details id="m-bulk">
+          <summary>Take-Out Bulk Items</summary>
+          <ul class="menu-list">
+            <li><span class="n">Bar-B-Q<span class="d">&frac12; lb $10.80</span></span><span class="lead-dots"></span><span class="p">lb $17.00</span></li>
+            <li><span class="n">Beef Brisket</span><span class="lead-dots"></span><span class="p">lb $20.00</span></li>
+            <li><span class="n">Cole Slaw<span class="d">&frac12; pint $4.00 &middot; pint $7.00</span></span><span class="lead-dots"></span><span class="p">quart $13.00</span></li>
+            <li><span class="n">Hush Puppies<span class="d">&frac12; dozen $2.00</span></span><span class="lead-dots"></span><span class="p">dozen $4.00</span></li>
+            <li><span class="n">Country Style Fried Chicken<span class="d">3 pc $10.35 &middot; 5 pc $14.50 &middot; 10 pc $28.00</span></span><span class="lead-dots"></span><span class="p">15 pc $40.00</span></li>
+            <li><span class="n">Chicken Breast</span><span class="lead-dots"></span><span class="p">$4.65</span></li>
+            <li><span class="n">Dinner Rolls<span class="d">2 for $1.00 &middot; 4 for $2.00</span></span><span class="lead-dots"></span><span class="p">6 for $3.00</span></li>
+            <li><span class="n">Soup<span class="d">Pint $6.25 &middot; quart $11.65</span></span><span class="lead-dots"></span><span class="p">gallon $41.00</span></li>
+          </ul>
+          <p class="note">Save time: call ahead for bulk take-out items at <a href="tel:+15404343296">(540) 434-3296</a>.</p>
+        </details>
+
+        <details id="m-drinks">
+          <summary>Drinks</summary>
+          <ul class="menu-list">
+            <li><span class="n">Fountain sodas, iced tea, pink lemonade, coffee, milk or hot chocolate<span class="d">Small</span></span><span class="lead-dots"></span><span class="p">$2.50</span></li>
+            <li><span class="n">&nbsp;<span class="d">Large</span></span><span class="lead-dots"></span><span class="p">$3.50</span></li>
+          </ul>
+          <p class="note">Beer is also available.</p>
+        </details>
+      </div>
+      <p class="menu-foot">All prices include tax. Prices subject to change without notice. All dinners and sandwiches can be prepared for take-out. <em>Menu shown from the July 2026 menu.</em></p>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <h2 id="svc-title">Eat here, at your car, or at home</h2>
+      <div class="svc">
+        <article class="card">
+          <h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="var(--red)" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/></svg>Dining room</h3>
+          <p>Friendly service in a cozy dining room, with outdoor dining too. Free Wi-Fi, and beer is available.</p>
+        </article>
+        <article class="card">
+          <h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="var(--red)" stroke-width="2"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="7.5" cy="18.5" r="1.5"/><circle cx="16.5" cy="18.5" r="1.5"/></svg>Curbside service</h3>
+          <p>Pull in on Route 11 North and we'll bring it out to your car, the way we have since the 1960s.</p>
+        </article>
+        <article class="card">
+          <h3><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="var(--red)" stroke-width="2"><path d="M6 7h12l-1 13H7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Take-out &amp; delivery</h3>
+          <p>Take-out and bulk take-out. Call ahead to save time. Delivery is also available.</p>
+          <a class="btn btn-dark" href="[DELIVERY-ORDER-LINK]">Order delivery <span class="sr">(placeholder link)</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="catering" aria-labelledby="cat-title">
+    <div class="wrap grid">
+      <div>
+        <h2 id="cat-title">Catering for your next event</h2>
+        <p>We have catered formal and informal weddings, parties, and sports events. Pork barbecue by the pound, fried chicken by the bucket, cole slaw by the quart: Bar-B-Q Ranch favorites, made for a crowd.</p>
+        <ul>
+          <li>Weddings, formal and informal</li>
+          <li>Parties</li>
+          <li>Sports events and team dinners</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <p><strong>Get a quote</strong></p>
+        <p>Call for more information and a quote. Ask for Faye.</p>
+        <a class="btn btn-primary" href="tel:+15404343296">Call (540) 434-3296</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="hist-title">
+    <div class="wrap">
+      <h2 id="hist-title">A Route 11 landmark since 1947</h2>
+      <p class="intro">Bar-B-Q Ranch started as a take-out stand on Route 11 and has been feeding locals and travelers ever since.</p>
+      <ol class="timeline">
+        <li><b>1947</b>Eugene and Jean Heatwole Taylor open Bar-B-Q Ranch.</li>
+        <li><b>1966</b>Curb service and sit-down seating are added.</li>
+        <li><b>1984</b>Faye Bland reopens the Ranch on October 1, 1984, and has owned it ever since.</li>
+        <li><b>Today</b>Same spot, same pork barbecue. Pick up a bottle of Faye's Famous Bar-B-Q Sauce to enjoy at home.</li>
+      </ol>
+      <p style="margin-top:12px">Also great for gifts: Faye's sauce, Bar-B-Q Ranch T-shirts, gift certificates, magnets, stickers and mugs.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="rev-title">
+    <div class="wrap">
+      <h2 id="rev-title">What our customers say</h2>
+      <div class="placeholder" role="note">
+        <strong>[Your reviews here]</strong>
+        Placeholder: add real customer reviews you have permission to use, or a link to your review pages.
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <h2 id="visit-title">Hours &amp; directions</h2>
+      <div class="visit">
+        <div>
+          <table class="hours" aria-describedby="hours-note">
+            <caption class="sr">Opening hours</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td>11 a.m. – 8 p.m.</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>11 a.m. – 8 p.m.</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>11 a.m. – 8 p.m.</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>11 a.m. – 8 p.m.</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>11 a.m. – 8 p.m.</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>11 a.m. – 8 p.m.</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>11 a.m. – 8 p.m.</td></tr>
+            </tbody>
+          </table>
+          <p id="hours-note" style="margin-top:10px;color:var(--muted);font-size:.92rem">Closed on Thanksgiving, Christmas &amp; New Year's Day.</p>
+        </div>
+        <div class="map-card">
+          <address>3311 N. Valley Pike (Rt. 11 North)<br>Harrisonburg, VA 22802</address>
+          <div class="btn-row">
+            <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=3311+N+Valley+Pike+Harrisonburg+VA+22802" rel="noopener">Get directions</a>
+            <a class="btn btn-primary" href="tel:+15404343296">Call (540) 434-3296</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <p><strong style="color:#fff;font-family:Georgia,serif;font-size:1.2rem">Bar-B-Q Ranch</strong><br>Good Food... Quick Service... Since 1947</p>
+      <p>3311 N. Valley Pike, Harrisonburg, VA 22802<br><a href="tel:+15404343296">(540) 434-3296</a></p>
+    </div>
+    <div>
+      <p><strong style="color:#fff">Hours</strong><br>Open daily<br>11 a.m. – 8 p.m.</p>
+    </div>
+    <div>
+      <p><strong style="color:#fff">Follow us</strong><br><a href="[SOCIAL-LINK]">[Social media link]</a></p>
+    </div>
+  </div>
+  <div class="wrap"><p style="margin-top:16px;font-size:.82rem">Sample design. Menu, prices and hours taken from Bar-B-Q Ranch's published July 2026 menu and website. Items in [brackets] are placeholders.</p></div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="main" href="tel:+15404343296"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call</a>
+  <a href="#menu"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Menu</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=3311+N+Valley+Pike+Harrisonburg+VA+22802" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Directions</a>
+</nav>
+
+<script>
+(function(){
+  // Open/closed status in restaurant local time (America/New_York). Holidays not handled.
+  try{
+    var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date());
+    var wd=parts.find(function(p){return p.type==='weekday'}).value;
+    var hr=parseInt(parts.find(function(p){return p.type==='hour'}).value,10)%24;
+    var day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(wd);
+    var open=hr>=11&&hr<20;
+    var el=document.getElementById('open-status');
+    el.querySelector('.dot').classList.add(open?'open':'closed');
+    el.lastElementChild.textContent=open?'Open now until 8 p.m.':'Closed now. Open daily 11 a.m. to 8 p.m.';
+    var row=document.querySelector('tr[data-day="'+day+'"]');
+    if(row){row.classList.add('today');row.querySelector('th').insertAdjacentHTML('beforeend',' <span class="sr">(today)</span>');}
+  }catch(e){}
+  // Open a collapsed menu section when jumped to
+  document.querySelectorAll('.menu-tools a').forEach(function(a){
+    a.addEventListener('click',function(){var d=document.querySelector(a.getAttribute('href'));if(d)d.open=true;});
+  });
+})();
+</script>
+</body>
+</html>
