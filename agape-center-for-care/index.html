@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agape Center for Care | Daycare &amp; Preschool in Harrisonburg, VA</title>
+<meta name="description" content="Agape Center for Care is a daycare and preschool in Harrisonburg, VA, accepting children of all abilities from 6 weeks to pre-kindergarten. Call (540) 214-2661.">
+<meta name="theme-color" content="#2f5d50">
+<style>
+:root{
+  --green:#2f5d50; --green-dk:#21443a; --sun:#f6b93b; --coral:#e8735a; --sky:#cfe7ef;
+  --cream:#fff8ee; --ink:#1f2a28; --muted:#4f5b58; --white:#fff; --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:1.05rem}
+img,svg{max-width:100%}
+a{color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:10px;top:10px}
+.placeholder{background:#fff3c4;border:1px dashed #b8860b;padding:0 6px;border-radius:4px;font-size:.92em}
+
+/* Header */
+header{background:var(--white);position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green-dk);font-weight:800;font-size:1.15rem;line-height:1.1}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.78rem}
+.nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+.nav ul a{text-decoration:none;color:var(--ink);font-weight:600}
+.nav ul a:hover{color:var(--coral)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;min-height:48px;border:2px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:#c2462e;color:#fff}
+.btn-primary:hover{background:#a63a25}
+.btn-outline{border-color:var(--green);color:var(--green);background:#fff}
+.btn-light{background:#fff;color:var(--green-dk)}
+.call-top{display:none}
+@media(min-width:860px){.nav ul{display:flex}.call-top{display:inline-flex}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--sky);padding:56px 0 72px}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;z-index:0}
+.hero::before{width:320px;height:320px;background:var(--sun);opacity:.55;right:-90px;top:-90px}
+.hero::after{width:220px;height:220px;background:#fff;opacity:.6;left:-80px;bottom:-110px}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:36px;align-items:center}
+.eyebrow{display:inline-block;background:#fff;color:var(--green-dk);font-weight:700;font-size:.85rem;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.1;margin:0 0 16px;color:var(--green-dk);letter-spacing:-.02em}
+.hero p.lead{font-size:1.15rem;color:#2c3a37;max-width:36rem;margin:0 0 26px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{display:none}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.2fr .8fr}.hero-art{display:block}}
+
+/* Quick facts */
+.facts{margin-top:-36px;position:relative;z-index:2}
+.facts ul{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.facts li{background:#fff;border-radius:var(--radius);padding:18px;box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.facts strong{display:block;color:var(--green-dk);font-size:1.05rem}
+.facts span{color:var(--muted);font-size:.92rem}
+@media(min-width:860px){.facts ul{grid-template-columns:repeat(4,1fr)}}
+
+section{padding:72px 0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2;margin:0 0 12px;color:var(--green-dk)}
+.section-intro{color:var(--muted);max-width:40rem;margin:0 0 32px}
+
+/* Rooms */
+.rooms{display:grid;gap:16px;grid-template-columns:1fr}
+.room{background:#fff;border-radius:var(--radius);padding:22px;border-top:6px solid var(--c,var(--green));display:flex;flex-direction:column;gap:4px}
+.room h3{margin:0;font-size:1.25rem}
+.room .age{color:var(--muted)}
+.room .price{font-size:1.5rem;font-weight:800;color:var(--green-dk);margin-top:8px}
+.room .price span{font-size:.95rem;font-weight:600;color:var(--muted)}
+@media(min-width:600px){.rooms{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.rooms{grid-template-columns:repeat(5,1fr)}}
+.note{font-size:.92rem;color:var(--muted);margin-top:18px}
+
+/* Story */
+.story{background:var(--green);color:#fff}
+.story h2{color:#fff}
+.story .grid{display:grid;gap:32px}
+.story blockquote{margin:0;background:rgba(255,255,255,.1);border-left:6px solid var(--sun);padding:22px 24px;border-radius:0 var(--radius) var(--radius) 0;font-size:1.08rem}
+.story p{color:#eef5f2}
+@media(min-width:860px){.story .grid{grid-template-columns:1fr 1fr}}
+
+/* Why */
+.why{display:grid;gap:18px}
+.why div{background:#fff;border-radius:var(--radius);padding:24px}
+.why h3{margin:12px 0 6px;font-size:1.15rem}
+.why p{margin:0;color:var(--muted)}
+.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center}
+@media(min-width:760px){.why{grid-template-columns:repeat(3,1fr)}}
+
+/* Steps */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.steps li{counter-increment:s;background:#fff;border-radius:var(--radius);padding:22px 22px 22px 76px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:var(--sun);color:var(--ink);font-weight:800;display:grid;place-items:center}
+.steps h3{margin:0 0 4px;font-size:1.1rem}
+.steps p{margin:0;color:var(--muted)}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+
+.reviews{background:#fff;border-radius:var(--radius);padding:32px;text-align:center;border:2px dashed #d9cdb8}
+
+/* Contact */
+.contact{background:var(--sky)}
+.contact .grid{display:grid;gap:24px}
+.card{background:#fff;border-radius:var(--radius);padding:26px}
+.card h3{margin-top:0}
+.card dl{margin:0}
+.card dt{font-weight:700;color:var(--green-dk);margin-top:12px}
+.card dd{margin:2px 0 0}
+@media(min-width:860px){.contact .grid{grid-template-columns:1fr 1fr}}
+
+footer{background:var(--green-dk);color:#d9e6e1;padding:36px 0 110px;font-size:.92rem}
+footer a{color:#fff}
+@media(min-width:860px){footer{padding-bottom:36px}}
+
+/* Mobile action bar */
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.12)}
+.mobile-bar .btn{padding:12px}
+@media(min-width:860px){.mobile-bar{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Agape Center for Care. This is not Agape Center for Care's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=agape-center-for-care" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Agape Center for Care home">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#2f5d50"/><path d="M20 30s-9-5.6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.4-9 12-9 12z" fill="#f6b93b"/></svg>
+      <span>Agape Center for Care<small>Daycare &amp; Preschool · Harrisonburg, VA</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#rooms">Rooms &amp; Fees</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#apply">Enroll</a></li>
+        <li><a href="#contact">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary call-top" href="tel:+15402142661">Call (540) 214-2661</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Ages 6 weeks to pre-kindergarten</span>
+        <h1 id="hero-title">Loving care for every child, of every ability.</h1>
+        <p class="lead">Agape Center for Care is a daycare &amp; preschool in Harrisonburg, founded by two local families who saw the need for quality care in our area, for all kids, regardless of their needs.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#apply">Apply for child care</a>
+          <a class="btn btn-outline" href="tel:+15402142661">Call (540) 214-2661</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 320 280">
+          <rect x="40" y="150" width="70" height="70" rx="12" fill="#e8735a"/>
+          <rect x="125" y="150" width="70" height="70" rx="12" fill="#2f5d50"/>
+          <rect x="210" y="150" width="70" height="70" rx="12" fill="#f6b93b"/>
+          <rect x="82" y="72" width="70" height="70" rx="12" fill="#f6b93b"/>
+          <rect x="168" y="72" width="70" height="70" rx="12" fill="#e8735a"/>
+          <rect x="125" y="0" width="70" height="66" rx="12" fill="#2f5d50"/>
+          <text x="75" y="197" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">A</text>
+          <text x="160" y="197" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" font-family="system-ui,sans-serif">B</text>
+          <text x="245" y="197" text-anchor="middle" font-size="34" font-weight="800" fill="#1f2a28" font-family="system-ui,sans-serif">C</text>
+          <path d="M160 46s-14-8.6-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 9.4-14 18-14 18z" fill="#f6b93b"/>
+          <rect x="20" y="226" width="280" height="10" rx="5" fill="#2f5d50" opacity=".25"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap facts">
+    <ul>
+      <li><strong>6 weeks – Pre-K</strong><span>Newborns through preschool</span></li>
+      <li><strong>All abilities</strong><span>Every child is welcome</span></li>
+      <li><strong>7:30 am – 5:30 pm</strong><span>Open <span class="placeholder">[confirm days, e.g. Mon–Fri]</span></span></li>
+      <li><strong>Sibling discounts</strong><span>Ask us for details</span></li>
+    </ul>
+  </div>
+
+  <section id="rooms" aria-labelledby="rooms-title">
+    <div class="wrap">
+      <h2 id="rooms-title">Rooms &amp; Fees</h2>
+      <p class="section-intro">Weekly tuition by age group. <em>Love grows little seeds to mighty trees.</em></p>
+      <div class="rooms">
+        <article class="room" style="--c:#e8735a"><h3>Newborns</h3><span class="age">6 weeks – 7 months</span><p class="price">$270 <span>/ week</span></p></article>
+        <article class="room" style="--c:#f6b93b"><h3>Infants</h3><span class="age">8 – 15 months</span><p class="price">$270 <span>/ week</span></p></article>
+        <article class="room" style="--c:#2f5d50"><h3>Toddlers</h3><span class="age">16 – 23 months</span><p class="price">$260 <span>/ week</span></p></article>
+        <article class="room" style="--c:#7bb7c9"><h3>Twos</h3><span class="age">24 – 36 months</span><p class="price">$240 <span>/ week</span></p></article>
+        <article class="room" style="--c:#e8735a"><h3>Preschool</h3><span class="age">3 years – Kindergarten</span><p class="price">$230 <span>/ week</span></p></article>
+      </div>
+      <p class="note">Sibling discounts available. <span class="placeholder">[Confirm these rates are current before publishing]</span></p>
+    </div>
+  </section>
+
+  <section class="story" id="story" aria-labelledby="story-title">
+    <div class="wrap grid">
+      <div>
+        <h2 id="story-title">First neighbors, then friends, now business partners.</h2>
+        <p>Agape Center for Care was founded by two local families who both have young children and realized the need for quality care in our area. In addition, one of the families has a child with special needs and is very passionate about having a place of care for all kids regardless of their needs.</p>
+      </div>
+      <blockquote>
+        <p style="margin-top:0"><strong>Our vision</strong></p>
+        <p style="margin-bottom:0">We envision a world where every child receives the care and support they need to thrive. We are committed to providing high-quality child care services that promote the physical, emotional, and cognitive development of each child in our care.</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 id="why-title">Why families choose Agape</h2>
+      <p class="section-intro">A daycare &amp; preschool built around helping each child grow.</p>
+      <div class="why">
+        <div>
+          <span class="icon" style="background:#fde3dc" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#e8735a"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></svg></span>
+          <h3>Children of all abilities</h3>
+          <p>Our center accepts children of all abilities, from 6 weeks to pre-kindergarten.</p>
+        </div>
+        <div>
+          <span class="icon" style="background:#fdf0cf" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#c98a0c"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></span>
+          <h3>Experienced teachers</h3>
+          <p>Our teachers are highly trained &amp; CPR certified, with years of experience helping children realize their potential.</p>
+        </div>
+        <div>
+          <span class="icon" style="background:#dbeee6" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#2f5d50"><path d="M7 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm10 0a3 3 0 1 1 0-6 3 3 0 0 1 0 6zM2 19c0-3 2.5-5 5-5s5 2 5 5zm10 0c0-3 2.5-5 5-5s5 2 5 5z"/></svg></span>
+          <h3>Family-founded</h3>
+          <p>Started by two local families with young children of their own, plus sibling discounts for growing families.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" aria-labelledby="apply-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="apply-title">How to enroll</h2>
+      <p class="section-intro">Getting started takes just a few minutes.</p>
+      <ol class="steps">
+        <li><h3>Call or visit</h3><p>Ring <a href="tel:+15402142661">(540) 214-2661</a> with questions about rooms and openings.</p></li>
+        <li><h3>Apply online</h3><p>Fill out our Child Care Application from your phone or computer.</p></li>
+        <li><h3>We'll be in touch</h3><p><span class="placeholder">[Describe your next step, e.g. tour or waitlist]</span></p></li>
+      </ol>
+      <p style="margin-top:24px"><a class="btn btn-primary" href="#" data-placeholder="existing-application-link">Apply today <span class="placeholder" style="background:#fff;color:#7a5a00">[link to your current application form]</span></a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="reviews-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="reviews-title">What families say</h2>
+      <div class="reviews"><p class="placeholder" style="display:inline-block;margin:0">[Your reviews here: real quotes from families, with their permission]</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap grid">
+      <div>
+        <h2 id="contact-title">Come visit us</h2>
+        <p>We'd love to show you around and answer your questions. Give us a call or send an email.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+15402142661">Call (540) 214-2661</a>
+          <a class="btn btn-light" href="mailto:agapecenterforcare@gmail.com">Email us</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Agape Center for Care</h3>
+        <dl>
+          <dt>Address</dt>
+          <dd>167 Massanetta Springs Rd<br>Harrisonburg, VA 22801<br><a href="https://maps.google.com/?q=167+Massanetta+Springs+Rd,+Harrisonburg,+VA+22801" rel="noopener">Get directions</a></dd>
+          <dt>Hours</dt>
+          <dd>7:30 am – 5:30 pm <span class="placeholder">[confirm days]</span></dd>
+          <dt>Phone</dt>
+          <dd><a href="tel:+15402142661">(540) 214-2661</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:agapecenterforcare@gmail.com">agapecenterforcare@gmail.com</a></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Agape Center for Care</strong> · Daycare &amp; Preschool · 167 Massanetta Springs Rd, Harrisonburg, VA 22801 · <a href="tel:+15402142661">(540) 214-2661</a></p>
+    <p>Sample homepage concept prepared for Agape Center for Care. Highlighted items are placeholders to confirm.</p>
+  </div>
+</footer>
+
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a class="btn btn-primary" href="tel:+15402142661">Tap to call</a>
+  <a class="btn btn-outline" href="#apply">Apply</a>
+</nav>
+</body>
+</html>
