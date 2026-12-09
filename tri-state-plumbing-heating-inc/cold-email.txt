@@ -1,0 +1,11 @@
+Subject: A sample homepage for Tri-State Plumbing & Heating
+
+Hi,
+
+I looked at tri-stateplumbing.weebly.com and noticed the site isn't set up for phones, which is where most local searches happen. It's also missing all 4 of the standard browser security protections.
+
+I'm Ashton Haynes, a web developer based in Manassas Park, Virginia. I work with small businesses across the US, and my background is in IT security (B.A.S. in Information Management, Security & Network Assurance, IT forensics, from Palm Beach State College).
+
+I put together a free sample homepage for you: {{PREVIEW_URL}}. It uses your own services, from gas piping and well pumps to water softeners, and your "quality service at an honest price" message, with a tap-to-call button. There's no obligation.
+
+Would you be open to a quick call about it?
