@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shenandoah Valley Child Development Center | Child Care in Harrisonburg, VA</title>
+<meta name="description" content="Play-based early childhood education and care in Harrisonburg, Virginia. Full-time daycare for infants through preschool, plus before and after care. Call (540) 879-1155.">
+<style>
+:root{
+  --green:#2f6b4f; --green-dk:#1f4d38; --sun:#f2b544; --sky:#d9ecf2; --cream:#fbf7ef;
+  --ink:#1f2a24; --muted:#4d5a52; --white:#fff; --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:1.05rem}
+a{color:var(--green-dk)}
+img,svg{display:block}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:8px 14px;z-index:10}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* Header */
+header{background:var(--white);border-bottom:1px solid #e7e1d4;position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;line-height:1.2}
+.brand small{display:block;font-weight:500;color:var(--muted);font-size:.8rem}
+.mark{width:40px;height:40px;flex:none}
+.nav ul{display:flex;gap:22px;list-style:none}
+.nav ul a{text-decoration:none;color:var(--ink);font-weight:500}
+.nav ul a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;border:0;font-size:1rem;cursor:pointer}
+.btn:hover{background:var(--green-dk)}
+.btn-ghost{background:transparent;color:var(--green-dk);border:2px solid var(--green)}
+.btn-ghost:hover{background:var(--green);color:#fff}
+.call-sm{white-space:nowrap}
+@media (max-width:760px){.nav ul{display:none}.brand span{font-size:.95rem}}
+
+/* Hero */
+.hero{background:var(--sky);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:72px}
+.eyebrow{display:inline-block;background:var(--white);color:var(--green-dk);font-weight:600;font-size:.85rem;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin-bottom:16px;letter-spacing:-.01em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:34em;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{width:100%;max-width:380px;margin-left:auto}
+.hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:60px}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:64px}.hero-art{max-width:240px;margin:0 auto;order:-1}}
+
+/* Quick facts */
+.facts{background:var(--cream)}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:32px 0}
+.facts li{background:var(--white);border-radius:var(--radius);padding:20px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 1px 0 #e7e1d4}
+.facts strong{display:block}
+.facts span{color:var(--muted);font-size:.95rem}
+.ico{width:40px;height:40px;flex:none;border-radius:12px;background:var(--sky);display:grid;place-items:center}
+.ico svg{width:22px;height:22px}
+@media (max-width:760px){.facts ul{grid-template-columns:1fr}}
+
+/* Sections */
+section{padding:64px 0}
+h2{font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.2;margin-bottom:12px}
+.intro{color:var(--muted);max-width:40em;margin-bottom:36px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--white);border-radius:var(--radius);padding:28px;border-top:6px solid var(--sun)}
+.card:nth-child(2){border-top-color:var(--green)}
+.card:nth-child(3){border-top-color:#6fb3c8}
+.card h3{font-size:1.25rem;margin:14px 0 8px}
+.card p{color:var(--muted)}
+.tag{display:inline-block;margin-top:14px;font-size:.85rem;font-weight:600;background:var(--cream);padding:4px 12px;border-radius:999px}
+@media (max-width:900px){.cards{grid-template-columns:1fr}}
+
+.approach{background:var(--green);color:#fff}
+.approach .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.approach .intro{color:#e3efe8}
+.approach ul{list-style:none;display:grid;gap:14px}
+.approach li{background:rgba(255,255,255,.1);border-radius:14px;padding:16px 18px}
+.approach li strong{color:var(--sun)}
+@media (max-width:760px){.approach .wrap{grid-template-columns:1fr;gap:24px}}
+
+.placeholder{border:2px dashed #b9ae97;border-radius:var(--radius);padding:28px;text-align:center;color:var(--muted);background:var(--white)}
+
+/* Visit / contact */
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:20px 0 28px}
+.info dt{font-weight:700}
+.info dd{color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted);font-style:italic}
+form{background:var(--white);border-radius:var(--radius);padding:28px;display:grid;gap:14px}
+label{font-weight:600;font-size:.95rem}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1.5px solid #c9c1b0;border-radius:10px;background:#fff;color:var(--ink);margin-top:4px}
+textarea{min-height:96px;resize:vertical}
+@media (max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#d7ddd9;padding:32px 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Shenandoah Valley Child Development Center. This is not Shenandoah Valley Child Development Center's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=shenandoah-valley-child-development-cent" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Shenandoah Valley Child Development Center, home">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#d9ecf2"/><circle cx="27" cy="13" r="5" fill="#f2b544"/><path d="M0 30 L12 18 L20 25 L28 16 L40 28 V40 H0Z" fill="#2f6b4f"/></svg>
+      <span>Shenandoah Valley<small>Child Development Center</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#approach">Our approach</a></li>
+        <li><a href="#visit">Hours &amp; visits</a></li>
+      </ul>
+    </nav>
+    <a class="btn call-sm" href="tel:+15408791155">Call us</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title" style="padding:0">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Child care in Harrisonburg, Virginia</p>
+        <h1 id="hero-title">Room to play, learn and grow, from infancy through preschool</h1>
+        <p class="lead">Shenandoah Valley Child Development Center provides early childhood education and care in a play-based learning environment, with full-time daycare and flexible before and after care, all year round.</p>
+        <div class="cta">
+          <a class="btn" href="#visit">Schedule a visit</a>
+          <a class="btn btn-ghost" href="tel:+15408791155">(540) 879-1155</a>
+        </div>
+      </div>
+      <svg class="hero-art" viewBox="0 0 300 260" role="img" aria-label="Illustration of colorful building blocks under a sun">
+        <circle cx="230" cy="60" r="38" fill="#f2b544"/>
+        <rect x="40" y="170" width="70" height="70" rx="10" fill="#2f6b4f"/>
+        <rect x="120" y="170" width="70" height="70" rx="10" fill="#6fb3c8"/>
+        <rect x="200" y="170" width="70" height="70" rx="10" fill="#e07a5f"/>
+        <rect x="80" y="95" width="70" height="70" rx="10" fill="#f2b544"/>
+        <rect x="160" y="95" width="70" height="70" rx="10" fill="#2f6b4f"/>
+        <rect x="120" y="20" width="70" height="70" rx="10" fill="#e07a5f"/>
+        <text x="75" y="217" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif">A</text>
+        <text x="155" y="217" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif">B</text>
+        <text x="235" y="217" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif">C</text>
+        <text x="115" y="142" font-size="34" font-weight="700" fill="#1f2a24" text-anchor="middle" font-family="system-ui,sans-serif">1</text>
+        <text x="195" y="142" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif">2</text>
+        <text x="155" y="67" font-size="34" font-weight="700" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif">3</text>
+      </svg>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 V30 C240 0 480 50 720 28 S1200 0 1440 30 V60Z" fill="#fbf7ef"/></svg>
+  </section>
+
+  <div class="facts">
+    <ul class="wrap" aria-label="Quick facts">
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><strong>Mon–Fri, 6:30 AM–5:15 PM</strong><span>Early drop-off for working families</span></div></li>
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><strong>Open all year</strong><span>Full-year calendar, not just the school year</span></div></li>
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div><div><strong>2867 W Mosby Rd</strong><span>Harrisonburg, VA 22801</span></div></li>
+    </ul>
+  </div>
+
+  <section id="programs" aria-labelledby="programs-title">
+    <div class="wrap">
+      <h2 id="programs-title">Our programs</h2>
+      <p class="intro">Care that fits your child's age and your family's schedule. Call us to talk through which option is right for you.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 21c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg></div>
+          <h3>Infants &amp; toddlers</h3>
+          <p>Full-time daycare for our youngest learners, with a warm, steady routine and plenty of hands-on play.</p>
+          <span class="tag">Full time · Full year</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="2"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="8.5" y="13" width="7" height="7" rx="1.5"/></svg></div>
+          <h3>Preschool</h3>
+          <p>A play-based, blended curriculum that builds early skills and confidence for the step into kindergarten.</p>
+          <span class="tag">Full time · Full year</span>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#2f6b4f" stroke-width="2"><path d="M4 19V8l8-4 8 4v11"/><path d="M9 19v-6h6v6"/></svg></div>
+          <h3>Before &amp; after care</h3>
+          <p>Flexible care for school-age children before and after the school day, so the whole family's schedule works.</p>
+          <span class="tag">Flexible · Full year</span>
+        </article>
+      </div>
+      <p class="note" style="margin-top:18px">[Placeholder: confirm exact age groups and add tuition, if you choose to publish it.]</p>
+    </div>
+  </section>
+
+  <section class="approach" id="approach" aria-labelledby="approach-title">
+    <div class="wrap">
+      <div>
+        <h2 id="approach-title">Learning through play</h2>
+        <p class="intro">Children learn best when they are curious, moving and having fun. Our play-based environment and blended curriculum turn everyday activities into chances to grow.</p>
+      </div>
+      <ul>
+        <li><strong>Play-based.</strong> Blocks, art, music and pretend play build language, problem-solving and social skills.</li>
+        <li><strong>Blended curriculum.</strong> Planned activities and child-led exploration, side by side.</li>
+        <li><strong>[Placeholder]</strong> Add a third point in your own words, such as meals, outdoor time or how you keep parents updated.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="families-title">
+    <div class="wrap">
+      <h2 id="families-title">What families say</h2>
+      <div class="placeholder">[Your parent reviews here, quoted with permission]</div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title" style="background:var(--white)">
+    <div class="wrap">
+      <div class="info">
+        <h2 id="visit-title">Come see us</h2>
+        <p class="intro" style="margin-bottom:0">The best way to know if we're the right fit is to visit. Call or send a message and we'll set up a time.</p>
+        <dl>
+          <dt>Phone</dt><dd><a href="tel:+15408791155">(540) 879-1155</a></dd>
+          <dt>Address</dt><dd>2867 W Mosby Rd<br>Harrisonburg, VA 22801</dd>
+          <dt>Hours</dt><dd>Monday–Friday, 6:30 AM–5:15 PM<br>Closed Saturday &amp; Sunday</dd>
+          <dt>Director</dt><dd>Tina Nelson</dd>
+        </dl>
+        <p class="note">Sample note: hours are taken from public listings; please confirm before launch.</p>
+      </div>
+      <form action="#" method="post" aria-label="Request a visit">
+        <h3>Request a visit</h3>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone or email<input name="contact" autocomplete="email" required></label>
+        <label>Child's age
+          <select name="age">
+            <option>Infant</option><option>Toddler</option><option>Preschool</option><option>School-age (before/after care)</option>
+          </select>
+        </label>
+        <label>Anything we should know?<textarea name="message"></textarea></label>
+        <button class="btn" type="submit">Send request</button>
+        <p class="note">[Placeholder: form will be connected to your email at launch.]</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© Shenandoah Valley Child Development Center · 2867 W Mosby Rd, Harrisonburg, VA 22801</p>
+    <p><a href="tel:+15408791155">(540) 879-1155</a></p>
+  </div>
+</footer>
+</body>
+</html>
