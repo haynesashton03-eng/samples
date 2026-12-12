@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hampton's Body Shop | Auto Body &amp; Paint Repair in Boone, NC</title>
+<meta name="description" content="Hampton's Body Shop in Boone, NC: auto body, paint and interior repair. Call (828) 264-3924 for an estimate.">
+<meta name="robots" content="noindex">
+<style>
+:root{
+  --ink:#16202b; --ink-2:#3c4a59; --paper:#ffffff; --soft:#f2f5f8; --line:#d9e0e7;
+  --brand:#0f3d5e; --brand-2:#14507a; --accent:#d9480f; --accent-ink:#ffffff;
+  --ph-bg:#fff4d6; --ph-ink:#6b4e00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);padding-bottom:72px}
+a{color:var(--brand-2)}
+img,svg{max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:8px 12px;z-index:100}
+.skip:focus{left:8px}
+.ph{background:var(--ph-bg);color:var(--ph-ink);border:1px dashed #c99a00;border-radius:4px;padding:0 .35em;font-size:.92em;white-space:normal}
+.notice{background:#222;color:#eee;font-size:14px;text-align:center;padding:8px 16px}
+
+header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--brand);text-decoration:none;letter-spacing:-.01em}
+.logo span.mark{width:36px;height:36px;border-radius:8px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:18px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--ink-2);font-weight:600}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn-call{background:var(--accent);color:var(--accent-ink)}
+.btn-call:hover{background:#b93c0b}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hdr-call{display:none}
+
+.hero{background:linear-gradient(135deg,var(--brand) 0%,#0a2a42 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.05)}
+.hero .wrap{padding-top:64px;padding-bottom:72px;position:relative;z-index:1}
+.eyebrow{font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:14px;color:#ffb48f;margin:0 0 10px}
+.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em;max-width:16ch}
+.hero p.lead{font-size:clamp(18px,2.4vw,21px);max-width:38em;margin:0 0 28px;color:#dbe6ef}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.hero .facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 0;padding:0;list-style:none;color:#dbe6ef;font-size:15px}
+.hero .facts li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#ffb48f;margin-right:8px;vertical-align:middle}
+
+section{padding:64px 0}
+section.alt{background:var(--soft)}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+.sub{color:var(--ink-2);margin:0 0 32px;max-width:40em}
+
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h3{margin:12px 0 6px;font-size:20px}
+.card p{margin:0;color:var(--ink-2)}
+.icon{width:48px;height:48px;border-radius:10px;background:#e6eef5;display:grid;place-items:center;color:var(--brand)}
+.icon svg{width:26px;height:26px}
+
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.steps li{counter-increment:s;background:var(--paper);border-radius:12px;padding:24px;border:1px solid var(--line)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;margin-bottom:10px}
+.steps strong{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:var(--ink-2)}
+
+.reviews-ph{border:2px dashed #c99a00;background:var(--ph-bg);color:var(--ph-ink);border-radius:12px;padding:32px;text-align:center;font-weight:600}
+
+.visit{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.visit dl{margin:0}
+.visit dt{font-weight:700;margin-top:16px}
+.visit dt:first-child{margin-top:0}
+.visit dd{margin:2px 0 0}
+.big-phone{font-size:26px;font-weight:800;color:var(--brand);text-decoration:none}
+.mapbox{background:repeating-linear-gradient(45deg,#e3eaf1 0 14px,#edf2f7 14px 28px);border-radius:12px;min-height:240px;display:grid;place-items:center;text-align:center;padding:24px;border:1px solid var(--line)}
+.mapbox .pin{width:44px;height:44px;margin:0 auto 10px;color:var(--accent)}
+
+footer{background:#0a2a42;color:#c6d4e0;padding:32px 0;font-size:15px}
+footer a{color:#fff}
+
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px;display:flex;gap:10px}
+.callbar .btn{flex:1}
+.callbar .btn-dir{background:var(--brand);color:#fff}
+
+@media (max-width:760px){
+  nav{display:none}
+}
+@media (min-width:761px){
+  body{padding-bottom:0}
+  .callbar{display:none}
+  .hdr-call{display:inline-flex}
+}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Hampton's Body Shop. This is not Hampton's Body Shop's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=hampton-s-body-shop" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="notice" role="note">Sample homepage prepared for Hampton's Body Shop. Not the official site. Highlighted items are placeholders to confirm.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Hampton's Body Shop, home">
+      <span class="mark" aria-hidden="true">H</span>Hampton's Body Shop
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call hdr-call" href="tel:+18282643924">Call (828) 264-3924</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap">
+      <p class="eyebrow">Auto body &amp; paint · Boone, NC</p>
+      <h1 id="hero-h">Get your car looking right again.</h1>
+      <p class="lead">Hampton's Body Shop handles auto body, paint and interior repair for drivers in Boone, North Carolina. Call us to talk through the damage and set up an estimate.</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="tel:+18282643924">Call (828) 264-3924</a>
+        <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
+      </div>
+      <ul class="facts">
+        <li>169 Boone Docks Rd, Boone, NC</li>
+        <li>Body, paint &amp; interior repair</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <h2 id="svc-h">What we fix</h2>
+      <p class="sub">The services below are a starting outline. <span class="ph">[Confirm the full list of services with the shop]</span></p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5v4H3z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+          <h3>Body repair</h3>
+          <p>Dents, dings and collision damage repaired so panels line up and close the way they should.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h12v5H4z"/><path d="M16 6h3v5h-9v3"/><path d="M9 14h2v7H9z"/></svg></div>
+          <h3>Paint &amp; refinishing</h3>
+          <p>Scratches, chips and faded or damaged paint refinished to match the rest of your vehicle.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V9a3 3 0 0 1 3-3h1a3 3 0 0 1 3 3v5h3a2 2 0 0 1 2 2v5"/><path d="M5 21h16"/></svg></div>
+          <h3>Interior repair</h3>
+          <p>Repairs to interior trim and surfaces after an accident or everyday wear.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
+          <h3>Estimates</h3>
+          <p>Bring the car by or call to talk through the damage. <span class="ph">[Confirm how estimates and insurance claims are handled]</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="process" aria-labelledby="proc-h">
+    <div class="wrap">
+      <h2 id="proc-h">How it works</h2>
+      <p class="sub">Three simple steps from damage to done.</p>
+      <ol class="steps">
+        <li><strong>Call or stop by</strong><span>Reach us at (828) 264-3924 or come to the shop on Boone Docks Rd.</span></li>
+        <li><strong>Get an estimate</strong><span>We look over the damage and walk you through the repair.</span></li>
+        <li><strong>Pick up your car</strong><span>We let you know when it's ready to drive home.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">What customers say</h2>
+      <div class="reviews-ph">[Your reviews here: add real customer reviews you have permission to share]</div>
+    </div>
+  </section>
+
+  <section class="alt" id="visit" aria-labelledby="visit-h">
+    <div class="wrap visit">
+      <div>
+        <h2 id="visit-h">Visit or call</h2>
+        <dl>
+          <dt>Phone</dt>
+          <dd><a class="big-phone" href="tel:+18282643924">(828) 264-3924</a></dd>
+          <dt>Address</dt>
+          <dd>169 Boone Docks Rd<br>Boone, NC 28607</dd>
+          <dt>Hours</dt>
+          <dd><span class="ph">[Add weekly hours, e.g. Mon–Fri opening and closing times]</span></dd>
+          <dt>Email</dt>
+          <dd><span class="ph">[Add email address, if you'd like one listed]</span></dd>
+        </dl>
+      </div>
+      <div class="mapbox">
+        <div>
+          <svg class="pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          <p style="margin:0 0 14px;font-weight:700">169 Boone Docks Rd, Boone, NC</p>
+          <a class="btn btn-call" href="https://maps.google.com/?q=169+Boone+Docks+Rd,+Boone,+NC+28607">Get directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="margin:0 0 6px"><strong>Hampton's Body Shop</strong> · 169 Boone Docks Rd, Boone, NC 28607 · <a href="tel:+18282643924">(828) 264-3924</a></p>
+    <p style="margin:0">Sample design by Ashton Haynes. Content is preliminary until confirmed by the business.</p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+18282643924">Call now</a>
+  <a class="btn btn-dir" href="https://maps.google.com/?q=169+Boone+Docks+Rd,+Boone,+NC+28607">Directions</a>
+</div>
+</body>
+</html>
