@@ -1,0 +1,13 @@
+Subject: A sample homepage for New River Tire
+
+Hi,
+
+I looked at newrivertire.com and noticed your Express Quote form promises a reply within 24 hours, but I couldn't find a way to request a service time online.
+
+I'm Ashton Haynes, a web developer based in Manassas Park, Virginia, working with small businesses across the US. My background is in IT security (B.A.S. in Information Management, Security & Network Assurance (IT forensics), Palm Beach State College).
+
+I built you a free sample homepage that leads with your family-owned story since 1994, puts tap-to-call and appointment requests up front on phones, and lists your full services and Veterans Discount: {{PREVIEW_URL}} No obligation.
+
+Would you be open to a quick call?
+
+P.S. I also offer a $120 website security check: a passive review with no disruption, done only with your written permission, plus a plain-English report and fixes.
