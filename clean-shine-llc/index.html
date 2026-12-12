@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean &amp; Shine, LLC | House Cleaning in Kerrville, TX</title>
+<meta name="description" content="Clean & Shine, LLC offers residential cleaning, deep cleaning and commercial janitorial service in Kerrville, Texas. Call (830) 370-7223.">
+<meta name="theme-color" content="#0f4c5c">
+<style>
+  :root{
+    --ink:#14232b; --muted:#4a5a63; --bg:#ffffff; --soft:#f1f7f8; --brand:#0f4c5c; --brand-2:#13707f;
+    --accent:#f2b134; --line:#d8e4e7; --ph-bg:#fff5d6; --ph-ink:#6b4e00; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  a{color:var(--brand-2)}
+  img,svg{display:block}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:10}
+  .skip:focus{left:8px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  .sample-bar{background:#14232b;color:#e8eef0;font-size:14px;text-align:center;padding:6px 12px}
+  .ph{background:var(--ph-bg);color:var(--ph-ink);border:1px dashed #d9b44a;border-radius:6px;padding:0 6px;font-style:normal}
+
+  header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--brand);text-decoration:none}
+  .logo svg{width:34px;height:34px}
+  .nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+  .nav ul a{color:var(--ink);text-decoration:none;font-weight:600}
+  .nav ul a:hover{color:var(--brand-2)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 22px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+  .btn svg{width:18px;height:18px}
+  .btn-primary{background:var(--accent);color:#1d1600}
+  .btn-primary:hover{background:#e6a21d}
+  .btn-ghost{border-color:#fff;color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-dark{background:var(--brand);color:#fff}
+  .nav .btn{padding:9px 16px;font-size:15px}
+
+  .hero{background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 100%);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:rgba(255,255,255,.07)}
+  .hero .wrap{padding-top:56px;padding-bottom:64px;position:relative;z-index:1}
+  .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border-radius:999px;padding:4px 14px;font-size:14px;font-weight:600;letter-spacing:.02em}
+  .hero h1{font-size:clamp(32px,6vw,54px);line-height:1.1;margin:16px 0 14px;max-width:16ch}
+  .hero p{font-size:clamp(17px,2.2vw,20px);max-width:52ch;margin:0 0 26px;color:#e3f1f3}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .sparkle{position:absolute;right:6%;bottom:40px;width:120px;opacity:.35;display:none}
+
+  section{padding:64px 0}
+  .soft{background:var(--soft)}
+  h2{font-size:clamp(26px,4vw,36px);line-height:1.2;margin:0 0 10px;color:var(--brand)}
+  .lead{color:var(--muted);max-width:60ch;margin:0 0 32px}
+
+  .grid{display:grid;gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .card h3{margin:14px 0 6px;font-size:20px}
+  .card p{margin:0;color:var(--muted)}
+  .icon{width:52px;height:52px;border-radius:12px;background:#e2f0f2;display:grid;place-items:center}
+  .icon svg{width:28px;height:28px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+  .steps{counter-reset:s;list-style:none;margin:0;padding:0}
+  .steps li{position:relative;padding-left:58px;margin-bottom:22px}
+  .steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center}
+  .steps h3{margin:0 0 4px;font-size:19px}
+  .steps p{margin:0;color:var(--muted)}
+
+  .reviews{border:2px dashed #d9b44a;background:var(--ph-bg);color:var(--ph-ink);border-radius:var(--radius);padding:32px;text-align:center}
+
+  .info dl{margin:0}
+  .info dt{font-weight:700;color:var(--brand);margin-top:16px}
+  .info dt:first-child{margin-top:0}
+  .info dd{margin:2px 0 0}
+  form label{display:block;font-weight:600;margin:14px 0 6px}
+  form input,form select,form textarea{width:100%;padding:12px;border:1px solid #9fb3b9;border-radius:10px;font:inherit;background:#fff}
+  form textarea{min-height:110px;resize:vertical}
+  form .btn{margin-top:18px;width:100%;justify-content:center}
+  .form-note{font-size:14px;color:var(--muted);margin-top:10px}
+
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--brand);padding:10px 16px;display:flex;justify-content:center}
+  .callbar .btn{width:100%;max-width:420px;justify-content:center}
+  footer{background:#0c3540;color:#cfe2e6;padding:36px 0 96px;font-size:15px}
+  footer a{color:#fff}
+
+  .hide-sm{display:none}
+  @media (min-width:520px){.hide-sm{display:inline}}
+  @media (min-width:720px){
+    .grid-3{grid-template-columns:repeat(3,1fr)}
+    .grid-2{grid-template-columns:1fr 1fr;gap:40px}
+    .sparkle{display:block}
+  }
+  @media (min-width:900px){
+    .nav ul{display:flex}
+    .callbar{display:none}
+    footer{padding-bottom:36px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Clean &amp; Shine, LLC. This is not Clean &amp; Shine, LLC's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=clean-shine-llc" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sample-bar">Sample homepage concept for Clean &amp; Shine, LLC. Highlighted items are placeholders to confirm.</div>
+
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Clean & Shine, LLC home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0f4c5c"/><path d="M20 8l2.6 7.4L30 18l-7.4 2.6L20 28l-2.6-7.4L10 18l7.4-2.6z" fill="#f2b134"/><circle cx="29" cy="28" r="2.4" fill="#fff"/></svg>
+      Clean &amp; Shine
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-dark" href="tel:+18303707223">Call<span class="hide-sm">&nbsp;(830) 370-7223</span></a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">Kerrville, Texas</span>
+      <h1>A cleaner home, without giving up your weekend.</h1>
+      <p>Clean &amp; Shine, LLC provides house cleaning, deep cleaning and commercial janitorial service for homes and businesses in Kerrville.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="tel:+18303707223">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call for an estimate
+        </a>
+        <a class="btn btn-ghost" href="#contact">Request a quote online</a>
+      </div>
+    </div>
+    <svg class="sparkle" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0l9 41 41 9-41 9-9 41-9-41L0 50l41-9z" fill="#fff"/></svg>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Cleaning services</h2>
+      <p class="lead">Regular upkeep or a top-to-bottom reset, for your home or your workplace.</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+          <h3>Residential cleaning</h3>
+          <p>Routine house cleaning that keeps kitchens, bathrooms, floors and living areas fresh. <em class="ph">[Weekly / bi-weekly / monthly options?]</em></p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></div>
+          <h3>Deep cleaning</h3>
+          <p>A detailed, top-to-bottom clean for spring cleaning, before guests arrive, or when a home needs extra attention. <em class="ph">[Move-in / move-out too?]</em></p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M10 21v-4h4v4"/></svg></div>
+          <h3>Commercial janitorial</h3>
+          <p>Dependable cleaning for offices and small businesses, scheduled around your hours. <em class="ph">[Types of businesses served]</em></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="soft">
+    <div class="wrap grid grid-2">
+      <div>
+        <h2>How it works</h2>
+        <p class="lead">Getting started takes one phone call.</p>
+        <ol class="steps">
+          <li><h3>Call or send a request</h3><p>Tell us about your home or business and what you need cleaned.</p></li>
+          <li><h3>Get your estimate</h3><p>We'll talk through the job and give you an estimate. <em class="ph">[In person or by phone?]</em></p></li>
+          <li><h3>Enjoy the shine</h3><p>We clean on the schedule that works for you, one time or on a regular basis.</p></li>
+        </ol>
+      </div>
+      <div>
+        <h2>What clients say</h2>
+        <div class="reviews">
+          <p><strong>[Your reviews here]</strong></p>
+          <p>Add real reviews from your customers, quoted with their permission.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap grid grid-2">
+      <div class="info">
+        <h2>Contact Clean &amp; Shine</h2>
+        <p class="lead">Serving homes and businesses in Kerrville, Texas.</p>
+        <dl>
+          <dt>Phone</dt>
+          <dd><a href="tel:+18303707223">(830) 370-7223</a></dd>
+          <dt>Address</dt>
+          <dd>113 Tree Lane<br>Kerrville, TX 78028</dd>
+          <dt>Email</dt>
+          <dd><span class="ph">[your email address]</span></dd>
+          <dt>Hours</dt>
+          <dd><span class="ph">[Mon–Fri, 0:00 am – 0:00 pm]</span></dd>
+          <dt>Service area</dt>
+          <dd>Kerrville, TX <span class="ph">[+ nearby towns you serve]</span></dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h2 style="font-size:24px">Request a quote</h2>
+        <form action="#" method="post" onsubmit="event.preventDefault();this.querySelector('.form-note').textContent='Sample only: this form is not connected yet. Please call (830) 370-7223.';">
+          <label for="name">Name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option>Residential cleaning</option>
+            <option>Deep cleaning</option>
+            <option>Commercial janitorial</option>
+          </select>
+          <label for="msg">Tell us about the job</label>
+          <textarea id="msg" name="message" placeholder="Size of home or office, how often, preferred days"></textarea>
+          <button class="btn btn-primary" type="submit">Send request</button>
+          <p class="form-note" aria-live="polite">We'll get back to you <span class="ph">[within X business hours]</span>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Clean &amp; Shine, LLC</strong> · 113 Tree Lane, Kerrville, TX 78028 · <a href="tel:+18303707223">(830) 370-7223</a></p>
+    <p>&copy; 2026 Clean &amp; Shine, LLC</p>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn-primary" href="tel:+18303707223">Tap to call (830) 370-7223</a></div>
+</body>
+</html>
