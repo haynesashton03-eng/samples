@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parker Solutions LLC | Heating, Air Conditioning &amp; Plumbing in Elko, NV</title>
+<meta name="description" content="Parker Solutions LLC: heating, air conditioning and plumbing for Elko, Nevada and surrounding areas. Free estimates on new installations. Call 775-738-4681.">
+<meta name="theme-color" content="#0f3b5f">
+<style>
+:root{
+  --navy:#0f3b5f;--navy-dark:#0a2a44;--orange:#c2410c;--orange-dark:#9a3412;
+  --ice:#e8f1f8;--ink:#1c2733;--muted:#4a5868;--line:#d5dee7;--white:#fff;
+  --radius:12px;--max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;font-size:1.0625rem}
+img,svg{display:block}
+a{color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+.skip{position:absolute;left:-999px;top:0;background:var(--white);padding:8px 12px;z-index:100}
+.skip:focus{left:8px;top:8px}
+.placeholder{background:#fff7d6;border:2px dashed #b45309;color:#7c2d12;padding:2px 6px;border-radius:6px;font-weight:600}
+
+/* Top bar */
+.topbar{background:var(--navy-dark);color:#dbe7f2;font-size:.9rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;padding-top:8px;padding-bottom:8px}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+
+/* Header */
+header.site{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
+.brand-mark{width:40px;height:40px;border-radius:10px;background:var(--navy);display:grid;place-items:center;flex:none}
+.brand-name{font-weight:800;font-size:1.15rem;line-height:1.1}
+.brand-sub{display:block;font-size:.78rem;font-weight:600;color:var(--muted);letter-spacing:.02em}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:22px}
+nav.main a{text-decoration:none;font-weight:600;color:var(--ink)}
+nav.main a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;min-height:48px}
+.btn-call{background:var(--orange);color:#fff}
+.btn-call:hover{background:var(--orange-dark)}
+.btn-ghost{border-color:#fff;color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.header-call{display:none}
+@media (min-width:860px){.header-call{display:inline-flex}}
+@media (max-width:859px){nav.main{display:none}}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,var(--navy) 0%,#164f7d 60%,#1d6296 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.06)}
+.hero .wrap{position:relative;z-index:1;padding-top:56px;padding-bottom:64px}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;font-size:.85rem;font-weight:700;letter-spacing:.03em}
+.hero h1{font-size:clamp(2rem,5.5vw,3.25rem);line-height:1.12;margin:16px 0 12px;max-width:16ch}
+.hero p.lead{font-size:1.15rem;max-width:52ch;color:#e3eef7;margin:0 0 24px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin:28px 0 0;padding:0;list-style:none;color:#e3eef7;font-weight:600}
+.hero-facts li{display:flex;align-items:center;gap:8px}
+
+/* Sections */
+section{padding:64px 0}
+.section-head{max-width:640px;margin-bottom:32px}
+.section-head h2{font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.2;margin:0 0 8px;color:var(--navy)}
+.section-head p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:#fff}
+.card h3{margin:14px 0 6px;font-size:1.15rem;color:var(--ink)}
+.card p{margin:0;color:var(--muted)}
+.icon{width:52px;height:52px;border-radius:12px;background:var(--ice);display:grid;place-items:center;color:var(--navy)}
+
+.band{background:var(--ice)}
+.why{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none;margin:0;padding:0}
+.why li{background:#fff;border-radius:var(--radius);padding:20px;border-left:5px solid var(--orange)}
+.why strong{display:block;color:var(--navy);font-size:1.1rem;margin-bottom:4px}
+
+.towns{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.towns li{background:var(--navy);color:#fff;padding:10px 18px;border-radius:999px;font-weight:700}
+
+.reviews{border:2px dashed var(--line);border-radius:var(--radius);padding:32px;text-align:center;color:var(--muted)}
+
+/* Contact */
+.contact{background:var(--navy);color:#fff}
+.contact .section-head h2{color:#fff}
+.contact .section-head p{color:#d6e4f0}
+.contact-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.contact-card{background:rgba(255,255,255,.08);border-radius:var(--radius);padding:24px}
+.contact-card h3{margin:0 0 8px;font-size:1rem;text-transform:uppercase;letter-spacing:.06em;color:#bcd3e6}
+.contact-card a{color:#fff;font-weight:700}
+.contact-card p{margin:0}
+.big-phone{font-size:1.6rem;text-decoration:none}
+
+footer{background:var(--navy-dark);color:#b9cbdb;font-size:.9rem;padding:24px 0 96px}
+@media (min-width:860px){footer{padding-bottom:24px}}
+footer p{margin:4px 0}
+
+/* Mobile sticky call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+.callbar a{flex:1}
+.callbar .btn-mail{background:var(--ice);color:var(--navy)}
+@media (min-width:860px){.callbar{display:none}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Parker Solutions LLC. This is not Parker Solutions LLC's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=parker-solutions-llc" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="topbar" role="region" aria-label="Business hours and contact">
+  <div class="wrap">
+    <span>Mon–Fri 8am–4pm · On call 24/7</span>
+    <span>303 3rd St Suite B, Elko, NV 89801 · <a href="tel:+17757384681">775-738-4681</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Parker Solutions LLC, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c3 4 6 7.4 6 11a6 6 0 0 1-12 0c0-3.6 3-7 6-11z"/></svg>
+      </span>
+      <span class="brand-name">Parker Solutions LLC<span class="brand-sub">Heating · Air Conditioning · Plumbing</span></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Parker</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-call header-call" href="tel:+17757384681">Call 775-738-4681</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <span class="eyebrow">Serving the Elko Area since 1982</span>
+      <h1 id="hero-title">Home comfort for Elko and surrounding areas</h1>
+      <p class="lead">Heating, air conditioning and plumbing from technicians you can trust. Free estimates on new installations, and we're on call 24/7.</p>
+      <div class="hero-actions">
+        <a class="btn btn-call" href="tel:+17757384681">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+          Call 775-738-4681
+        </a>
+        <a class="btn btn-ghost" href="#services">See our services</a>
+      </div>
+      <ul class="hero-facts">
+        <li>✓ Licensed &amp; Insured</li>
+        <li>✓ Free estimates on new installations</li>
+        <li>✓ Mon–Fri 8am–4pm, on call 24/7</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-title">What we do</h2>
+        <p>Residential and commercial heating, cooling and plumbing work across the Elko area.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/></svg></div>
+          <h3>Air conditioning installation &amp; repair</h3>
+          <p>New AC systems installed and existing units repaired, so your home stays cool through the summer.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1 3 4 4.5 4 8.5a4 4 0 0 1-8 0C8 9 9.5 8 10 6c1 1.5 1.5 2 2 2.5"/><path d="M6 21h12"/></svg></div>
+          <h3>Furnace installation &amp; repairs</h3>
+          <p>Furnace upgrades, replacements and repairs to keep your home warm when Elko winters hit.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/></svg></div>
+          <h3>Commercial HVAC-R &amp; Plumbing</h3>
+          <p>Heating, cooling, refrigeration and plumbing service for local businesses.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 8h4M12 13v4"/></svg></div>
+          <h3>Tankless hot water heaters</h3>
+          <p>Ask us for a free quote on a tankless water heater for your home or business.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="why" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="why-title">Why Elko calls Parker Solutions</h2>
+      </div>
+      <ul class="why">
+        <li><strong>Since 1982</strong>We have served the Elko Area since 1982.</li>
+        <li><strong>Licensed &amp; Insured</strong>Work done by technicians you can trust.</li>
+        <li><strong>Free estimates</strong>Free quotes on furnace upgrades and replacements, air conditioners and tankless hot water heaters.</li>
+        <li><strong>We guarantee our services</strong>We're so confident in the quality of our work that we even guarantee our services. <span class="placeholder">[Add guarantee terms]</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="area" aria-labelledby="area-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="area-title">Service area</h2>
+        <p>Based in Elko, Nevada. If you live or work in any of these communities, call us today.</p>
+      </div>
+      <ul class="towns">
+        <li>Elko</li><li>Spring Creek</li><li>Carlin</li><li>Wells</li><li>Battle Mountain</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviews-title">What customers say</h2>
+      </div>
+      <div class="reviews">
+        <p><span class="placeholder">[Your reviews here]</span></p>
+        <p>Real customer reviews, used with permission, would go in this space.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contact-title">Need repairs or a replacement?</h2>
+        <p>If your heating, air conditioning or plumbing needs attention, our technicians will be there for you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Call</h3>
+          <p><a class="big-phone" href="tel:+17757384681">775-738-4681</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>Hours</h3>
+          <p>Mon–Fri: 8am–4pm<br>On call 24/7</p>
+        </div>
+        <div class="contact-card">
+          <h3>Visit</h3>
+          <p>303 3rd St Suite B<br>Elko, NV 89801</p>
+        </div>
+        <div class="contact-card">
+          <h3>Email</h3>
+          <p><a href="mailto:ParkerSolutionsLLC@frontier.com">ParkerSolutionsLLC@frontier.com</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© Parker Solutions LLC · Heating / Air Conditioning / Plumbing · Elko, Nevada</p>
+    <p>Sample homepage design prepared for Parker Solutions LLC. Not the official website.</p>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-call" href="tel:+17757384681">Call now</a>
+  <a class="btn btn-mail" href="mailto:ParkerSolutionsLLC@frontier.com">Email us</a>
+</div>
+</body>
+</html>
