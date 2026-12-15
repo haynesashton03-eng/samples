@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenny Cleaning Service | House Cleaning in Kokomo, Indiana</title>
+<meta name="description" content="Jenny Cleaning Service offers house cleaning in Kokomo, Indiana. Request a free quote for your home.">
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --ink: #17323a;
+    --muted: #4a6169;
+    --brand: #0f766e;
+    --brand-dark: #0b5a54;
+    --mint: #e6f4f1;
+    --sun: #fbbf24;
+    --bg: #ffffff;
+    --line: #d5e5e2;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.6;
+    font-size: 1.0625rem;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: var(--brand-dark); }
+  .wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: #fff; padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { left: 0; }
+  :focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+
+  /* Sample notice */
+  .sample-bar { background: var(--ink); color: #fff; font-size: .9rem; text-align: center; padding: .55rem 1rem; }
+  .sample-bar a { color: var(--sun); font-weight: 600; }
+
+  /* Header */
+  header.site { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 5; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 64px; }
+  .logo { display: flex; align-items: center; gap: .55rem; font-weight: 800; font-size: 1.1rem; color: var(--ink); text-decoration: none; }
+  .logo-mark { width: 34px; height: 34px; border-radius: 50%; background: var(--brand); display: grid; place-items: center; }
+  .nav ul { display: none; list-style: none; margin: 0; padding: 0; gap: 1.5rem; }
+  .nav ul a { color: var(--ink); text-decoration: none; font-weight: 500; }
+  .nav ul a:hover { color: var(--brand); }
+  @media (min-width: 760px) { .nav ul { display: flex; } }
+
+  .btn { display: inline-block; background: var(--brand); color: #fff; text-decoration: none; font-weight: 700;
+         padding: .8rem 1.3rem; border-radius: 999px; border: 0; font-size: 1rem; cursor: pointer; font-family: inherit; }
+  .btn:hover { background: var(--brand-dark); }
+  .btn.small { padding: .55rem 1rem; font-size: .95rem; }
+  .btn.ghost { background: transparent; color: var(--brand-dark); border: 2px solid var(--brand); }
+  .btn.ghost:hover { background: var(--mint); }
+
+  /* Hero */
+  .hero { background: linear-gradient(160deg, var(--mint) 0%, #fff 70%); padding: 3.5rem 0 3rem; overflow: hidden; }
+  .hero-grid { display: grid; gap: 2rem; align-items: center; }
+  @media (min-width: 860px) { .hero-grid { grid-template-columns: 1.15fr .85fr; } }
+  .eyebrow { display: inline-block; background: #fff; border: 1px solid var(--line); color: var(--brand-dark);
+             font-weight: 600; font-size: .9rem; padding: .3rem .8rem; border-radius: 999px; }
+  h1 { font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; margin: 1rem 0; letter-spacing: -.02em; }
+  h1 span { color: var(--brand); }
+  .lead { font-size: 1.15rem; color: var(--muted); max-width: 34rem; margin: 0 0 1.6rem; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .hero-art { display: none; }
+  @media (min-width: 860px) { .hero-art { display: block; } }
+
+  /* Sections */
+  section { padding: 3.5rem 0; }
+  h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; margin: 0 0 .5rem; letter-spacing: -.01em; }
+  .section-intro { color: var(--muted); max-width: 40rem; margin: 0 0 2rem; }
+
+  .cards { display: grid; gap: 1rem; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 980px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+  .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem; background: #fff; }
+  .card h3 { margin: .8rem 0 .3rem; font-size: 1.15rem; }
+  .card p { margin: 0; color: var(--muted); }
+  .icon { width: 48px; height: 48px; border-radius: 12px; background: var(--mint); display: grid; place-items: center; }
+
+  .placeholder { background: #fff7e0; border: 1px dashed #c99700; color: #6b5200; border-radius: 6px;
+                 padding: 0 .35rem; font-size: .92em; white-space: nowrap; }
+  .placeholder-block { background: #fff7e0; border: 2px dashed #c99700; color: #6b5200; border-radius: var(--radius);
+                       padding: 1.5rem; text-align: center; font-weight: 600; }
+
+  .steps { counter-reset: step; display: grid; gap: 1rem; padding: 0; list-style: none; margin: 0; }
+  @media (min-width: 760px) { .steps { grid-template-columns: repeat(3, 1fr); } }
+  .steps li { background: #fff; border-radius: var(--radius); padding: 1.4rem; border: 1px solid var(--line); }
+  .steps li::before { counter-increment: step; content: counter(step); display: grid; place-items: center;
+                      width: 38px; height: 38px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 800; margin-bottom: .6rem; }
+  .steps h3 { margin: 0 0 .3rem; font-size: 1.1rem; }
+  .steps p { margin: 0; color: var(--muted); }
+  .tint { background: var(--mint); }
+
+  .area { display: grid; gap: 2rem; align-items: center; }
+  @media (min-width: 860px) { .area { grid-template-columns: 1fr 1fr; } }
+  .checks { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .6rem; }
+  .checks li { display: flex; gap: .6rem; align-items: flex-start; }
+  .checks svg { flex: none; margin-top: .3rem; }
+
+  /* Contact */
+  .contact-grid { display: grid; gap: 2rem; }
+  @media (min-width: 860px) { .contact-grid { grid-template-columns: .9fr 1.1fr; } }
+  .contact-info dl { margin: 0; display: grid; gap: 1rem; }
+  .contact-info dt { font-weight: 700; }
+  .contact-info dd { margin: 0; color: var(--muted); }
+  form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; display: grid; gap: 1rem; }
+  .row { display: grid; gap: 1rem; }
+  @media (min-width: 560px) { .row { grid-template-columns: 1fr 1fr; } }
+  label { font-weight: 600; display: block; margin-bottom: .3rem; font-size: .95rem; }
+  input, select, textarea { width: 100%; font: inherit; color: var(--ink); padding: .7rem .8rem; border: 1px solid #9fb5b1;
+                            border-radius: 10px; background: #fff; }
+  textarea { min-height: 110px; resize: vertical; }
+  .form-note { font-size: .9rem; color: var(--muted); margin: 0; }
+  #form-status { font-weight: 600; color: var(--brand-dark); margin: 0; }
+
+  footer { background: var(--ink); color: #d9e6e4; padding: 2rem 0; font-size: .95rem; }
+  footer a { color: #fff; }
+  .foot { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; }
+
+  .mobile-call { position: fixed; bottom: 0; left: 0; right: 0; padding: .6rem 1rem; background: #fff;
+                 border-top: 1px solid var(--line); display: flex; gap: .6rem; z-index: 6; }
+  .mobile-call .btn { flex: 1; text-align: center; }
+  body { padding-bottom: 70px; }
+  @media (min-width: 760px) { .mobile-call { display: none; } body { padding-bottom: 0; } }
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Jenny Cleaning Service. This is not Jenny Cleaning Service's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=jenny-cleaning-service" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="sample-bar" role="note">
+  Free sample homepage made for Jenny Cleaning Service. Highlighted items are placeholders.
+  <a href="{{GET_STARTED_URL}}">Like it? Make it your real site</a>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Jenny Cleaning Service, back to top">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+      </span>
+      Jenny Cleaning Service
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn small" href="#contact">Free quote</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">House cleaning in Kokomo, Indiana</span>
+        <h1 id="hero-title">Come home to a <span>clean, fresh house</span>.</h1>
+        <p class="lead">Jenny Cleaning Service takes care of the dusting, scrubbing and mopping so you can spend your time on the things that matter to you.</p>
+        <div class="cta-row">
+          <a class="btn" href="#contact">Request a quote</a>
+          <a class="btn ghost" href="tel:">Call <span class="placeholder">[Your phone number]</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 320" width="400" height="320">
+          <circle cx="200" cy="170" r="140" fill="#cdebe5"/>
+          <rect x="105" y="150" width="190" height="130" rx="8" fill="#fff"/>
+          <path d="M85 160 L200 70 L315 160 Z" fill="#0f766e"/>
+          <rect x="180" y="210" width="40" height="70" rx="4" fill="#0f766e"/>
+          <rect x="125" y="180" width="38" height="34" rx="4" fill="#e6f4f1" stroke="#0f766e" stroke-width="3"/>
+          <rect x="237" y="180" width="38" height="34" rx="4" fill="#e6f4f1" stroke="#0f766e" stroke-width="3"/>
+          <g fill="#fbbf24">
+            <path d="M320 70 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+            <path d="M90 95 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+            <path d="M335 200 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Cleaning services</h2>
+      <p class="section-intro">Tell us what your home needs and we'll put together a plan. <span class="placeholder">[Confirm or edit this service list]</span></p>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></div>
+          <h3>Regular house cleaning</h3>
+          <p>Weekly, every-other-week or monthly visits that keep kitchens, bathrooms, floors and living areas tidy.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg></div>
+          <h3>Deep cleaning</h3>
+          <p>A top-to-bottom clean for baseboards, appliances, fixtures and the spots that get skipped day to day.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V4h8v3"/></svg></div>
+          <h3>Move-in and move-out cleaning</h3>
+          <p>Get a home ready for new owners or tenants, or start fresh in your new place.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <p class="section-intro">Booking a cleaning should be easy.</p>
+      <ol class="steps">
+        <li><h3>Get in touch</h3><p>Call or send the short form below with a few details about your home.</p></li>
+        <li><h3>Get your quote</h3><p>We'll talk through what you need and agree on a time that works for you.</p></li>
+        <li><h3>Enjoy a clean home</h3><p>We arrive on the scheduled day and get to work.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="area" aria-labelledby="area-title">
+    <div class="wrap area">
+      <div>
+        <h2 id="area-title">Serving Kokomo, Indiana</h2>
+        <p class="section-intro" style="margin-bottom:0">We clean homes in Kokomo and the surrounding area. Not sure if we come to you? Just ask.</p>
+        <ul class="checks">
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span>Kokomo</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="3" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span class="placeholder">[Nearby towns you serve]</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 id="reviews-title">What customers say</h2>
+        <div class="placeholder-block">[Your reviews here]</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint" id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div class="contact-info">
+        <h2 id="contact-title">Request a quote</h2>
+        <p class="section-intro">Tell us a little about your home and we'll get back to you.</p>
+        <dl>
+          <div><dt>Phone</dt><dd><span class="placeholder">[Your phone number]</span></dd></div>
+          <div><dt>Email</dt><dd><span class="placeholder">[Your email address]</span></dd></div>
+          <div><dt>Hours</dt><dd><span class="placeholder">[Your business hours]</span></dd></div>
+          <div><dt>Location</dt><dd>Kokomo, Indiana</dd></div>
+        </dl>
+      </div>
+      <form id="quote-form" novalidate>
+        <div class="row">
+          <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div>
+          <label for="service">Service</label>
+          <select id="service" name="service">
+            <option>Regular house cleaning</option>
+            <option>Deep cleaning</option>
+            <option>Move-in or move-out cleaning</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div><label for="details">About your home</label><textarea id="details" name="details" placeholder="Number of bedrooms and bathrooms, pets, preferred days..."></textarea></div>
+        <button class="btn" type="submit">Send request</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+        <p class="form-note">Sample form: it will be connected to your email when the site goes live.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p style="margin:0">&copy; <span id="yr">2026</span> Jenny Cleaning Service &middot; Kokomo, Indiana</p>
+    <p style="margin:0"><a href="#top">Back to top</a></p>
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a class="btn ghost" href="tel:">Call</a>
+  <a class="btn" href="#contact">Free quote</a>
+</div>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  document.getElementById('quote-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('name'), phone = document.getElementById('phone');
+    var status = document.getElementById('form-status');
+    if (!name.value.trim() || !phone.value.trim()) {
+      status.textContent = 'Please add your name and phone number.';
+      (name.value.trim() ? phone : name).focus();
+      return;
+    }
+    status.textContent = 'Thanks! This is a sample, so nothing was sent yet.';
+    this.reset();
+  });
+</script>
+</body>
+</html>
