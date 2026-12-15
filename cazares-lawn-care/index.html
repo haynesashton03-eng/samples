@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cazares Lawn Care | Lawn Care &amp; Landscaping in Logan and Cache Valley, Utah</title>
+<meta name="description" content="Cazares Lawn Care: lawn care, sod installation, xeriscaping, yard cleanup, sprinklers and snow removal across Cache Valley. Based in Logan, Utah. Call or text (435) 294-4185 for a free quote.">
+<meta name="theme-color" content="#1f5130">
+<!--
+  SAMPLE HOMEPAGE prepared for Cazares Lawn Care. Not the business's live site.
+  Wording, services, service area, phone, email, reviews and badges come from cazareslawncare.com (checked Dec 2026).
+  Anything in [square brackets] is a placeholder to confirm or replace.
+-->
+<style>
+  :root{
+    --green-900:#163d24; --green-800:#1f5130; --green-600:#2f7a47; --green-100:#e6f2ea;
+    --lime:#c8e06b; --ink:#1b211d; --muted:#4f5a53; --bg:#fbfaf6; --card:#ffffff; --line:#dfe5df;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+  img,svg{display:block}
+  a{color:var(--green-600)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:100}
+  .skip:focus{left:10px;top:10px}
+  :focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+  h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--green-900)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--green-600);margin:0 0 .4em}
+  .ph{background:#fff3c4;color:#5a4500;padding:0 .3em;border-radius:4px;font-weight:600}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.85em 1.3em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;min-height:48px}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-primary{background:var(--lime);color:var(--green-900)}
+  .btn-primary:hover{background:#d7ec84}
+  .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-dark{background:var(--green-800);color:#fff}
+  .btn-dark:hover{background:var(--green-900)}
+
+  /* header */
+  header.top{background:var(--green-900);color:#fff;position:sticky;top:0;z-index:50}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:.01em}
+  .brand .mark{width:36px;height:36px;border-radius:10px;background:var(--lime);display:grid;place-items:center}
+  .brand .mark svg{width:22px;height:22px}
+  nav.main ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+  nav.main a{color:#e8f0ea;text-decoration:none;font-weight:600;font-size:.95rem}
+  nav.main a:hover{color:var(--lime)}
+  .top-call{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+  .top-call small{display:block;font-weight:500;font-size:.72rem;color:#b9cdbf;text-transform:uppercase;letter-spacing:.08em}
+  @media (max-width:860px){nav.main{display:none}}
+
+  /* hero */
+  .hero{background:
+      radial-gradient(1200px 400px at 85% -10%, rgba(200,224,107,.25), transparent 60%),
+      linear-gradient(160deg,var(--green-800),var(--green-900));color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{padding-top:64px;padding-bottom:88px;position:relative;z-index:1}
+  .hero h1{font-size:clamp(2.1rem,6vw,3.6rem);max-width:15ch;margin-bottom:.3em}
+  .hero .tag{font-size:clamp(1.1rem,2.4vw,1.35rem);color:#dce9df;max-width:40ch;margin:0 0 1.6em}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:2em 0 0}
+  .badges li{display:flex;align-items:center;gap:.45em;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:.45em .9em;border-radius:999px;font-weight:600;font-size:.92rem}
+  .badges svg{width:18px;height:18px;color:var(--lime)}
+  .hero .hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px}
+
+  /* sections */
+  section{padding:72px 0}
+  .lead{color:var(--muted);max-width:60ch;margin:0 0 2em}
+
+  /* services */
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .15s,box-shadow .15s}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(22,61,36,.08)}
+  .svc .ico{width:52px;height:52px;border-radius:12px;background:var(--green-100);color:var(--green-800);display:grid;place-items:center;margin-bottom:14px}
+  .svc .ico svg{width:28px;height:28px}
+  .svc h3{font-size:1.2rem;color:var(--green-900);margin-bottom:.3em}
+  .svc p{margin:0;color:var(--muted);font-size:.97rem}
+  .svc.season{border-color:var(--green-600);background:linear-gradient(180deg,#fff, var(--green-100))}
+  .svc .pill{display:inline-block;font-size:.72rem;font-weight:700;background:var(--green-800);color:#fff;border-radius:999px;padding:.15em .6em;margin-left:.4em;vertical-align:middle}
+  .also{margin-top:20px;color:var(--muted);font-size:.95rem}
+
+  /* why */
+  .why{background:var(--green-100)}
+  .why .wrap{display:grid;gap:40px;grid-template-columns:1.1fr 1fr;align-items:center}
+  @media (max-width:860px){.why .wrap{grid-template-columns:1fr}}
+  blockquote.promise{margin:0;font-size:clamp(1.3rem,3vw,1.75rem);font-weight:700;color:var(--green-900);line-height:1.35;border-left:6px solid var(--green-600);padding-left:20px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .stat{background:#fff;border-radius:var(--radius);padding:22px;text-align:center;border:1px solid var(--line)}
+  .stat b{display:block;font-size:2rem;color:var(--green-800);line-height:1.1}
+  .stat span{color:var(--muted);font-size:.92rem}
+
+  /* reviews */
+  .reviews-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:24px}
+  .rating{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--green-900)}
+  .stars{display:flex;gap:2px;color:#e3a008}
+  .stars svg{width:20px;height:20px}
+  .rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0;display:flex;flex-direction:column;gap:12px}
+  .rev p{margin:0;font-size:1.02rem}
+  .rev footer{color:var(--muted);font-size:.9rem;font-weight:600}
+  .src{font-size:.85rem;color:var(--muted);margin-top:14px}
+
+  /* area */
+  .area ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+  .area li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1em;font-weight:600;color:var(--green-900);font-size:.95rem}
+  .area li.home{background:var(--green-800);color:#fff;border-color:var(--green-800)}
+
+  /* contact */
+  .contact{background:var(--green-900);color:#fff}
+  .contact h2{color:#fff}
+  .contact .wrap{display:grid;gap:40px;grid-template-columns:1fr 1.1fr}
+  @media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+  .contact .lead{color:#cfe0d4}
+  .cinfo{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:14px}
+  .cinfo li{display:flex;gap:12px;align-items:flex-start}
+  .cinfo svg{width:22px;height:22px;color:var(--lime);flex:none;margin-top:3px}
+  .cinfo a{color:#fff;font-weight:700;text-decoration:none;word-break:break-word}
+  .cinfo a:hover{text-decoration:underline}
+  .cinfo small{display:block;color:#b9cdbf}
+  form.quote{background:#fff;color:var(--ink);border-radius:var(--radius);padding:26px;display:grid;gap:14px}
+  form.quote h3{color:var(--green-900);font-size:1.3rem;margin:0}
+  label{font-weight:600;font-size:.93rem;display:block;margin-bottom:4px}
+  input,select,textarea{width:100%;font:inherit;padding:.7em .8em;border:1.5px solid #b8c4bb;border-radius:10px;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{border-color:var(--green-600);outline:none;box-shadow:0 0 0 3px rgba(47,122,71,.2)}
+  .row2{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+  @media (max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{font-size:.85rem;color:var(--muted);margin:0}
+
+  /* footer */
+  footer.site{background:#0f2a19;color:#b9cdbf;padding:32px 0 96px;font-size:.92rem}
+  footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  footer.site a{color:#e8f0ea}
+  .sample-note{margin-top:14px;width:100%;font-size:.82rem;color:#8fa596}
+
+  /* mobile call bar */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,42,25,.97);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .callbar .btn{flex:1;padding:.75em .5em}
+  @media (max-width:700px){.callbar{display:flex} .top-call{display:none} footer.site{padding-bottom:110px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.svc{transition:none}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Cazares Lawn Care. This is not Cazares Lawn Care's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=cazares-lawn-care" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Inline icon set (simple shapes, no copied artwork) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 15-14-1 10-6 15-14 15"/><path d="M5 19 13 11"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-mower" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l5 9"/><path d="M6 13h12a3 3 0 0 1 3 3v1H4v-1a3 3 0 0 1 2-3z"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></symbol>
+  <symbol id="i-sod" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="12" width="18" height="7" rx="1.5"/><path d="M5 12V8M8 12V6M11 12V8M14 12V5M17 12V8M20 12V7"/></symbol>
+  <symbol id="i-cactus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V5a2 2 0 0 1 4 0v16"/><path d="M16 12h1a2 2 0 0 0 2-2V8"/><path d="M12 14h-1a2 2 0 0 1-2-2V9"/><path d="M6 21h14"/></symbol>
+  <symbol id="i-rake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3 8 13"/><path d="M4 11l6 6"/><path d="M4 11l-1 3M6 13l-1 3M8 15l-1 3M10 17l-1 3"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5 4.9 17.5"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Cazares Lawn Care, back to top">
+      <span class="mark" aria-hidden="true"><svg style="color:#163d24"><use href="#i-leaf"/></svg></span>
+      Cazares Lawn Care
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#area">Service Area</a></li>
+        <li><a href="#contact">Free Quote</a></li>
+      </ul>
+    </nav>
+    <a class="top-call" href="tel:+14352944185"><small>Call or Text</small>(435) 294-4185</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" style="padding:0">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--lime)">Based in Logan, Utah</p>
+      <h1>Cache Valley Lawn Care &amp; Landscaping</h1>
+      <p class="tag">Excellent Service &amp; Even Better Results. Lawn care, sod, xeriscaping, sprinklers, yard cleanups and snow removal, with free quotes.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="tel:+14352944185"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (435) 294-4185</a>
+        <a class="btn btn-ghost" href="sms:+14352944185"><svg aria-hidden="true"><use href="#i-chat"/></svg>Text for a Free Quote</a>
+      </div>
+      <ul class="badges" aria-label="Highlights">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Licensed</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Insured</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Affordable</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Free Quotes</li>
+      </ul>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C240 10 420 80 720 40 S1200 10 1440 50 V90 H0Z" fill="#2f7a47" opacity=".45"/>
+      <path d="M0 75 C300 40 520 95 820 60 S1260 50 1440 70 V90 H0Z" fill="#fbfaf6"/>
+    </svg>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>Lawn &amp; landscape services</h2>
+      <p class="lead">One crew for your yard all year: from spring cleanups and summer mowing to sprinkler work and winter snow removal.</p>
+      <div class="grid">
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-mower"/></svg></div>
+          <h3>Lawn Care</h3>
+          <p>Regular care to keep your lawn healthy, trimmed and weed-free through the season.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-sod"/></svg></div>
+          <h3>Sod Installation</h3>
+          <p>A new lawn laid out and installed, so bare or worn spots become green grass.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-cactus"/></svg></div>
+          <h3>Xeriscaping</h3>
+          <p>Water-wise landscaping built for Cache Valley's climate, with less watering and upkeep.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-rake"/></svg></div>
+          <h3>Yard Cleanup</h3>
+          <p>Leaves, debris and overgrowth cleared, plus bush and hedge maintenance.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-drop"/></svg></div>
+          <h3>Sprinklers</h3>
+          <p>Sprinkler system service to keep your lawn and beds watered properly.</p>
+        </article>
+        <article class="svc season">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-snow"/></svg></div>
+          <h3>Snow Removal <span class="pill">This season</span></h3>
+          <p>Driveways and walkways cleared through the Cache Valley winter.</p>
+        </article>
+      </div>
+      <p class="also">Also available: landscaping and paver installation. Not sure what you need? <a href="#contact">Ask for a free quote.</a></p>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Why choose Cazares Lawn Care?</p>
+        <blockquote class="promise">“We show up when we say we will, pay attention to the details, and treat your property like it's our own.”</blockquote>
+        <p style="margin-top:1.2em;color:var(--muted)">Quality, reliability and professionalism, from a full-service landscaping company based right here in Logan.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>500+</b><span>Clients so far</span></div>
+        <div class="stat"><b>5.0</b><span>Google rating</span></div>
+        <div class="stat"><b>16</b><span>Cache Valley towns served</span></div>
+        <div class="stat"><b>Free</b><span>Quotes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div>
+          <p class="eyebrow">Reviews</p>
+          <h2 style="margin:0">What customers say</h2>
+        </div>
+        <div class="rating">
+          <span class="stars" role="img" aria-label="5.0 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+          5.0 on Google · Based on 13 reviews
+        </div>
+      </div>
+      <div class="grid">
+        <figure class="rev">
+          <p>“Sergio and his team do a fabulous job. The pricing is very fair and my lawn looks amazing.”</p>
+          <footer>Stephanie Morgan · Google review</footer>
+        </figure>
+        <figure class="rev">
+          <p>“These guys do an amazing job! Very happy with their lawn care and weed removal service”</p>
+          <footer>Colton Godfrey · Google review</footer>
+        </figure>
+        <figure class="rev">
+          <p>“Prompt service, they were available the same day.”</p>
+          <footer>Jenna Coffin · Google review</footer>
+        </figure>
+      </div>
+      <p class="src">Reviews and rating as shown on cazareslawncare.com. <span class="ph">[Live Google reviews widget connects here]</span> · <a href="https://g.co/kgs/bwF1bSQ" rel="noopener">See all reviews on Google</a></p>
+    </div>
+  </section>
+
+  <section class="area" id="area" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Service area</p>
+      <h2>Proudly serving all of Cache Valley &amp; surrounding areas</h2>
+      <ul>
+        <li class="home">Logan</li><li>North Logan</li><li>River Heights</li><li>Providence</li><li>Millville</li><li>Nibley</li><li>Hyrum</li><li>Wellsville</li><li>Smithfield</li><li>Hyde Park</li><li>Amalga</li><li>Newton</li><li>Clarkston</li><li>Richmond</li><li>Franklin</li><li>Preston</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="color:var(--lime)">Free quote</p>
+        <h2>Let's talk about your yard</h2>
+        <p class="lead">Call or text for the fastest answer, or send a few details and we'll get back to you with a free quote.</p>
+        <ul class="cinfo">
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><div><small>Call or text</small><a href="tel:+14352944185">(435) 294-4185</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-mail"/></svg><div><small>Email</small><a href="mailto:cazareslawncarellc@gmail.com">cazareslawncarellc@gmail.com</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><small>Location</small>Based in Logan, Utah · serving Cache Valley</div></li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><small>Hours</small><span class="ph">[Your hours here]</span></div></li>
+        </ul>
+        <a class="btn btn-ghost" href="https://www.facebook.com/Cazareslawncare" rel="noopener">Follow us on Facebook</a>
+      </div>
+
+      <form class="quote" id="quote" novalidate>
+        <h3>Request a free quote</h3>
+        <div class="row2">
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="row2">
+          <div><label for="town">Town</label><input id="town" name="town" autocomplete="address-level2" placeholder="e.g. Logan"></div>
+          <div>
+            <label for="service">Service</label>
+            <select id="service" name="service">
+              <option>Lawn Care</option><option>Landscaping</option><option>Bush &amp; Hedge Maintenance</option><option>Sod Installation</option><option>Yard Clean Up</option><option>Sprinklers</option><option>Snow Removal</option><option>Xeriscaping</option><option>Other / not sure</option>
+            </select>
+          </div>
+        </div>
+        <div><label for="msg">Tell us about the job</label><textarea id="msg" name="message" rows="4"></textarea></div>
+        <button class="btn btn-dark" type="submit">Send request</button>
+        <p class="formnote" id="formnote" role="status">This opens your email app with the details filled in. <span class="ph">[Can be connected to a form service so requests arrive directly]</span></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong style="color:#fff">Cazares Lawn Care</strong><br>Lawn care &amp; landscaping · Based in Logan, Utah</div>
+    <div><a href="tel:+14352944185">(435) 294-4185</a> · <a href="mailto:cazareslawncarellc@gmail.com">Email</a> · <a href="https://www.facebook.com/Cazareslawncare" rel="noopener">Facebook</a></div>
+    <p class="sample-note">Sample homepage design prepared for Cazares Lawn Care. Items marked [like this] are placeholders.</p>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-primary" href="tel:+14352944185"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-ghost" href="sms:+14352944185"><svg aria-hidden="true"><use href="#i-chat"/></svg>Text</a>
+  <a class="btn btn-ghost" href="#contact">Quote</a>
+</div>
+
+<script>
+  document.getElementById('quote').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, note = document.getElementById('formnote');
+    if (!f.name.value.trim() || !f.phone.value.trim()) {
+      note.textContent = 'Please add your name and phone number so we can reach you.';
+      (f.name.value.trim() ? f.phone : f.name).focus();
+      return;
+    }
+    var body = 'Name: ' + f.name.value + '\nPhone: ' + f.phone.value + '\nTown: ' + f.town.value +
+               '\nService: ' + f.service.value + '\n\n' + f.message.value;
+    location.href = 'mailto:cazareslawncarellc@gmail.com?subject=' +
+      encodeURIComponent('Free quote request: ' + f.service.value) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
