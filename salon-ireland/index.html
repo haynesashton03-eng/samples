@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salon Ireland | Hair Salon on Highway 105, Boone, NC</title>
+<meta name="description" content="Salon Ireland is an upscale hair salon on Highway 105 in Boone, North Carolina. Call (828) 865-2277 to book.">
+<meta name="theme-color" content="#1f3d34">
+<style>
+  :root {
+    --ink: #1c2421;
+    --muted: #4a5651;
+    --cream: #faf6ef;
+    --sand: #efe6d8;
+    --green: #1f3d34;
+    --green-2: #2c5446;
+    --gold: #c49a5a;
+    --gold-ink: #7a5520;
+    --white: #ffffff;
+    --radius: 14px;
+    --max: 1080px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--cream);
+    line-height: 1.6;
+    font-size: 1.0625rem;
+  }
+  h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; line-height: 1.15; font-weight: 600; margin: 0 0 .5em; }
+  h1 { font-size: clamp(2.3rem, 7vw, 4rem); letter-spacing: -.01em; }
+  h2 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); }
+  h3 { font-size: 1.25rem; }
+  p { margin: 0 0 1em; }
+  a { color: var(--green-2); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 16px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 12px; background: var(--white); padding: 8px 12px; z-index: 10; }
+
+  /* Placeholder marker */
+  .ph { background: #fff3cd; color: #5c4400; border: 1px dashed #b38600; border-radius: 6px; padding: 0 .35em; font-size: .92em; }
+
+  /* Sample notice */
+  .sample-bar { background: var(--ink); color: #f3efe7; font-size: .875rem; text-align: center; padding: 8px 16px; }
+  .sample-bar a { color: #f1d39f; }
+
+  /* Header */
+  header.site { background: var(--green); color: var(--white); position: sticky; top: 0; z-index: 5; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; }
+  .brand { color: var(--white); text-decoration: none; font-family: Georgia, serif; font-size: 1.35rem; letter-spacing: .04em; display: flex; align-items: center; gap: 10px; }
+  .brand svg { flex: none; }
+  .nav ul { list-style: none; display: none; gap: 22px; margin: 0; padding: 0; }
+  .nav ul a { color: #e8efe9; text-decoration: none; font-size: .95rem; }
+  .nav ul a:hover { color: var(--white); text-decoration: underline; }
+  @media (min-width: 760px) { .nav ul { display: flex; } }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 1rem; border: 2px solid transparent; }
+  .btn-gold { background: var(--gold); color: #1d1408; }
+  .btn-gold:hover { background: #d4ad70; }
+  .btn-ghost { border-color: rgba(255,255,255,.7); color: var(--white); }
+  .btn-ghost:hover { background: rgba(255,255,255,.1); }
+  .btn-green { background: var(--green); color: var(--white); }
+  .btn-green:hover { background: var(--green-2); }
+  .btn-sm { min-height: 40px; padding: 0 16px; font-size: .95rem; }
+
+  /* Hero */
+  .hero { background: var(--green); color: var(--white); position: relative; overflow: hidden; padding: 56px 0 72px; }
+  .hero::before, .hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+  .hero::before { width: 420px; height: 420px; right: -140px; top: -120px; border: 2px solid rgba(196,154,90,.35); }
+  .hero::after { width: 260px; height: 260px; right: 40px; bottom: -150px; background: rgba(255,255,255,.05); }
+  .hero .eyebrow { text-transform: uppercase; letter-spacing: .16em; font-size: .8rem; color: #f1d39f; margin-bottom: 14px; }
+  .hero p.lead { font-size: 1.15rem; color: #e1ebe5; max-width: 34em; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+  .hero .meta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: .95rem; color: #d5e2da; }
+  .hero .meta span { display: inline-flex; align-items: center; gap: 8px; }
+
+  section { padding: 64px 0; }
+  .section-head { max-width: 40em; margin-bottom: 28px; }
+  .section-head p { color: var(--muted); }
+
+  /* Services */
+  .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 960px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+  .card { background: var(--white); border-radius: var(--radius); padding: 24px; border: 1px solid #e7ddcc; }
+  .card .icon { width: 48px; height: 48px; border-radius: 12px; background: var(--sand); display: grid; place-items: center; margin-bottom: 14px; color: var(--green); }
+  .card p { color: var(--muted); margin: 0; font-size: .98rem; }
+  .note { margin-top: 18px; font-size: .92rem; color: var(--muted); }
+
+  /* Split: about + hours */
+  .alt { background: var(--sand); }
+  .split { display: grid; gap: 28px; grid-template-columns: 1fr; }
+  @media (min-width: 860px) { .split { grid-template-columns: 1.2fr 1fr; align-items: start; } }
+  .hours { background: var(--white); border-radius: var(--radius); padding: 24px; border: 1px solid #e2d6c2; }
+  .hours table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  .hours th, .hours td { text-align: left; padding: 10px 0; border-bottom: 1px solid #eee5d6; }
+  .hours td { text-align: right; }
+  .hours tr:last-child th, .hours tr:last-child td { border-bottom: 0; }
+
+  /* Reviews placeholder */
+  .reviews-ph { border: 2px dashed #c9b893; border-radius: var(--radius); padding: 32px 20px; text-align: center; color: var(--muted); background: #fffdf8; }
+
+  /* Visit */
+  .visit { background: var(--green); color: var(--white); }
+  .visit h2 { color: var(--white); }
+  .visit .split p { color: #dce7e0; }
+  .contact-list { list-style: none; padding: 0; margin: 0 0 24px; display: grid; gap: 14px; }
+  .contact-list li { display: flex; gap: 12px; align-items: flex-start; }
+  .contact-list a { color: var(--white); font-weight: 600; }
+  .contact-list svg { flex: none; margin-top: 3px; color: var(--gold); }
+  .map-ph { border-radius: var(--radius); min-height: 220px; background:
+      linear-gradient(135deg, rgba(255,255,255,.06) 25%, transparent 25%) 0 0/28px 28px,
+      var(--green-2);
+    display: grid; place-items: center; text-align: center; padding: 24px; color: #e6efe9; border: 1px solid rgba(255,255,255,.15); }
+
+  /* Get started (sample offer) */
+  .offer { background: var(--white); border-top: 4px solid var(--gold); }
+  .offer .box { max-width: 46em; }
+  .offer .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+
+  footer { background: var(--ink); color: #cfd6d2; font-size: .92rem; padding: 28px 0 90px; }
+  footer a { color: #f1d39f; }
+  @media (min-width: 760px) { footer { padding-bottom: 28px; } }
+
+  /* Sticky mobile call bar */
+  .callbar { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(28,36,33,.97); z-index: 6; }
+  .callbar .btn { flex: 1; min-height: 46px; }
+  @media (min-width: 760px) { .callbar { display: none; } }
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Salon Ireland. This is not Salon Ireland's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=salon-ireland" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample-bar" role="note">
+  Free sample homepage prepared for Salon Ireland. Items marked <span class="ph">like this</span> are placeholders to confirm. <a href="#get-started">About this sample</a>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Salon Ireland, home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <circle cx="10" cy="23" r="5" fill="none" stroke="#c49a5a" stroke-width="2.4"/>
+        <circle cx="22" cy="23" r="5" fill="none" stroke="#c49a5a" stroke-width="2.4"/>
+        <path d="M13.5 19.5 25 4M18.5 19.5 7 4" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      Salon Ireland
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="tel:+18288652277">Call to book</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Hair salon · Boone, North Carolina</p>
+      <h1 id="hero-title">Salon Ireland</h1>
+      <p class="lead">An upscale hair salon on Highway 105 in Boone. Give us a call to book your next appointment.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="tel:+18288652277">
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (828) 865-2277
+        </a>
+        <a class="btn btn-ghost" href="#services">See services</a>
+      </div>
+      <div class="meta">
+        <span>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c49a5a" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          Highway 105, Boone, NC 28607
+        </span>
+        <span>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#c49a5a" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.2 3.2-1.4 1.4L11 13.2V6h2z"/></svg>
+          <span class="ph">[Confirm your hours]</span>
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-title">Services</h2>
+        <p>Salon and barber services in one place. <span class="ph">[Confirm or edit this service list]</span></p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32"><circle cx="10" cy="23" r="4.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="22" cy="23" r="4.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M13 19.5 24 5M19 19.5 8 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Haircuts</h3>
+          <p>Precision cuts and shaping, tailored to your hair and how you wear it.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32"><path d="M16 4c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 20a4 4 0 0 0 4 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
+          </div>
+          <h3>Color</h3>
+          <p>Color services from a subtle refresh to a whole new look.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32"><path d="M6 10c4-4 8 4 12 0s6-2 8 0M6 16c4-4 8 4 12 0s6-2 8 0M6 22c4-4 8 4 12 0s6-2 8 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Styling</h3>
+          <p>Blowouts and styling for everyday polish or a special occasion.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7 11h18M12 4v7M20 4v7" stroke="currentColor" stroke-width="2.2"/></svg>
+          </div>
+          <h3>Men's cuts &amp; barbering</h3>
+          <p>Clean, classic cuts and tidy-ups for men.</p>
+        </article>
+      </div>
+      <p class="note">Pricing: <span class="ph">[Add your prices, or say “call for pricing”]</span></p>
+    </div>
+  </section>
+
+  <section class="alt" id="hours" aria-labelledby="about-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="about-title">Welcome to Salon Ireland</h2>
+        <p>Salon Ireland is an upscale hair salon on Highway 105 in Boone. <span class="ph">[Add a few sentences about your team, your style and what makes a visit to Salon Ireland different.]</span></p>
+        <p>Appointments are easiest by phone. Call <a href="tel:+18288652277">(828) 865-2277</a> and we'll find a time that works.</p>
+      </div>
+      <div class="hours" aria-labelledby="hours-title">
+        <h3 id="hours-title">Hours</h3>
+        <table>
+          <caption class="skip">Opening hours (placeholders)</caption>
+          <tbody>
+            <tr><th scope="row">Monday</th><td><span class="ph">[Hours]</span></td></tr>
+            <tr><th scope="row">Tuesday</th><td><span class="ph">[Hours]</span></td></tr>
+            <tr><th scope="row">Wednesday</th><td><span class="ph">[Hours]</span></td></tr>
+            <tr><th scope="row">Thursday</th><td><span class="ph">[Hours]</span></td></tr>
+            <tr><th scope="row">Friday</th><td><span class="ph">[Hours]</span></td></tr>
+            <tr><th scope="row">Saturday</th><td><span class="ph">[Hours]</span></td></tr>
+            <tr><th scope="row">Sunday</th><td><span class="ph">[Hours]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviews-title">What clients say</h2>
+      </div>
+      <div class="reviews-ph">
+        <p><strong>[Your reviews here]</strong></p>
+        <p>Real client reviews, quoted with permission, go in this space.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap split">
+      <div>
+        <h2 id="visit-title">Visit us</h2>
+        <ul class="contact-list">
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <div>Highway 105<br>Boone, NC 28607<br><span class="ph">[Add street number &amp; parking tips]</span></div>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            <div><a href="tel:+18288652277">(828) 865-2277</a></div>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.5V17h16V7.5z"/></svg>
+            <div><span class="ph">[Your email address]</span></div>
+          </li>
+        </ul>
+        <a class="btn btn-gold" href="tel:+18288652277">Call to book</a>
+      </div>
+      <div class="map-ph" role="img" aria-label="Map placeholder">
+        <p><strong>[Map of your location goes here]</strong><br>Highway 105, Boone, NC 28607</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="offer" id="get-started" aria-labelledby="offer-title">
+    <div class="wrap">
+      <div class="box">
+        <h2 id="offer-title">About this sample</h2>
+        <p>This free sample homepage was made for Salon Ireland by Ashton Haynes, a web developer working with small businesses across the US. There's no obligation.</p>
+        <p>If you like it, it can become your real website, set up on your own web address, from $750. Yellow items are placeholders we'd fill in together with your real hours, services and details.</p>
+        <div class="actions">
+          <a class="btn btn-green" href="#get-started">Reply to Ashton's email to get started</a>
+          <a class="btn btn-gold" href="#get-started"><span class="ph">[Book a quick call link]</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Salon Ireland · Highway 105, Boone, NC 28607 · <a href="tel:+18288652277">(828) 865-2277</a></p>
+    <p>Sample homepage. Not yet the official website of Salon Ireland.</p>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-gold" href="tel:+18288652277">Call (828) 865-2277</a>
+  <a class="btn btn-ghost" href="#hours">Hours</a>
+</div>
+</body>
+</html>
