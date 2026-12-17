@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>J &amp; S Cleaning Service LLC | House Cleaning in Kansas City, Missouri</title>
+<meta name="description" content="J &amp; S Cleaning Service LLC, Kansas City: you dirty it, we clean it. From mess to fresh. Call or text (816) 536-1904.">
+<meta name="theme-color" content="#4b2963">
+<!--
+  SAMPLE HOMEPAGE prepared for J & S Cleaning Service LLC. Not the business's live site.
+  Wording, phone, email and rating come from the J & S Cleaning Service, LLC Facebook page (checked Dec 2026). The service list is a typical cleaning list to confirm.
+  Anything in [square brackets] is a placeholder to confirm or replace.
+-->
+<style>
+  :root{
+    --c900:#3a1f4d; --c800:#4b2963; --c600:#7a46a0; --c100:#f2eaf8;
+    --acc:#7fe0c3; --ink:#221a28; --muted:#5a5163; --bg:#fbf9fc; --card:#ffffff; --line:#e6dfeb;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+  img,svg{display:block}
+  a{color:var(--c600)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 14px;z-index:100}
+  .skip:focus{left:10px;top:10px}
+  :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+  h1,h2,h3{line-height:1.2;margin:0 0 .5em}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--c900)}
+  .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;font-weight:700;color:var(--c600);margin:0 0 .4em}
+  .ph{background:#fff3c4;color:#5a4500;padding:0 .3em;border-radius:4px;font-weight:600}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;padding:.85em 1.3em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:1rem;cursor:pointer;min-height:48px}
+  .btn svg{width:20px;height:20px;flex:none}
+  .btn-primary{background:var(--acc);color:var(--c900)}
+  .btn-primary:hover{background:#9be9d2}
+  .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn-dark{background:var(--c800);color:#fff}
+  .btn-dark:hover{background:var(--c900)}
+
+  /* header */
+  header.top{background:var(--c900);color:#fff;position:sticky;top:0;z-index:50}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:.01em}
+  .brand .mark{width:36px;height:36px;border-radius:10px;background:var(--acc);display:grid;place-items:center}
+  .brand .mark svg{width:22px;height:22px}
+  nav.main ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+  nav.main a{color:#efe8f5;text-decoration:none;font-weight:600;font-size:.95rem}
+  nav.main a:hover{color:var(--acc)}
+  .top-call{color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+  .top-call small{display:block;font-weight:500;font-size:.72rem;color:#c7b8d4;text-transform:uppercase;letter-spacing:.08em}
+  @media (max-width:860px){nav.main{display:none}}
+
+  /* hero */
+  .hero{background:
+      radial-gradient(1200px 400px at 85% -10%, rgba(127,224,195,.25), transparent 60%),
+      linear-gradient(160deg,var(--c800),var(--c900));color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{padding-top:64px;padding-bottom:88px;position:relative;z-index:1}
+  .hero h1{font-size:clamp(2.1rem,6vw,3.6rem);max-width:15ch;margin-bottom:.3em}
+  .hero .tag{font-size:clamp(1.1rem,2.4vw,1.35rem);color:#e2d8ec;max-width:40ch;margin:0 0 1.6em}
+  .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:2em 0 0}
+  .badges li{display:flex;align-items:center;gap:.45em;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:.45em .9em;border-radius:999px;font-weight:600;font-size:.92rem}
+  .badges svg{width:18px;height:18px;color:var(--acc)}
+  .hero .hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px}
+
+  /* sections */
+  section{padding:72px 0}
+  .lead{color:var(--muted);max-width:60ch;margin:0 0 2em}
+
+  /* services */
+  .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .svc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:transform .15s,box-shadow .15s}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(58,31,77,.08)}
+  .svc .ico{width:52px;height:52px;border-radius:12px;background:var(--c100);color:var(--c800);display:grid;place-items:center;margin-bottom:14px}
+  .svc .ico svg{width:28px;height:28px}
+  .svc h3{font-size:1.2rem;color:var(--c900);margin-bottom:.3em}
+  .svc p{margin:0;color:var(--muted);font-size:.97rem}
+  .svc.season{border-color:var(--c600);background:linear-gradient(180deg,#fff, var(--c100))}
+  .svc .pill{display:inline-block;font-size:.72rem;font-weight:700;background:var(--c800);color:#fff;border-radius:999px;padding:.15em .6em;margin-left:.4em;vertical-align:middle}
+  .also{margin-top:20px;color:var(--muted);font-size:.95rem}
+
+  /* why */
+  .why{background:var(--c100)}
+  .why .wrap{display:grid;gap:40px;grid-template-columns:1.1fr 1fr;align-items:center}
+  @media (max-width:860px){.why .wrap{grid-template-columns:1fr}}
+  blockquote.promise{margin:0;font-size:clamp(1.3rem,3vw,1.75rem);font-weight:700;color:var(--c900);line-height:1.35;border-left:6px solid var(--c600);padding-left:20px}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  .stat{background:#fff;border-radius:var(--radius);padding:22px;text-align:center;border:1px solid var(--line)}
+  .stat b{display:block;font-size:2rem;color:var(--c800);line-height:1.1}
+  .stat span{color:var(--muted);font-size:.92rem}
+
+  /* reviews */
+  .reviews-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:24px}
+  .rating{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--c900)}
+  .stars{display:flex;gap:2px;color:#e3a008}
+  .stars svg{width:20px;height:20px}
+  .rev{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin:0;display:flex;flex-direction:column;gap:12px}
+  .rev p{margin:0;font-size:1.02rem}
+  .rev footer{color:var(--muted);font-size:.9rem;font-weight:600}
+  .src{font-size:.85rem;color:var(--muted);margin-top:14px}
+
+  /* area */
+  .area ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+  .area li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4em 1em;font-weight:600;color:var(--c900);font-size:.95rem}
+  .area li.home{background:var(--c800);color:#fff;border-color:var(--c800)}
+
+  /* contact */
+  .contact{background:var(--c900);color:#fff}
+  .contact h2{color:#fff}
+  .contact .wrap{display:grid;gap:40px;grid-template-columns:1fr 1.1fr}
+  @media (max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+  .contact .lead{color:#d6c8e3}
+  .cinfo{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:14px}
+  .cinfo li{display:flex;gap:12px;align-items:flex-start}
+  .cinfo svg{width:22px;height:22px;color:var(--acc);flex:none;margin-top:3px}
+  .cinfo a{color:#fff;font-weight:700;text-decoration:none;word-break:break-word}
+  .cinfo a:hover{text-decoration:underline}
+  .cinfo small{display:block;color:#c7b8d4}
+  form.quote{background:#fff;color:var(--ink);border-radius:var(--radius);padding:26px;display:grid;gap:14px}
+  form.quote h3{color:var(--c900);font-size:1.3rem;margin:0}
+  label{font-weight:600;font-size:.93rem;display:block;margin-bottom:4px}
+  input,select,textarea{width:100%;font:inherit;padding:.7em .8em;border:1.5px solid #c4b8cf;border-radius:10px;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{border-color:var(--c600);outline:none;box-shadow:0 0 0 3px rgba(122,70,160,.2)}
+  .row2{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+  @media (max-width:520px){.row2{grid-template-columns:1fr}}
+  .formnote{font-size:.85rem;color:var(--muted);margin:0}
+
+  /* footer */
+  footer.site{background:#28153a;color:#c7b8d4;padding:32px 0 96px;font-size:.92rem}
+  footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  footer.site a{color:#efe8f5}
+  .sample-note{margin-top:14px;width:100%;font-size:.82rem;color:#9a8aa8}
+
+  /* mobile call bar */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(40,21,58,.97);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .callbar .btn{flex:1;padding:.75em .5em}
+  @media (max-width:700px){.callbar{display:flex} .top-call{display:none} footer.site{padding-bottom:110px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.svc{transition:none}}
+  .rating .thumb{display:grid;place-items:center;width:30px;height:30px;border-radius:999px;background:var(--c100);color:var(--c800)}
+  .rating .thumb svg{width:18px;height:18px}
+  .rev.placeholder{border-style:dashed;background:transparent}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for J &amp; S Cleaning Service LLC. This is not J &amp; S Cleaning Service LLC's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=j-s-cleaning-service" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Inline icon set (simple shapes, no copied artwork) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-thumb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11H3V10z"/><path d="M7 10l4-8a3 3 0 0 1 3 3v4h5.5a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 18.1 21H7"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/><path d="M9 15a3 3 0 0 0 3 3"/></symbol>
+  <symbol id="i-pipe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h9a3 3 0 0 1 3 3v12"/><path d="M3 3v6M12 21h6"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 6.5l14.2 11M19.1 6.5 4.9 17.5"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2"/></symbol>
+  <symbol id="i-fan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/><path d="M12 10V4M13.7 13l5.2 3M10.3 13l-5.2 3"/></symbol>
+  <symbol id="i-thermo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="8" rx="2"/><path d="M6 10h12"/><path d="M7 17l-1 3M12 17v3M17 17l1 3"/></symbol>
+  <symbol id="i-shower" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V8a4 4 0 0 1 8 0"/><path d="M9 8h6"/><path d="M11 12v1M14 12v1M17 12v1M12 16v1M15 16v1"/></symbol>
+  <symbol id="i-toilet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h5v7H6z"/><path d="M4 10h15a6 6 0 0 1-6 6h-3l1 5H7l1-5.4A6 6 0 0 1 4 10z"/></symbol>
+  <symbol id="i-hydrant" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M9 21V9h6v12"/><path d="M8 9a4 4 0 0 1 8 0"/><path d="M6 13h3M15 13h3"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M11 21v-3h2v3"/></symbol>
+  <symbol id="i-broom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 3l-8 8"/><path d="M10 9l5 5-2 7H4l1-7z"/><path d="M8 21l1-4M11 21l.5-3"/></symbol>
+  <symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l7-7"/><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l7 7a2 2 0 0 0 2.8-2.8l-7-7"/><path d="M15 3l6 6-2 2-6-6z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="J &amp; S Cleaning Service LLC, back to top">
+      <span class="mark" aria-hidden="true"><svg style="color:#3a1f4d"><use href="#i-sparkle"/></svg></span>
+      J &amp; S Cleaning
+    </a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#area">Service Area</a></li>
+        <li><a href="#contact">Free Quote</a></li>
+      </ul>
+    </nav>
+    <a class="top-call" href="tel:+18165361904"><small>Call or Text</small>(816) 536-1904</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" style="padding:0">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--acc)">Kansas City, Missouri</p>
+      <h1>You Dirty It, We Clean It</h1>
+      <p class="tag">From mess to fresh. Let J &amp; S Cleaning Service take cleaning off your to-do list.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="tel:+18165361904"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (816) 536-1904</a>
+        <a class="btn btn-ghost" href="sms:+18165361904"><svg aria-hidden="true"><use href="#i-chat"/></svg>Text for a Free Quote</a>
+      </div>
+      <ul class="badges" aria-label="Highlights">
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>100% Recommended on Facebook</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg>Kansas City Based</li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span class="ph">[Insured]</span></li>
+        <li><svg aria-hidden="true"><use href="#i-check"/></svg><span class="ph">[Free Quotes]</span></li>
+      </ul>
+    </div>
+    <svg class="hills" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C240 10 420 80 720 40 S1200 10 1440 50 V90 H0Z" fill="#7a46a0" opacity=".45"/>
+      <path d="M0 75 C300 40 520 95 820 60 S1260 50 1440 70 V90 H0Z" fill="#fbf9fc"/>
+    </svg>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>Cleaning services</h2>
+      <p class="lead">Come home to a clean house. <span class="ph">[Service list to confirm with you]</span></p>
+      <div class="grid">
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-home"/></svg></div>
+          <h3>House Cleaning</h3>
+          <p>Kitchens, bathrooms, floors and dusting, done top to bottom.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-sparkle"/></svg></div>
+          <h3>Deep Cleaning</h3>
+          <p>The detailed clean for baseboards, grime and the spots that get skipped.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-box"/></svg></div>
+          <h3>Move-In / Move-Out</h3>
+          <p><span class="ph">[Confirm]</span> An empty home cleaned for the next family or for your deposit.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-cal"/></svg></div>
+          <h3>Recurring Cleaning</h3>
+          <p><span class="ph">[Confirm]</span> Weekly, every other week or monthly visits.</p>
+        </article>
+        <article class="svc">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-building"/></svg></div>
+          <h3>Office Cleaning</h3>
+          <p><span class="ph">[Confirm]</span> A clean workspace for small offices.</p>
+        </article>
+        <article class="svc season">
+          <div class="ico"><svg aria-hidden="true"><use href="#i-broom"/></svg></div>
+          <h3>Holiday Cleaning <span class="pill">This season</span></h3>
+          <p><span class="ph">[Confirm]</span> Get the house ready before the guests arrive.</p>
+        </article>
+      </div>
+      <p class="also"><span class="ph">[Add any other services you offer.]</span> Not sure what you need? <a href="#contact">Ask for a free quote.</a></p>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Why choose J &amp; S Cleaning?</p>
+        <blockquote class="promise">“You dirty it, we clean it.”</blockquote>
+        <p style="margin-top:1.2em;color:var(--muted)">From mess to fresh, so you can spend your time on what matters to you. <span class="ph">[A line about who you are and how you work.]</span></p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>100%</b><span>Recommend us on Facebook</span></div>
+        <div class="stat"><b>KC</b><span>Locally based</span></div>
+        <div class="stat"><b><span class="ph">[ ]</span></b><span><span class="ph">[Years cleaning]</span></span></div>
+        <div class="stat"><b><span class="ph">[Free]</span></b><span><span class="ph">[Quotes]</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div>
+          <p class="eyebrow">Reviews</p>
+          <h2 style="margin:0">What customers say</h2>
+        </div>
+        <div class="rating">
+          <span class="thumb" aria-hidden="true"><svg><use href="#i-thumb"/></svg></span>
+          100% recommend on Facebook
+        </div>
+      </div>
+      <div class="grid">
+        <figure class="rev placeholder">
+          <p><span class="ph">[A customer review from your Facebook page goes here]</span></p>
+          <footer><span class="ph">[Customer name]</span> · Facebook review</footer>
+        </figure>
+        <figure class="rev placeholder">
+          <p><span class="ph">[A customer review from your Facebook page goes here]</span></p>
+          <footer><span class="ph">[Customer name]</span> · Facebook review</footer>
+        </figure>
+        <figure class="rev placeholder">
+          <p><span class="ph">[A customer review from your Facebook page goes here]</span></p>
+          <footer><span class="ph">[Customer name]</span> · Facebook review</footer>
+        </figure>
+      </div>
+      <p class="src">Rating as shown on the J &amp; S Cleaning Service, LLC Facebook page. <span class="ph">[Your best reviews get added here]</span> · <a href="https://www.facebook.com/JSCleaningkc/" rel="noopener">See all reviews on Facebook</a></p>
+    </div>
+  </section>
+
+  <section class="area" id="area" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Service area</p>
+      <h2>Serving Kansas City and the surrounding area</h2>
+      <ul>
+        <li class="home">Kansas City</li><li><span class="ph">[Add the neighborhoods and towns you serve]</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="color:var(--acc)">Free Quote</p>
+        <h2>Let&#x27;s get your home sparkling</h2>
+        <p class="lead">Call or text for the fastest answer, or send a few details and we'll get back to you.</p>
+        <ul class="cinfo">
+          <li><svg aria-hidden="true"><use href="#i-phone"/></svg><div><small>Call or Text</small><a href="tel:+18165361904">(816) 536-1904</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-mail"/></svg><div><small>Email</small><a href="mailto:jscleaningkc@gmail.com">jscleaningkc@gmail.com</a></div></li>
+          <li><svg aria-hidden="true"><use href="#i-pin"/></svg><div><small>Location</small>Kansas City, Missouri</div></li>
+          <li><svg aria-hidden="true"><use href="#i-clock"/></svg><div><small>Hours</small><span class="ph">[Your hours here]</span></div></li>
+        </ul>
+        <a class="btn btn-ghost" href="https://www.facebook.com/JSCleaningkc/" rel="noopener">Follow us on Facebook</a>
+      </div>
+
+      <form class="quote" id="quote" novalidate>
+        <h3>Request a free quote</h3>
+        <div class="row2">
+          <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <div class="row2">
+          <div><label for="town">Town</label><input id="town" name="town" autocomplete="address-level2" placeholder="e.g. Kansas City"></div>
+          <div>
+            <label for="service">Service</label>
+            <select id="service" name="service">
+              <option>House cleaning</option><option>Deep cleaning</option><option>Move-in / move-out</option><option>Recurring cleaning</option><option>Office cleaning</option><option>Other / not sure</option>
+            </select>
+          </div>
+        </div>
+        <div><label for="msg">Tell us about the job</label><textarea id="msg" name="message" rows="4"></textarea></div>
+        <button class="btn btn-dark" type="submit">Send request</button>
+        <p class="formnote" id="formnote" role="status">This opens your email app with the details filled in. <span class="ph">[Can be connected to a form service so requests arrive directly]</span></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div><strong style="color:#fff">J &amp; S Cleaning Service LLC</strong><br>You dirty it, we clean it · Kansas City, Missouri</div>
+    <div><a href="tel:+18165361904">(816) 536-1904</a> · <a href="mailto:jscleaningkc@gmail.com">Email</a> · <a href="https://www.facebook.com/JSCleaningkc/" rel="noopener">Facebook</a></div>
+    <p class="sample-note">Sample homepage design prepared for J &amp; S Cleaning Service LLC. Items marked [like this] are placeholders.</p>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick contact">
+  <a class="btn btn-primary" href="tel:+18165361904"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a class="btn btn-ghost" href="sms:+18165361904"><svg aria-hidden="true"><use href="#i-chat"/></svg>Text</a>
+  <a class="btn btn-ghost" href="#contact">Quote</a>
+</div>
+
+<script>
+  document.getElementById('quote').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = e.target, note = document.getElementById('formnote');
+    if (!f.name.value.trim() || !f.phone.value.trim()) {
+      note.textContent = 'Please add your name and phone number so we can reach you.';
+      (f.name.value.trim() ? f.phone : f.name).focus();
+      return;
+    }
+    var body = 'Name: ' + f.name.value + '\nPhone: ' + f.phone.value + '\nTown: ' + f.town.value +
+               '\nService: ' + f.service.value + '\n\n' + f.message.value;
+    location.href = 'mailto:jscleaningkc@gmail.com?subject=' +
+      encodeURIComponent('Free Quote request: ' + f.service.value) + '&body=' + encodeURIComponent(body);
+  });
+</script>
+</body>
+</html>
