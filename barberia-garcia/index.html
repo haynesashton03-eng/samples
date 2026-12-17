@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería García | Barbershop in Boone, NC</title>
+<meta name="description" content="Barbería García is a barbershop in Boone, North Carolina. Men's haircuts, skin fades, beard trims and kids' cuts. Call (828) 457-5091 or book online.">
+<meta name="theme-color" content="#1c1917">
+<style>
+  :root{
+    --ink:#1c1917; --ink-2:#292524; --cream:#faf6ef; --paper:#ffffff;
+    --red:#b91c1c; --red-dark:#991b1b; --blue:#1e3a8a; --muted:#57534e;
+    --line:#e7e0d4; --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+  a{color:inherit}
+  img{max-width:100%}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:100}
+  :focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+
+  /* sample banner */
+  .sample{background:#fef3c7;color:#422006;font-size:14px;text-align:center;padding:8px 16px}
+  .sample a{font-weight:700}
+
+  /* header */
+  header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:.3px}
+  .pole{width:14px;height:36px;border-radius:7px;border:2px solid #fff;
+    background:repeating-linear-gradient(135deg,var(--red) 0 6px,#fff 6px 12px,var(--blue) 12px 18px,#fff 18px 24px)}
+  .nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+  .nav ul a{text-decoration:none;color:#e7e5e4;font-weight:500}
+  .nav ul a:hover{color:#fff;text-decoration:underline}
+  .nav .call{white-space:nowrap}
+  @media (max-width:760px){.nav ul{display:none}}
+
+  /* buttons */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:16px}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-red:hover{background:var(--red-dark)}
+  .btn-ghost{border-color:#fff;color:#fff}
+  .btn-ghost:hover{background:#fff;color:var(--ink)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn svg{width:18px;height:18px;flex:none}
+
+  /* hero */
+  .hero{background:var(--ink-2);color:#fff;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-60px;top:-40px;width:180px;height:140%;transform:rotate(12deg);opacity:.18;
+    background:repeating-linear-gradient(135deg,var(--red) 0 22px,#fff 22px 44px,var(--blue) 44px 66px,#fff 66px 88px)}
+  .hero .wrap{position:relative;z-index:1;padding-top:72px;padding-bottom:80px}
+  .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:13px;color:#fca5a5;font-weight:700;margin:0 0 10px}
+  .hero h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:0 0 16px;max-width:14ch}
+  .hero p.lead{font-size:clamp(18px,2.4vw,21px);color:#e7e5e4;max-width:40ch;margin:0 0 28px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .quick{display:flex;flex-wrap:wrap;gap:10px 24px;margin:32px 0 0;padding:0;list-style:none;color:#d6d3d1;font-size:15px}
+  .quick li::before{content:"✓ ";color:#fca5a5;font-weight:700}
+
+  section{padding:72px 0}
+  h2{font-size:clamp(28px,4.5vw,40px);line-height:1.15;margin:0 0 10px}
+  .sub{color:var(--muted);margin:0 0 32px;max-width:60ch}
+
+  /* services */
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:6px}
+  .card h3{margin:0;font-size:20px}
+  .card .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;color:var(--muted);font-size:15px}
+  .price{font-size:22px;font-weight:800;color:var(--red-dark)}
+  .icon{width:44px;height:44px;border-radius:12px;background:#fee2e2;color:var(--red-dark);display:grid;place-items:center;margin-bottom:6px}
+  .icon svg{width:24px;height:24px}
+  .note{font-size:14px;color:var(--muted);margin-top:18px}
+
+  /* barbers */
+  .alt{background:var(--paper);border-block:1px solid var(--line)}
+  .team{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+  .person{text-align:center;padding:24px 16px;border:1px solid var(--line);border-radius:var(--radius);background:var(--cream)}
+  .avatar{width:72px;height:72px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:28px;font-weight:800;color:#fff;background:var(--ink)}
+  .person:nth-child(2) .avatar{background:var(--red-dark)}
+  .person:nth-child(3) .avatar{background:var(--blue)}
+  .person h3{margin:0;font-size:19px}
+
+  /* why */
+  .why{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none;padding:0;margin:0}
+  .why li{background:var(--paper);border-left:5px solid var(--red);border-radius:10px;padding:18px 20px}
+  .why strong{display:block;font-size:18px;margin-bottom:2px}
+
+  /* reviews placeholder */
+  .placeholder{border:2px dashed #a8a29e;border-radius:var(--radius);padding:28px;text-align:center;color:var(--muted);background:#fff}
+
+  /* visit */
+  .visit{display:grid;gap:24px;grid-template-columns:1fr 1fr}
+  @media (max-width:760px){.visit{grid-template-columns:1fr}}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .panel h3{margin:0 0 14px;font-size:21px}
+  table{width:100%;border-collapse:collapse}
+  th,td{padding:9px 0;border-bottom:1px solid var(--line);text-align:left}
+  td{text-align:right}
+  tr.closed td{color:var(--red-dark);font-weight:700}
+  .contact-list{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:12px}
+  .contact-list a{font-weight:700}
+  .ph{background:#fef3c7;color:#422006;padding:1px 6px;border-radius:4px;font-size:.9em}
+
+  /* cta */
+  .cta{background:var(--red);color:#fff;text-align:center}
+  .cta p{color:#fee2e2;max-width:46ch;margin:0 auto 24px}
+  .cta .btn-ghost:hover{color:var(--red-dark)}
+
+  footer{background:var(--ink);color:#d6d3d1;padding:32px 0 100px;font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  @media (min-width:761px){footer{padding-bottom:32px}}
+
+  /* mobile call bar */
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(28,25,23,.97);box-shadow:0 -4px 16px rgba(0,0,0,.25)}
+  .callbar .btn{width:100%}
+  @media (min-width:761px){.callbar{display:none}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Barberia Garcia. This is not Barberia Garcia's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=barberia-garcia" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample" role="note">
+  Sample homepage prepared for Barbería García. Not an official site yet.
+  <a href="{{GET_STARTED_URL}}">Like it? Make it yours →</a>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Barbería García, home">
+      <span class="pole" aria-hidden="true"></span>
+      Barbería García
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#barbers">Barbers</a></li>
+        <li><a href="#visit">Hours &amp; location</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-red call" href="tel:+18284575091">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <span>Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Barbershop · Boone, NC</p>
+      <h1 id="hero-title">Clean fades. Sharp beards. Right here in Boone.</h1>
+      <p class="lead">Men's haircuts, skin fades, beard work and kids' cuts at Barbería García. Book a time online or just give us a call.</p>
+      <div class="actions">
+        <a class="btn btn-red" href="https://booksy.com/en-us/1284256_barberia-garcia_hair-salon_27118_boone" rel="noopener">Book an appointment</a>
+        <a class="btn btn-ghost" href="tel:+18284575091">Call (828) 457-5091</a>
+      </div>
+      <ul class="quick">
+        <li>Open 6 days a week</li>
+        <li>Kids welcome</li>
+        <li>Credit cards accepted</li>
+        <li>Parking</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Services &amp; prices</h2>
+      <p class="sub">Straightforward menu, straightforward prices. Tap “Book” to grab a time that works for you.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+          <h3>Men Haircut</h3>
+          <div class="meta"><span>About 30 min</span><span class="price">$21+</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20c2-6 4-9 8-9s6 3 8 9"/><circle cx="12" cy="6" r="3"/></svg></div>
+          <h3>Skin Fade</h3>
+          <div class="meta"><span>About 30 min</span><span class="price">$25</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9c0 7 3 11 6 11s6-4 6-11"/><path d="M9 14h6"/></svg></div>
+          <h3>Haircut &amp; Beard</h3>
+          <div class="meta"><span>About 45 min</span><span class="price">$30+</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9c0 7 3 11 6 11s6-4 6-11"/><path d="M8 5h8M9 14h6"/></svg></div>
+          <h3>Skin Fade &amp; Beard</h3>
+          <div class="meta"><span>About 50 min</span><span class="price">$35+</span></div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M6 21c0-3.5 2.7-6 6-6s6 2.5 6 6"/></svg></div>
+          <h3>Kid's Haircut</h3>
+          <div class="meta"><span>About 25 min</span><span class="price">$21+</span></div>
+        </article>
+      </div>
+      <p class="note">Prices and times as listed on our online booking page. “+” means starting price. <span class="ph">[Owner: please confirm current prices]</span></p>
+    </div>
+  </section>
+
+  <section class="alt" id="barbers" aria-labelledby="barbers-title">
+    <div class="wrap">
+      <h2 id="barbers-title">Meet the barbers</h2>
+      <p class="sub">Pick your barber when you book online. <span class="ph">[Add a short line about each barber]</span></p>
+      <div class="team">
+        <div class="person"><div class="avatar" aria-hidden="true">I</div><h3>Isaias</h3></div>
+        <div class="person"><div class="avatar" aria-hidden="true">F</div><h3>Fredy</h3></div>
+        <div class="person"><div class="avatar" aria-hidden="true">N</div><h3>Nerlly</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="why-title">
+    <div class="wrap">
+      <h2 id="why-title">Easy to get in the chair</h2>
+      <p class="sub">Everything you need to plan your visit.</p>
+      <ul class="why">
+        <li><strong>Evenings &amp; weekends</strong>Open until 7 or 8 most days, plus Sunday mornings.</li>
+        <li><strong>Book online, any time</strong>Choose your service and barber in a few taps.</li>
+        <li><strong>Bring the kids</strong>Child-friendly shop with kids' cuts on the menu.</li>
+        <li><strong>Easy to pay &amp; park</strong>Credit cards accepted and parking on site.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <h2 id="reviews-title">What clients say</h2>
+      <div class="placeholder">[Your reviews here — we'll add real reviews from your customers, with permission]</div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <h2 id="visit-title">Hours &amp; location</h2>
+      <p class="sub">Barbería García is in Boone, North Carolina.</p>
+      <div class="visit">
+        <div class="panel">
+          <h3>Hours</h3>
+          <table>
+            <caption class="skip">Weekly opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>10 am – 7 pm</td></tr>
+              <tr class="closed"><th scope="row">Tuesday</th><td>Closed</td></tr>
+              <tr><th scope="row">Wednesday</th><td>10 am – 7 pm</td></tr>
+              <tr><th scope="row">Thursday</th><td>10 am – 7 pm</td></tr>
+              <tr><th scope="row">Friday</th><td>9 am – 8 pm</td></tr>
+              <tr><th scope="row">Saturday</th><td>9 am – 8 pm</td></tr>
+              <tr><th scope="row">Sunday</th><td>9 am – 2 pm</td></tr>
+            </tbody>
+          </table>
+          <p class="note"><span class="ph">[Owner: please confirm hours, including any lunch break]</span></p>
+        </div>
+        <div class="panel">
+          <h3>Contact</h3>
+          <ul class="contact-list">
+            <li>Phone: <a href="tel:+18284575091">(828) 457-5091</a></li>
+            <li>Address: <span class="ph">[Street address]</span>, Boone, NC 28607</li>
+            <li>Email: <span class="ph">[Your email]</span></li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Barberia+Garcia+Boone+NC" rel="noopener">Get directions</a>
+            <a class="btn btn-red" href="https://booksy.com/en-us/1284256_barberia-garcia_hair-salon_27118_boone" rel="noopener">Book online</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Ready for a fresh cut?</h2>
+      <p>Book online in under a minute, or call and we'll find you a time.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn btn-ghost" href="tel:+18284575091">Call (828) 457-5091</a>
+        <a class="btn btn-dark" href="https://booksy.com/en-us/1284256_barberia-garcia_hair-salon_27118_boone" rel="noopener">Book an appointment</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Barbería García · Boone, NC</span>
+    <a href="tel:+18284575091">(828) 457-5091</a>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Quick actions">
+  <a class="btn btn-red" href="tel:+18284575091">Call now</a>
+  <a class="btn btn-ghost" href="https://booksy.com/en-us/1284256_barberia-garcia_hair-salon_27118_boone" rel="noopener">Book</a>
+</div>
+</body>
+</html>
