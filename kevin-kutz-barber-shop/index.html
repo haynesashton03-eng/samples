@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kevin Kutz &amp; Barber Shop | Barber in Boone, NC</title>
+<meta name="description" content="Kevin Kutz &amp; Barber Shop in Boone, North Carolina: men's haircuts, head shaves and beard trims. 207 Winklers Creek Rd, Suite 108. Call (828) 217-9308.">
+<meta name="theme-color" content="#1b2330">
+<style>
+  :root{
+    --ink:#1b2330; --ink-2:#2a3445; --cream:#f7f2e8; --paper:#fffdf8;
+    --red:#b3261e; --blue:#1f4f8f; --text:#1d1d1f; --muted:#555b66;
+    --line:#e4dccb; --radius:14px; --max:1080px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);background:var(--paper)}
+  a{color:var(--blue)}
+  a:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 16px}
+  .skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:100}
+  .skip:focus{left:8px}
+
+  /* Sample notice */
+  .sample{background:#fff4c2;color:#3d3300;font-size:14px;text-align:center;padding:8px 16px}
+  .sample a{color:#3d3300;font-weight:700}
+
+  /* Header */
+  header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+  .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.02em;line-height:1.15}
+  .brand small{display:block;font-weight:500;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#c9d1dd}
+  .pole{width:14px;height:38px;border-radius:7px;border:2px solid #fff;
+    background:repeating-linear-gradient(135deg,var(--red) 0 6px,#fff 6px 12px,var(--blue) 12px 18px,#fff 18px 24px)}
+  nav ul{list-style:none;margin:0;padding:0;display:flex;gap:20px}
+  nav a{color:#e6ebf2;text-decoration:none;font-weight:600;font-size:15px}
+  nav a:hover{color:#fff;text-decoration:underline}
+  .call-top{background:var(--red);color:#fff;text-decoration:none;font-weight:700;padding:9px 14px;border-radius:999px;white-space:nowrap}
+  @media (max-width:760px){nav{display:none}}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,var(--ink) 0%,var(--ink-2) 100%);color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-60px;top:-40px;width:180px;height:140%;transform:rotate(12deg);opacity:.14;
+    background:repeating-linear-gradient(135deg,var(--red) 0 22px,#fff 22px 44px,var(--blue) 44px 66px,#fff 66px 88px)}
+  .hero .wrap{position:relative;z-index:1}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f2c94c;margin-bottom:10px}
+  h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1;margin:0 0 14px;max-width:16ch}
+  .lead{font-size:1.15rem;color:#dbe2ec;max-width:38ch;margin:0 0 26px}
+  .ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:999px;font-size:1.05rem;min-height:48px}
+  .btn-primary{background:var(--red);color:#fff}
+  .btn-primary:hover{background:#951f18}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .btn svg{width:20px;height:20px;flex:none}
+  .quick{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;color:#dbe2ec;font-size:15px}
+  .quick li{display:flex;align-items:center;gap:8px}
+  .quick svg{width:18px;height:18px;flex:none;color:#f2c94c}
+
+  /* Sections */
+  section{padding:60px 0}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 8px;color:var(--ink)}
+  .sub{color:var(--muted);margin:0 0 30px;max-width:60ch}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:6px}
+  .icon{width:52px;height:52px;border-radius:12px;background:var(--cream);display:grid;place-items:center;color:var(--red);margin-bottom:6px}
+  .icon svg{width:28px;height:28px}
+  .card h3{margin:0;font-size:1.2rem;color:var(--ink)}
+  .card p{margin:0;color:var(--muted)}
+  .price{margin-top:auto;padding-top:10px;font-weight:700;color:var(--ink)}
+  .ph{background:#fff4c2;color:#5c4b00;border:1px dashed #c9a400;border-radius:6px;padding:1px 6px;font-weight:600;font-size:.92em}
+
+  .alt{background:var(--cream)}
+  .split{display:grid;gap:28px;grid-template-columns:1fr}
+  @media (min-width:820px){.split{grid-template-columns:1fr 1fr;align-items:start}}
+
+  table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+  th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+  tr:last-child th,tr:last-child td{border-bottom:0}
+  th{font-weight:600;color:var(--ink);width:45%}
+  .note{font-size:14px;color:var(--muted);margin-top:10px}
+
+  .visit{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .visit address{font-style:normal;font-size:1.1rem;margin:0 0 14px}
+  .visit .btn-primary,.visit .btn-dark{margin:6px 8px 0 0}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#0f141c}
+  .mapbox{margin-top:18px;height:180px;border-radius:12px;background:
+    linear-gradient(90deg,transparent 48%,#d9cfbb 48% 52%,transparent 52%),
+    linear-gradient(0deg,transparent 46%,#d9cfbb 46% 54%,transparent 54%),
+    linear-gradient(35deg,transparent 60%,#e8dfcd 60% 64%,transparent 64%),#f1ead9;
+    display:grid;place-items:center}
+  .pin{width:34px;height:34px;background:var(--red);border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 10px rgba(0,0,0,.2)}
+
+  .placeholder-box{border:2px dashed #c9a400;background:#fffbe6;border-radius:var(--radius);padding:28px;text-align:center;color:#5c4b00;font-weight:600}
+
+  footer{background:var(--ink);color:#c9d1dd;padding:36px 0 110px;font-size:15px}
+  footer a{color:#fff}
+  footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+
+  /* Sticky mobile action bar */
+  .mobilebar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(27,35,48,.97);box-shadow:0 -4px 16px rgba(0,0,0,.2)}
+  .mobilebar a{flex:1;justify-content:center;padding:12px 10px;font-size:1rem}
+  @media (min-width:761px){.mobilebar{display:none} footer{padding-bottom:36px}}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Kevin Kutz &amp; Barber Shop. This is not Kevin Kutz &amp; Barber Shop's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=kevin-kutz-barber-shop" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample" role="note">
+  This is a free sample homepage made for Kevin Kutz &amp; Barber Shop. Items in <span class="ph">yellow</span> are placeholders to confirm.
+  <a href="{{GET_STARTED_URL}}">Like it? Make it your real site</a>
+</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Kevin Kutz and Barber Shop, home">
+      <span class="pole" aria-hidden="true"></span>
+      <span>Kevin Kutz &amp; Barber Shop<small>Boone, North Carolina</small></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <a class="call-top" href="tel:+18282179308">Call now</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <span class="eyebrow">Barber shop &middot; Boone, NC</span>
+      <h1>Clean cuts, sharp shaves and tidy beards in Boone.</h1>
+      <p class="lead">Men's haircuts, head shaves and beard trims on Winklers Creek Road. Give us a call to check the chair.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="tel:+18282179308">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+          Call (828) 217-9308
+        </a>
+        <a class="btn btn-ghost" href="#visit">Get directions</a>
+      </div>
+      <ul class="quick">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>207 Winklers Creek Rd, Suite 108</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="ph">[Confirm hours]</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>Services</h2>
+      <p class="sub">Straightforward barbering, done right. <span class="ph">[Add any other services you offer]</span></p>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+          <h3>Men's Haircut</h3>
+          <p>A clean, tailored cut. <span class="ph">[Describe your cuts: fades, tapers, classic styles]</span></p>
+          <p class="price"><span class="ph">[Your price here]</span></p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17 15 5l4 4L7 21H3z"/><path d="M13 7l4 4"/></svg></div>
+          <h3>Head Shave</h3>
+          <p>A smooth, close shave. <span class="ph">[Describe your shave]</span></p>
+          <p class="price"><span class="ph">[Your price here]</span></p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8c0 7 3 12 6 12s6-5 6-12"/><path d="M6 8c2 2 4 2 6 0 2 2 4 2 6 0"/></svg></div>
+          <h3>Beard Trim</h3>
+          <p>Shaped and lined up. <span class="ph">[Describe your beard work]</span></p>
+          <p class="price"><span class="ph">[Your price here]</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="hours">
+    <div class="wrap split">
+      <div>
+        <h2>Hours</h2>
+        <p class="sub">Please confirm these. They come from an outside listing, not from the shop.</p>
+        <table>
+          <caption class="skip">Opening hours</caption>
+          <tbody>
+            <tr><th scope="row">Monday</th><td><span class="ph">[Confirm]</span></td></tr>
+            <tr><th scope="row">Tuesday to Friday</th><td><span class="ph">[8:30 AM to 5:00 PM?]</span></td></tr>
+            <tr><th scope="row">Saturday</th><td><span class="ph">[8:30 AM to 3:00 PM?]</span></td></tr>
+            <tr><th scope="row">Sunday</th><td><span class="ph">[Confirm]</span></td></tr>
+          </tbody>
+        </table>
+        <p class="note"><span class="ph">[Walk-ins or appointments? Add your policy here]</span></p>
+      </div>
+      <div class="visit" id="visit">
+        <h2>Visit the shop</h2>
+        <address>
+          Kevin Kutz &amp; Barber Shop<br>
+          207 Winklers Creek Rd, Suite 108<br>
+          Boone, NC 28607
+        </address>
+        <a class="btn btn-primary" href="tel:+18282179308">Call (828) 217-9308</a>
+        <a class="btn btn-dark" href="https://maps.google.com/?q=207+Winklers+Creek+Rd+Suite+108+Boone+NC+28607" rel="noopener">Get directions</a>
+        <div class="mapbox" role="img" aria-label="Map illustration. Use the Get directions button for a live map."><span class="pin"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <h2>About the shop</h2>
+        <p class="placeholder-box">[Your story here: who you are, how the shop started and what customers can expect]</p>
+      </div>
+      <div>
+        <h2>What customers say</h2>
+        <p class="placeholder-box">[Your reviews here]</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div>
+      <strong style="color:#fff">Kevin Kutz &amp; Barber Shop</strong><br>
+      207 Winklers Creek Rd, Suite 108, Boone, NC 28607<br>
+      <a href="tel:+18282179308">(828) 217-9308</a>
+    </div>
+    <div>Sample homepage. Not yet the official site of Kevin Kutz &amp; Barber Shop.</div>
+  </div>
+</footer>
+
+<div class="mobilebar">
+  <a class="btn btn-primary" href="tel:+18282179308">Tap to call</a>
+  <a class="btn btn-ghost" href="https://maps.google.com/?q=207+Winklers+Creek+Rd+Suite+108+Boone+NC+28607" rel="noopener">Directions</a>
+</div>
+</body>
+</html>
