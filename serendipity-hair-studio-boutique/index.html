@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Serendipity Hair Studio &amp; Boutique | Hair Salon in Boone, NC</title>
+<meta name="description" content="Serendipity Hair Studio & Boutique in Boone, NC: haircuts, color, balayage, perms, hair treatments and weaves. Call (828) 264-2212 to book.">
+<style>
+  :root{
+    --plum:#4a2545; --plum-dark:#331830; --rose:#e9c7c1; --blush:#fbf3f0;
+    --gold:#b8873b; --ink:#2a1f28; --muted:#5e5160; --white:#fff;
+    --radius:14px; --max:1100px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--blush);line-height:1.6}
+  h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.2;margin:0 0 .5em}
+  a{color:var(--plum)}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--white);padding:8px 12px;z-index:100}
+  .skip:focus{left:8px;top:8px}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .ph{background:#fff3c4;color:#5a4300;padding:0 .3em;border-radius:4px;font-size:.92em}
+
+  .sample-bar{background:var(--ink);color:#f3ecef;font-size:.88rem;text-align:center;padding:8px 16px}
+  .sample-bar a{color:#ffd9a0;font-weight:600}
+
+  header{background:var(--white);border-bottom:1px solid #eadbd7;position:sticky;top:0;z-index:10}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:var(--max);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--plum);font-family:Georgia,serif;font-weight:700;font-size:1.15rem;line-height:1.1}
+  .brand small{display:block;font-family:system-ui,sans-serif;font-weight:500;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .mark{width:38px;height:38px;flex:none}
+  .nav ul{display:none;list-style:none;margin:0;padding:0;gap:22px}
+  .nav ul a{text-decoration:none;color:var(--ink);font-weight:500}
+  .nav ul a:hover{color:var(--plum)}
+  .btn{display:inline-block;background:var(--plum);color:var(--white);text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px;border:2px solid var(--plum);transition:background .2s}
+  .btn:hover{background:var(--plum-dark)}
+  .btn-ghost{background:transparent;color:var(--white);border-color:var(--white)}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-sm{padding:8px 14px;font-size:.92rem}
+
+  .hero{background:linear-gradient(135deg,var(--plum) 0%,#6b3863 60%,#8a4f6e 100%);color:var(--white);position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(233,199,193,.35),transparent 70%)}
+  .hero .wrap{padding:72px 20px 80px;position:relative;z-index:1}
+  .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;color:var(--rose);font-weight:600;margin:0 0 12px}
+  .hero h1{font-size:clamp(2.1rem,6vw,3.6rem);max-width:15ch}
+  .hero p.lead{font-size:1.15rem;max-width:44ch;color:#f6e9ec;margin:0 0 28px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .hero .btn{background:var(--white);color:var(--plum);border-color:var(--white)}
+  .hero .btn:hover{background:var(--rose)}
+  .hero .btn-ghost{background:transparent;color:var(--white)}
+
+  section{padding:64px 0}
+  .section-head{max-width:60ch;margin-bottom:32px}
+  .section-head p{color:var(--muted);margin:0}
+  h2{font-size:clamp(1.7rem,4vw,2.3rem);color:var(--plum)}
+
+  .grid{display:grid;gap:18px;grid-template-columns:1fr}
+  .card{background:var(--white);border-radius:var(--radius);padding:24px;box-shadow:0 1px 2px rgba(74,37,69,.06),0 6px 20px rgba(74,37,69,.06)}
+  .card h3{font-size:1.2rem;color:var(--ink)}
+  .card p{margin:0;color:var(--muted)}
+  .icon{width:44px;height:44px;border-radius:12px;background:var(--blush);display:grid;place-items:center;margin-bottom:14px}
+  .icon svg{width:24px;height:24px;stroke:var(--plum);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .note{margin-top:20px;font-size:.92rem;color:var(--muted)}
+
+  .boutique{background:var(--rose)}
+  .boutique .wrap{display:grid;gap:28px;align-items:center}
+  .swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .swatches span{aspect-ratio:1;border-radius:var(--radius)}
+
+  .reviews{background:var(--white)}
+  .placeholder-box{border:2px dashed #c9b3c4;border-radius:var(--radius);padding:32px;text-align:center;color:var(--muted)}
+
+  .visit .grid{align-items:start}
+  dl.hours{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0}
+  dl.hours dt{font-weight:600}
+  dl.hours dd{margin:0}
+  address{font-style:normal}
+  .big-phone{font-size:1.6rem;font-weight:700;text-decoration:none;color:var(--plum);font-family:Georgia,serif}
+
+  footer{background:var(--plum-dark);color:#e8d9e4;padding:32px 0;font-size:.92rem}
+  footer a{color:var(--white)}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+
+  .call-fab{position:fixed;right:16px;bottom:16px;z-index:20;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+
+  @media (min-width:700px){
+    .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+    .visit .grid{grid-template-columns:repeat(2,1fr)}
+    .boutique .wrap{grid-template-columns:1.3fr 1fr}
+  }
+  @media (min-width:960px){
+    .nav ul{display:flex}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .visit .grid{grid-template-columns:repeat(3,1fr)}
+    .call-fab{display:none}
+    .hero .wrap{padding:110px 20px 120px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Serendipity Hair Studio &amp; Boutique. This is not Serendipity Hair Studio &amp; Boutique's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=serendipity-hair-studio-boutique" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample-bar" role="note">
+  This is a free sample homepage made for Serendipity Hair Studio &amp; Boutique. Highlighted items are placeholders.
+  <a href="{{GET_STARTED_URL}}">Like it? Make it your real site</a>
+</div>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#4a2545"/><path d="M12 26c4-10 12-14 16-12-6 2-10 7-11 14" stroke="#e9c7c1" stroke-width="2.2" fill="none" stroke-linecap="round"/><circle cx="27" cy="13" r="2" fill="#b8873b"/></svg>
+      <span>Serendipity<small>Hair Studio &amp; Boutique</small></span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#boutique">Boutique</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-sm" href="tel:+18282642212">Call to book</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <p class="eyebrow">Hair salon &amp; boutique in Boone, NC</p>
+      <h1 id="hero-title">Color, cuts and care, right here in Boone.</h1>
+      <p class="lead">From a fresh haircut to balayage, perms and hair treatments, Serendipity Hair Studio &amp; Boutique is your neighborhood spot on US Hwy 421 S.</p>
+      <div class="cta-row">
+        <a class="btn" href="tel:+18282642212">Call (828) 264-2212</a>
+        <a class="btn btn-ghost" href="#services">See our services</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="services-title">Salon services</h2>
+        <p>Call the studio to talk through what you're after and book a time that works for you.</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div>
+          <h3>Haircuts &amp; styling</h3>
+          <p>Cuts and styles shaped to suit you, whether you want a trim or a whole new look.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/></svg></div>
+          <h3>Hair color</h3>
+          <p>All-over color, refreshes and highlights to brighten or deepen your shade.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c4-2 6-8 8-16M10 20c3-2 5-7 6-14M16 20c2-2 3-5 4-9"/></svg></div>
+          <h3>Balayage</h3>
+          <p>Hand-painted, soft, blended color that grows out gracefully.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4c4 0 4 4 0 4s-4 4 0 4 4 4 0 4M12 4c4 0 4 4 0 4s-4 4 0 4 4 4 0 4M19 4c-4 0-4 4 0 4s4 4 0 4-4 4 0 4"/></svg></div>
+          <h3>Perms</h3>
+          <p>Lasting curl, wave and body for hair that holds its shape.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/></svg></div>
+          <h3>Hair treatments</h3>
+          <p>Care for dry, damaged or color-treated hair.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v18M12 3v18M17 3v18M4 8h16"/></svg></div>
+          <h3>Hair weaves</h3>
+          <p>Added length and volume, blended to look natural.</p>
+        </article>
+      </div>
+      <p class="note">Pricing: <span class="ph">[Add your prices or "call for pricing"]</span> &middot; Barbering and men's cuts: <span class="ph">[Confirm and describe if offered]</span></p>
+    </div>
+  </section>
+
+  <section class="boutique" id="boutique" aria-labelledby="boutique-title">
+    <div class="wrap">
+      <div>
+        <h2 id="boutique-title">The Boutique</h2>
+        <p>Stop in to browse the boutique while you're at the studio.</p>
+        <p><span class="ph">[Describe what you carry: clothing, accessories, hair-care products, gifts]</span></p>
+      </div>
+      <div class="swatches" aria-hidden="true">
+        <span style="background:#4a2545"></span><span style="background:#b8873b"></span><span style="background:#fbf3f0"></span>
+        <span style="background:#8a4f6e"></span><span style="background:#fff"></span><span style="background:#6b3863"></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="reviews-title">What clients say</h2>
+      </div>
+      <div class="placeholder-box">
+        <p><strong>[Your reviews here]</strong></p>
+        <p>Real reviews from your clients, shared with their permission, would go in this space.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="visit-title">Visit the studio</h2>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Call to book</h3>
+          <p><a class="big-phone" href="tel:+18282642212">(828) 264-2212</a></p>
+          <p>Online booking: <span class="ph">[Add your booking link]</span></p>
+        </div>
+        <div class="card">
+          <h3>Find us</h3>
+          <address>1542 US Hwy 421 S, Suite E<br>Boone, NC 28607</address>
+          <p style="margin-top:12px"><a href="https://maps.google.com/?q=1542+US+Hwy+421+S+Suite+E+Boone+NC+28607">Get directions</a></p>
+        </div>
+        <div class="card">
+          <h3>Hours</h3>
+          <dl class="hours">
+            <dt>Mon&ndash;Fri</dt><dd><span class="ph">[Hours]</span></dd>
+            <dt>Saturday</dt><dd><span class="ph">[Hours]</span></dd>
+            <dt>Sunday</dt><dd><span class="ph">[Hours]</span></dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>&copy; Serendipity Hair Studio &amp; Boutique &middot; Boone, NC</p>
+    <p><a href="tel:+18282642212">(828) 264-2212</a> &middot; Social links: <span class="ph">[Add your pages]</span></p>
+  </div>
+</footer>
+
+<a class="btn call-fab" href="tel:+18282642212" aria-label="Call Serendipity Hair Studio at (828) 264-2212">Call to book</a>
+</body>
+</html>
