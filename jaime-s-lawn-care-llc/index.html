@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jaime's Lawn Care, LLC | Lawn care in Valdosta, GA</title>
+<meta name="description" content="Mowing, edging, shrub and tree trimming, weed control, pinestraw and irrigation repairs in Valdosta, Georgia. Free estimates: (229) 269-5565.">
+<meta name="theme-color" content="#10362a">
+<style>
+:root{--pine:#10362a;--pine2:#1a4a3a;--grass:#c3e34f;--pale:#eef5ea;--ink:#14251e;--soft:#45584f;--straw:#a3480f;--line:#cfdccb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(2.5rem,6.4vw,4.4rem)}
+h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+h3{font-size:1.2rem;line-height:1.3;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--straw);outline-offset:3px}
+.dark :focus-visible{outline-color:#fff}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+.dark{background:var(--pine);color:#fff}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:12px;top:12px;background:#fff;color:var(--ink);padding:10px 16px;z-index:9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border-radius:8px;font-weight:700;text-decoration:none}
+.btn-main{background:var(--grass);color:var(--pine)}
+.btn-main:hover{background:#d5f063}
+.btn-line{border:2px solid #7fa08f;color:#fff}
+.btn-line:hover{border-color:#fff}
+.ph{display:inline-block;border:2px dashed var(--straw);background:#fff6ec;color:#7c3508;border-radius:6px;padding:2px 10px;font-size:.92rem;font-weight:600}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:20px}
+.name{font-weight:800;font-size:1.2rem;letter-spacing:-.02em;line-height:1.2;text-decoration:none}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:600;padding:8px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-block:44px 84px}
+.hero p{font-size:1.2rem;color:#d7e5dc;margin:22px 0 30px;max-width:33em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.yard svg{display:block;width:100%;height:auto;border-radius:14px}
+.yard figcaption{margin-top:12px;color:#c3d6cb;font-size:.97rem}
+.pin circle{fill:#fff;stroke:var(--pine);stroke-width:3}
+.pin text{font:800 23px system-ui,sans-serif;fill:var(--pine);text-anchor:middle}
+
+section{padding-block:84px}
+.services{background:var(--pale)}
+.services .wrap{display:grid;grid-template-columns:1fr 2fr;gap:56px}
+.services .intro p{margin-top:16px;color:var(--soft)}
+.list{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.list li{display:grid;grid-template-columns:40px 1fr;gap:16px;padding:24px 0;border-top:1px solid #b9ccb4}
+.num{width:40px;height:40px;border-radius:50%;background:var(--pine);color:#fff;font-weight:800;display:grid;place-items:center}
+.list p{color:var(--soft);margin-top:4px}
+
+.est .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.est .lead{margin-top:16px;color:var(--soft);max-width:34em}
+.steps{list-style:none}
+.steps li{padding:20px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps p{color:var(--soft)}
+
+.own{padding-top:0}
+.own h2{margin-bottom:28px}
+.slots{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.slot{border:2px dashed var(--straw);background:#fff6ec;border-radius:12px;padding:32px}
+.slot h3{color:#7c3508}
+.slot p{margin-top:8px;color:#5b4637}
+
+.contact .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:center}
+.tel{display:inline-block;font-size:clamp(2.1rem,5.4vw,3.7rem);font-weight:800;letter-spacing:-.03em;color:var(--grass);text-decoration:none;margin-top:14px;line-height:1.2;white-space:nowrap}
+.tel:hover{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:8px}
+dl{display:grid;gap:18px}
+dt{font-weight:700}
+dd{color:#d7e5dc}
+dd .ph{margin-top:6px}
+footer{border-top:1px solid #34604f;padding-block:24px;font-size:.95rem;color:#c3d6cb}
+.bar{display:none}
+
+@media(max-width:860px){
+ .hero .wrap,.services .wrap,.est .wrap,.contact .wrap{grid-template-columns:1fr;gap:36px}
+ .hero .wrap{padding-block:24px 56px}
+ section{padding-block:60px}
+ .own{padding-top:0}
+ nav a:not(.navtel){display:none}
+}
+@media(max-width:600px){
+ .list,.slots{grid-template-columns:1fr}
+ .actions .btn{flex:1 1 100%}
+ .navtel{display:none}
+ .slot{padding:24px}
+ body{padding-bottom:72px;background:var(--pine)}
+ main{background:#fff}
+ .bar{display:flex;position:fixed;inset:auto 0 0;z-index:5;padding:10px 16px;background:var(--pine);border-top:1px solid #34604f}
+ .bar .btn{flex:1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Jaime's Lawn Care, LLC. This is not Jaime's Lawn Care, LLC's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=jaime-s-lawn-care-llc" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="dark">
+  <div class="wrap">
+    <a class="name" href="#main">Jaime's Lawn Care, LLC</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#estimate">Free estimates</a>
+      <a href="#contact">Contact</a>
+      <a class="navtel" href="tel:+12292695565">(229) 269-5565</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero dark">
+    <div class="wrap">
+      <div>
+        <h1>Your whole Valdosta yard, one call.</h1>
+        <p>Mowing, trimming, weed control, pinestraw and irrigation repairs for Valdosta and the surrounding area. Estimates are free.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="tel:+12292695565">Call (229) 269-5565</a>
+          <a class="btn btn-line" href="#services">See services</a>
+        </div>
+      </div>
+
+      <figure class="yard">
+        <svg viewBox="0 0 600 500" role="img" aria-label="Illustrated yard seen from above, with six numbered spots that match the services listed below">
+          <defs>
+            <pattern id="mow" width="80" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+              <rect width="80" height="80" fill="#7fb241"/><rect width="40" height="80" fill="#92c44e"/>
+            </pattern>
+            <pattern id="straw" width="16" height="16" patternUnits="userSpaceOnUse">
+              <rect width="16" height="16" fill="#b5652b"/>
+              <path d="M1 5l8-4M6 14l9-5M2 12l4 3M11 3l4 4" stroke="#d98d4c" stroke-width="1.6"/>
+            </pattern>
+            <g id="tree"><circle r="46" fill="#1f5a3c"/><circle cx="-9" cy="-10" r="31" fill="#2d7249"/><circle cx="-15" cy="-17" r="15" fill="#3d8957"/></g>
+            <g id="shrub"><circle r="19" fill="#256442"/><circle cx="-4" cy="-5" r="11" fill="#3d8957"/></g>
+          </defs>
+          <rect width="600" height="500" fill="url(#mow)"/>
+          <!-- street, driveway and walk -->
+          <rect y="452" width="600" height="48" fill="#56635d"/>
+          <path d="M0 476h600" stroke="#dfe6e1" stroke-width="3" stroke-dasharray="26 20"/>
+          <rect x="424" y="210" width="96" height="242" fill="#d5dad4"/>
+          <path d="M424 290h96M424 370h96" stroke="#b7beb7" stroke-width="2"/>
+          <path d="M280 240v90q0 26 26 26h118" fill="none" stroke="#d5dad4" stroke-width="26"/>
+          <!-- pinestraw beds -->
+          <path d="M112 196h150v66q-70 26-150 6z" fill="url(#straw)"/>
+          <path d="M298 196h118v62q-60 20-118 4z" fill="url(#straw)"/>
+          <circle cx="104" cy="376" r="66" fill="url(#straw)"/>
+          <!-- house roof -->
+          <rect x="112" y="52" width="408" height="162" fill="#e8ebe6"/>
+          <path d="M112 52h408l-74 81H186z" fill="#f7f8f5"/>
+          <path d="M112 214h408l-74-81H186z" fill="#cdd4cd"/>
+          <path d="M112 52l74 81-74 81M520 52l-74 81 74 81M186 133h260" fill="none" stroke="#a9b3aa" stroke-width="2"/>
+          <!-- planting -->
+          <use href="#tree" x="104" y="376"/>
+          <use href="#tree" x="48" y="70"/>
+          <use href="#tree" x="562" y="150"/>
+          <use href="#shrub" x="136" y="238"/><use href="#shrub" x="182" y="242"/>
+          <use href="#shrub" x="322" y="236"/><use href="#shrub" x="390" y="234"/>
+          <!-- sprinkler -->
+          <g fill="none" stroke="#e4f6ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 11">
+            <path d="M206 408a44 44 0 0 1 88 0M188 408a62 62 0 0 1 124 0M224 408a26 26 0 0 1 52 0"/>
+          </g>
+          <circle cx="250" cy="410" r="6" fill="#10362a"/>
+          <!-- numbered spots -->
+          <g class="pin">
+            <circle cx="358" cy="410" r="21"/><text x="358" y="418">1</text>
+            <circle cx="424" cy="318" r="21"/><text x="424" y="326">2</text>
+            <circle cx="104" cy="376" r="21"/><text x="104" y="384">3</text>
+            <circle cx="562" cy="300" r="21"/><text x="562" y="308">4</text>
+            <circle cx="232" cy="238" r="21"/><text x="232" y="246">5</text>
+            <circle cx="250" cy="410" r="21"/><text x="250" y="418">6</text>
+          </g>
+        </svg>
+        <figcaption>Match the numbers to the services below.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="intro">
+        <h2>What we take care of</h2>
+        <p>Ask for one job or the whole list. Each number matches a spot in the yard drawing.</p>
+      </div>
+      <ol class="list">
+        <li><span class="num" aria-hidden="true">1</span><div><h3>Lawn mowing</h3><p>The grass cut, front yard and back.</p></div></li>
+        <li><span class="num" aria-hidden="true">2</span><div><h3>Weed-eating, edging and blowing</h3><p>Clean lines along drives and walks, with the clippings blown off.</p></div></li>
+        <li><span class="num" aria-hidden="true">3</span><div><h3>Shrub and tree trimming</h3><p>Overgrown shrubs and branches cut back into shape.</p></div></li>
+        <li><span class="num" aria-hidden="true">4</span><div><h3>Weed control</h3><p>Treatment for the weeds that crowd out your lawn.</p></div></li>
+        <li><span class="num" aria-hidden="true">5</span><div><h3>Pinestraw installation</h3><p>Fresh pinestraw spread through beds and around trees.</p></div></li>
+        <li><span class="num" aria-hidden="true">6</span><div><h3>Irrigation repairs</h3><p>Fixes for sprinkler systems that aren't watering the way they should.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="est" id="estimate">
+    <div class="wrap">
+      <div>
+        <h2>Free estimates, by phone call</h2>
+        <p class="lead">Not sure which service you need? Describe what you're seeing in the yard and go from there.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Call (229) 269-5565</h3><p>Say where the yard is and what needs doing.</p></li>
+        <li><h3>Get your free estimate</h3><p>Know the price before you decide anything.</p></li>
+        <li><h3>Pick a day</h3><p>If the estimate works for you, set up the job.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="own">
+    <div class="wrap">
+      <h2>Work and reviews</h2>
+      <div class="slots">
+        <div class="slot"><h3>[Your job photos here]</h3><p>Before-and-after shots of real yards you've worked on.</p></div>
+        <div class="slot"><h3>[Your reviews here]</h3><p>Real comments from your customers, used with their permission.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact dark" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Ready for a better-looking yard?</h2>
+        <a class="tel" href="tel:+12292695565">(229) 269-5565</a>
+      </div>
+      <dl>
+        <div><dt>Address</dt><dd>8 Sharper Cir, Valdosta, GA 31601</dd></div>
+        <div><dt>Service area</dt><dd>Valdosta and the surrounding area</dd></div>
+        <div><dt>Hours</dt><dd>Monday to Friday, 9 AM to 5 PM<br><span class="ph">[Please confirm your hours]</span></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="dark"><div class="wrap">Jaime's Lawn Care, LLC, Valdosta, Georgia</div></footer>
+
+<div class="bar dark"><a class="btn btn-main" href="tel:+12292695565">Call for a free estimate</a></div>
+</body>
+</html>
