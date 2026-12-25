@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ron's Heating &amp; Air Conditioning | Twin Falls, Idaho</title>
+<meta name="description" content="Commercial and residential heating and air conditioning, service and installation, in Twin Falls, Idaho. Call (208) 423-5701.">
+<!-- Sample page: keep out of search results. Remove this line if it becomes the real site. -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#12303d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23b93e0e' d='M0 0h16v32H0z'/%3E%3Cpath fill='%231c6480' d='M16 0h16v32H16z'/%3E%3Cpath fill='%23fff' d='M16 6 5 15h3v10h16V15h3z'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#12303d;--text:#2b444f;--heat:#b93e0e;--heat-dark:#963008;--cool:#1c6480;--sun:#f6b04a;--ice:#e3eff3;--line:#c9d8de;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:var(--white)}
+h1,h2,h3{color:var(--ink);line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.3rem,6.4vw,4.2rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em}
+h3{font-size:1.25rem}
+p{margin:0}
+a{color:var(--cool)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 3px var(--ink)}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.75rem 1rem;z-index:20}
+.skip:focus{left:0}
+.sample{background:var(--ink);color:#fff;font-size:.9rem;padding:.5rem 0;text-align:center}
+.sample a{color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:1rem 0}
+.name{font-weight:800;font-size:1.15rem;line-height:1.2;color:var(--ink);text-decoration:none}
+nav{display:flex;align-items:center;gap:1.75rem}
+nav a:not(.btn){color:var(--ink);text-decoration:none;font-weight:600;padding:.5rem 0}
+nav a:not(.btn):hover{text-decoration:underline;text-underline-offset:.3em}
+.btn{display:inline-block;background:var(--heat);color:#fff;font-weight:700;text-decoration:none;padding:.8rem 1.35rem;border-radius:6px;white-space:nowrap}
+.btn:hover{background:var(--heat-dark)}
+.btn.big{font-size:1.2rem;padding:1rem 1.6rem}
+
+.hero{padding-top:clamp(2rem,5vw,4rem);overflow:hidden}
+.hero .wrap{display:grid;gap:1.5rem 4rem;align-items:end}
+.lead{font-size:1.2rem;max-width:36ch;margin-bottom:1.5rem}
+.scene{display:block;width:100%;height:clamp(230px,34vw,430px);margin-top:clamp(1.5rem,4vw,3rem)}
+
+section{padding:clamp(3.5rem,8vw,6rem) 0}
+.season{padding:0;display:grid}
+.season>div{padding:clamp(2.75rem,6vw,4.5rem) 1.25rem;color:#fff}
+.season h2{color:#fff;margin-bottom:.9rem}
+.season p{max-width:44ch}
+.season ul{margin:1.4rem 0 0;padding:0;list-style:none;max-width:44ch}
+.season li{padding:.65rem 0;border-top:1px solid rgba(255,255,255,.4);font-weight:600}
+.hot{background:var(--heat)}
+.cold{background:var(--cool)}
+
+.also{display:grid;gap:2.5rem}
+.also dl{margin:0}
+.also dl div{padding:1.4rem 0;border-top:1px solid var(--line)}
+.also dl div:last-child{border-bottom:1px solid var(--line)}
+dt{font-weight:750;font-size:1.25rem;color:var(--ink);margin-bottom:.25rem}
+dd{margin:0}
+
+.call{background:var(--ice)}
+.call .wrap{display:grid;gap:2.5rem}
+.call ul{margin:1.25rem 0 0;padding-left:1.2rem}
+.call li{margin:.5rem 0}
+.phone{display:inline-block;font-size:clamp(2rem,6vw,3.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;color:var(--heat);margin:.75rem 0 1.5rem;white-space:nowrap}
+table{border-collapse:collapse;width:100%;max-width:26rem}
+th,td{text-align:left;padding:.6rem 0;border-top:1px solid #b4c9d1}
+th{color:var(--ink)}
+.todo{display:inline-block;border:2px dashed #7a5a12;background:#fff6df;color:#5c430b;padding:.35rem .7rem;font-size:.95rem;border-radius:4px}
+.todo.block{display:block;padding:1.5rem}
+.holders{display:grid;gap:1.25rem;margin-top:1.75rem}
+
+footer{background:var(--ink);color:#dfeaee;padding:3rem 0}
+footer .wrap{display:grid;gap:2rem}
+footer a{color:#fff}
+footer strong{color:#fff;font-size:1.15rem}
+#get-started{max-width:52ch}
+.bar{display:none}
+
+@media(min-width:800px){
+ .hero .wrap{grid-template-columns:1.6fr 1fr}
+ .season{grid-template-columns:1fr 1fr}
+ .season>div{padding-inline:max(1.25rem,calc((100vw - 1120px)/2)) 3.5rem}
+ .season>.cold{padding-inline:3.5rem max(1.25rem,calc((100vw - 1120px)/2))}
+ .also{grid-template-columns:1fr 1.5fr;gap:4rem}
+ .call .wrap{grid-template-columns:1fr 1fr;gap:4rem}
+ .holders{grid-template-columns:1.4fr 1fr}
+ footer .wrap{grid-template-columns:1fr 1.3fr}
+}
+@media(max-width:640px){
+ nav{display:none}
+ body{padding-bottom:76px}
+ .bar{display:block;position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding:.7rem 1.25rem;z-index:10}
+ .bar .btn{display:block;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Ron's Heating &amp; Air Conditioning. This is not Ron's Heating &amp; Air Conditioning's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=ron-s-heating-air-conditioning" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sample"><div class="wrap">Free design sample, not the official website. <a href="#get-started">About this sample</a></div></div>
+
+<header>
+ <div class="wrap">
+  <a class="name" href="#main">Ron's Heating<br>&amp; Air Conditioning</a>
+  <nav aria-label="Main">
+   <a href="#services">Services</a>
+   <a href="#contact">Hours &amp; contact</a>
+   <a class="btn" href="tel:+12084235701">(208) 423-5701</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+ <div class="hero">
+  <div class="wrap">
+   <h1>Warm in January. Cool in&nbsp;July.</h1>
+   <div>
+    <p class="lead">Heating and air conditioning for homes and businesses, installed and serviced in Twin Falls, Idaho.</p>
+    <a class="btn big" href="tel:+12084235701">Call (208) 423-5701</a>
+   </div>
+  </div>
+  <svg class="scene" viewBox="0 0 1440 430" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Illustration of a house on a canyon rim, half in summer sun and half in winter snow">
+   <defs>
+    <clipPath id="l"><path d="M0 0h720v430H0z"/></clipPath>
+    <clipPath id="r"><path d="M720 0h720v430H720z"/></clipPath>
+    <path id="far" d="M0 215h190l25 28h150l30-38h230l22 24h146l24-24h210l28 34h170l24-22h191v213H0z"/>
+    <path id="near" d="M0 318h330l40-16h700l42 16h328v112H0z"/>
+    <path id="house" d="M560 180h320v126H560z"/>
+    <path id="roof" d="M720 82 528 190h384z"/>
+   </defs>
+   <g clip-path="url(#l)">
+    <path fill="#fbd9a0" d="M0 0h720v430H0z"/><circle cx="500" cy="98" r="52" fill="#f08a2c"/>
+    <use href="#far" fill="#d98147"/><use href="#near" fill="#8a4a24"/>
+    <use href="#house" fill="#fff3dc"/><use href="#roof" fill="#b93e0e"/>
+    <path fill="#8cc3d6" d="M598 212h64v50h-64z"/>
+   </g>
+   <g clip-path="url(#r)">
+    <path fill="#bcd9e4" d="M720 0h720v430H720z"/>
+    <use href="#far" fill="#7fa9ba"/><use href="#near" fill="#f4f9fb"/>
+    <use href="#house" fill="#d5e4ea"/><use href="#roof" fill="#fff"/>
+    <path fill="#f6b04a" d="M778 212h64v50h-64z"/>
+    <g fill="#fff"><circle cx="780" cy="50" r="5"/><circle cx="850" cy="105" r="4"/><circle cx="930" cy="60" r="6"/><circle cx="965" cy="150" r="5"/><circle cx="1030" cy="95" r="4"/><circle cx="1100" cy="40" r="5"/><circle cx="1150" cy="135" r="6"/><circle cx="1240" cy="80" r="4"/><circle cx="1320" cy="150" r="5"/><circle cx="1390" cy="50" r="6"/></g>
+   </g>
+   <path fill="#12303d" d="M694 234h52v72h-52z"/>
+  </svg>
+ </div>
+
+ <section class="season" id="services" aria-label="Heating and cooling services">
+  <div class="hot">
+   <h2>Heating</h2>
+   <p>No heat, uneven heat, or a furnace that's due to be replaced. Call and describe what it's doing.</p>
+   <ul><li>Furnace repair and installation</li><li>Boiler service</li><li>Heat pumps</li></ul>
+  </div>
+  <div class="cold">
+   <h2>Air conditioning</h2>
+   <p>Service for the system you have, or a new one when it's time for a change.</p>
+   <ul><li>Air conditioning repair</li><li>Central air installation</li><li>Duct work</li></ul>
+  </div>
+ </section>
+
+ <section>
+  <div class="wrap also">
+   <h2>One call for the house, the shop and the fireplace</h2>
+   <dl>
+    <div><dt>Homes and businesses</dt><dd>Commercial and residential service or installation for heating and air conditioning.</dd></div>
+    <div><dt>Most any brand</dt><dd>Already have a system? Ron's can service most any brand, not only the ones it installs.</dd></div>
+    <div><dt>Fireplaces</dt><dd>Fireplace installation and service, alongside your heating and cooling.</dd></div>
+   </dl>
+  </div>
+ </section>
+
+ <section class="call" id="contact">
+  <div class="wrap">
+   <div>
+    <h2>Talk to Ron's</h2>
+    <a class="phone" href="tel:+12084235701">(208) 423-5701</a>
+    <table>
+     <caption class="skip">Business hours</caption>
+     <tr><th scope="row">Monday to Friday</th><td>8:00 am – 4:00 pm</td></tr>
+     <tr><th scope="row">Saturday and Sunday</th><td>Closed</td></tr>
+     <tr><th scope="row">Location</th><td>Twin Falls, Idaho</td></tr>
+    </table>
+    <p style="margin-top:1rem"><span class="todo">[Owner to confirm hours]</span></p>
+   </div>
+   <div>
+    <h3>Handy to have when you call</h3>
+    <ul>
+     <li>What the system is doing, and when it started</li>
+     <li>The make and model, usually on a label on the unit</li>
+     <li>Roughly how old it is, if you know</li>
+     <li>Whether it's a home or a business</li>
+    </ul>
+   </div>
+  </div>
+ </section>
+
+ <section>
+  <div class="wrap">
+   <h2>Space for your own story</h2>
+   <div class="holders">
+    <p class="todo block">[Your reviews here: real customer comments, added with their permission]</p>
+    <p class="todo block">[Your photos, licensing details and years in business here]</p>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><strong>Ron's Heating &amp; Air Conditioning</strong><br>Twin Falls, Idaho<br><a href="tel:+12084235701">(208) 423-5701</a></p>
+  <p id="get-started"><strong>About this sample</strong><br>Ashton Haynes, a web developer, made this page to show what a website for Ron's could look like. It isn't run or endorsed by the business. Details came from public listings and need the owner's OK. If you're the owner and you'd like to get started, just reply to Ashton's email.</p>
+ </div>
+</footer>
+<div class="bar"><a class="btn" href="tel:+12084235701">Call (208) 423-5701</a></div>
+</body>
+</html>
