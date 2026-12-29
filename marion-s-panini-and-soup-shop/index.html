@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marion's Panini and Soup Shop | Paninis and soups in Marion, Ohio</title>
+<meta name="description" content="Handcrafted paninis and soups at 151 S Main St, Marion, Ohio. Call (740) 943-6313.">
+<!-- Sample design: keep it out of search results until the owner approves it. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#9f2117">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%239f2117'/%3E%3Cpath d='M5 15h22a11 11 0 0 1-22 0z' fill='%23ffc247'/%3E%3C/svg%3E">
+<style>
+:root{
+  --tomato:#9f2117; --tomato-deep:#74140d; --mustard:#ffc247; --ink:#23191a;
+  --steam:#f3f5f2; --white:#fff; --basil:#22543d; --muted:#5b4f4f;
+  --display:"Avenir Next Condensed","Roboto Condensed","Arial Narrow",sans-serif-condensed,sans-serif;
+  --body:"Avenir Next",Avenir,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:1.0625rem/1.6 var(--body);color:var(--ink);background:var(--white)}
+h1,h2,h3,p,ul,dl,dd,address{margin:0;padding:0}
+ul{list-style:none}
+address{font-style:normal}
+a{color:inherit}
+svg{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--white)}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--white);padding:.75rem 1rem;z-index:20}
+.skip:focus{left:0}
+h1,h2{font-family:var(--display);font-weight:800;line-height:1;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(2.2rem,6vw,3.5rem)}
+.ph{border:2px dashed currentColor;border-radius:4px;padding:.05em .4em;font-weight:600}
+
+.sample{background:var(--ink);color:var(--white);font-size:.875rem;text-align:center;padding:.5rem 1rem}
+
+.top{background:var(--tomato);color:var(--white)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:1rem}
+.name{font-family:var(--display);font-weight:800;font-size:1.3rem;line-height:1.1;text-decoration:none}
+nav ul{display:flex;gap:1.5rem}
+nav a{display:inline-block;padding:.6rem 0;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+
+.hero{background:var(--tomato);color:var(--white);overflow:hidden}
+.hero .wrap{display:grid;gap:1.5rem;padding-block:2rem 3rem}
+h1{font-size:clamp(3.2rem,13vw,6.6rem);line-height:.92}
+.hero p{font-size:1.2rem;max-width:32ch;margin-top:1.25rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:.6rem 1.4rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--mustard)}
+.btn-main{background:var(--mustard);color:var(--ink)}
+.btn-main:hover{background:var(--white);border-color:var(--white)}
+.btn-line{border-color:var(--white)}
+.btn-line:hover{background:var(--white);color:var(--tomato)}
+.art{width:100%;max-width:540px;margin-inline:auto}
+
+/* Grill-mark divider, borrowed from the press */
+.grill{height:26px;background:repeating-linear-gradient(105deg,var(--tomato-deep) 0 14px,var(--mustard) 14px 44px)}
+
+section{padding-block:clamp(3.5rem,9vw,6rem)}
+.lead{max-width:56ch;margin-top:1rem;color:var(--muted)}
+
+.menu-grid{display:grid;gap:3rem;margin-top:2.5rem}
+.items li{padding:1.1rem 0;border-top:2px solid var(--ink)}
+.items li:last-child{border-bottom:2px solid var(--ink)}
+.items h3{font-family:var(--display);font-size:1.6rem;line-height:1.15}
+.items p{color:var(--muted)}
+.soup{background:var(--mustard);padding:2rem 1.5rem;border-radius:10px;align-self:start}
+.soup h3,.extras h3{font-family:var(--display);font-size:2rem;line-height:1.05}
+.soup ul{margin:1.25rem 0;display:grid;gap:.75rem}
+.extras{margin-top:2rem;display:grid;gap:1.5rem}
+.extras h3{font-size:1.6rem}
+.extras p{color:var(--muted)}
+
+.story{background:var(--basil);color:var(--white)}
+.story .wrap{display:grid;gap:2rem}
+.story p+p{margin-top:1rem}
+.story a{font-weight:700;text-underline-offset:.25em}
+
+.visit{background:var(--steam)}
+.visit-grid{display:grid;gap:2.5rem;margin-top:2.5rem}
+.hours div{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;border-bottom:1px solid #b9beb7}
+.hours dt{font-weight:700}
+.hours dd{text-align:right;font-variant-numeric:tabular-nums}
+.note{margin-top:1rem;font-size:.95rem;color:var(--muted)}
+.where address{font-family:var(--display);font-weight:800;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.1}
+.where p{margin-top:1rem;max-width:42ch}
+.visit .btn-line{border-color:var(--ink)}
+.visit .btn-line:hover{background:var(--ink);color:var(--white)}
+
+footer{background:var(--ink);color:var(--white);padding:2.5rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 3rem;justify-content:space-between}
+footer a{display:inline-block;padding:.4rem 0}
+
+.callbar{position:sticky;bottom:0;z-index:10;display:grid;grid-template-columns:1fr 1fr;background:var(--ink)}
+.callbar a{padding:1rem;text-align:center;font-weight:700;text-decoration:none;color:var(--white)}
+.callbar a:first-child{background:var(--mustard);color:var(--ink)}
+
+@media (max-width:599px){nav{display:none}}
+@media (min-width:800px){
+  .callbar{display:none}
+  .hero .wrap{grid-template-columns:1.05fr 1fr;align-items:center;padding-block:3rem 4.5rem}
+  .menu-grid{grid-template-columns:1.4fr 1fr;gap:4.5rem}
+  .story .wrap{grid-template-columns:1fr 1.1fr;gap:4.5rem}
+  .visit-grid{grid-template-columns:1fr 1fr;gap:4.5rem}
+  .soup{padding:2.5rem 2rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .steam path{animation:rise 4s ease-in-out infinite}
+  .steam path:nth-child(2){animation-delay:.7s}
+  .steam path:nth-child(3){animation-delay:1.4s}
+  @keyframes rise{0%,100%{opacity:.35;transform:translateY(6px)}50%{opacity:.9;transform:translateY(-6px)}}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:2147483647;background:#111;color:#fff;font:14px/1.4 system-ui,sans-serif;padding:8px 12px;text-align:center">Design sample prepared by Ashton Haynes Web Design for Marion's Panini and Soup Shop. This is not Marion's Panini and Soup Shop's official website. <a href="https://buy.stripe.com/8x27sDeIh3Aw4UxgQb8bS00?client_reference_id=marion-s-panini-and-soup-shop" style="display:inline-block;margin:6px 0 0 8px;padding:6px 14px;border-radius:999px;background:#22c55e;color:#04210f;font-weight:700;text-decoration:none">Love it? Get this website, $750 &rarr;</a></div>
+<a class="skip" href="#main">Skip to content</a>
+<p class="sample">Sample design for review. This is not the shop's official website.</p>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#main">Marion's Panini<br>and Soup Shop</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#visit">Hours and location</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Hot paninis. Warm soup.</h1>
+        <p>Handcrafted paninis and soups at 151 S Main St in Marion, Ohio.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="tel:+17409436313">Call (740) 943-6313</a>
+          <a class="btn btn-line" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <svg class="art" viewBox="0 0 520 420" role="img" aria-label="Illustration of a grilled panini beside a steaming bowl of soup">
+        <defs><clipPath id="crust"><path d="M70 172q0-62 62-62h176q62 0 62 62v12H70z"/></clipPath></defs>
+        <ellipse cx="260" cy="382" rx="236" ry="20" fill="#74140d"/>
+        <g transform="rotate(-7 220 200)">
+          <path d="M74 228h292v20q0 30-30 30H104q-30 0-30-30z" fill="#d9903a"/>
+          <path d="M62 210q18-14 36 0t36 0 36 0 36 0 36 0 36 0 36 0 36 0 26 0v22H62z" fill="#4d9a57"/>
+          <rect x="66" y="198" width="308" height="18" rx="9" fill="#f08a7c"/>
+          <path d="M66 182h308v14h-44l-18 26-18-26H166l-16 20-16-20H66z" fill="#ffc247"/>
+          <path d="M70 172q0-62 62-62h176q62 0 62 62v12H70z" fill="#eda94f"/>
+          <g clip-path="url(#crust)" stroke="#8a4a18" stroke-width="11" stroke-linecap="round">
+            <path d="M112 196l34-96M164 196l34-96M216 196l34-96M268 196l34-96M320 196l34-96"/>
+          </g>
+        </g>
+        <g class="steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".85">
+          <path d="M310 206q-14-18 0-36t0-36"/>
+          <path d="M366 196q-14-18 0-36t0-36"/>
+          <path d="M422 206q-14-18 0-36t0-36"/>
+        </g>
+        <path d="M236 256h260q0 78-62 114a24 24 0 0 1-12 4H310a24 24 0 0 1-12-4q-62-36-62-114z" fill="#f3f5f2"/>
+        <path d="M252 300q114 30 228 0" fill="none" stroke="#22543d" stroke-width="8"/>
+        <ellipse cx="366" cy="256" rx="130" ry="30" fill="#fff"/>
+        <ellipse cx="366" cy="258" rx="112" ry="21" fill="#e4572e"/>
+        <path d="M312 258q26-14 52 0t52 0" fill="none" stroke="#ffd9a0" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="336" cy="268" r="5" fill="#4d9a57"/><circle cx="398" cy="248" r="5" fill="#4d9a57"/><circle cx="430" cy="264" r="4" fill="#4d9a57"/>
+      </svg>
+    </div>
+  </div>
+  <div class="grill" aria-hidden="true"></div>
+
+  <section id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <h2 id="menu-h">On the press</h2>
+      <p class="lead">These paninis come from an online ordering listing. <span class="ph">[Owner to confirm current menu and prices]</span></p>
+      <div class="menu-grid">
+        <ul class="items">
+          <li><h3>Ham and Cheese</h3><p>Ham and Swiss, served hot.</p></li>
+          <li><h3>Italian</h3><p>Pressed on ciabatta.</p></li>
+          <li><h3>Pepperoni</h3><p>Pepperoni, provolone and pizza sauce on ciabatta.</p></li>
+          <li><h3>Chicken Bacon Ranch</h3><p><span class="ph">[Add description]</span></p></li>
+          <li><h3>Grilled Cheese</h3><p><span class="ph">[Add description]</span></p></li>
+        </ul>
+        <div>
+          <div class="soup">
+            <h3>Today's soups</h3>
+            <ul>
+              <li><span class="ph">[Soup of the day]</span></li>
+              <li><span class="ph">[Second soup]</span></li>
+            </ul>
+            <p>Call <a href="tel:+17409436313">(740) 943-6313</a> to ask what's in the pot.</p>
+          </div>
+          <div class="extras">
+            <div><h3>Dirty sodas</h3><p>Your choice of soft drink mixed with flavored syrups and creams.</p></div>
+            <div><h3>Popcorn</h3><p>The shop grew out of a popcorn truck, and popcorn is still on offer. <span class="ph">[Add flavors]</span></p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="catering" aria-labelledby="cat-h">
+    <div class="wrap">
+      <h2 id="cat-h">It started with a popcorn truck. The truck still travels.</h2>
+      <div>
+        <p>Paninis and soups are also available from the food truck, for catered events or a quick meal.</p>
+        <p>Planning something in Marion? Call <a href="tel:+17409436313">(740) 943-6313</a> with your date and headcount.</p>
+        <p><span class="ph">[Owner to confirm catering details]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Come in and warm up</h2>
+      <div class="visit-grid">
+        <div>
+          <dl class="hours">
+            <div><dt>Monday</dt><dd>Closed</dd></div>
+            <div><dt>Tuesday</dt><dd>Closed</dd></div>
+            <div><dt>Wednesday</dt><dd>4 to 8 pm</dd></div>
+            <div><dt>Thursday</dt><dd>4 to 8 pm</dd></div>
+            <div><dt>Friday</dt><dd>4 to 9 pm</dd></div>
+            <div><dt>Saturday</dt><dd><span class="ph">[Opening time]</span> to 9 pm</dd></div>
+            <div><dt>Sunday</dt><dd>12:30 to 4 pm</dd></div>
+          </dl>
+          <p class="note"><span class="ph">[Owner to confirm hours]</span> Online listings disagree, so please call before you visit.</p>
+        </div>
+        <div class="where">
+          <address>151 S Main St<br>Marion, OH 43302</address>
+          <p>You'll find the shop inside the brewery at this address.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="https://www.google.com/maps/dir/?api=1&amp;destination=151+S+Main+St+Marion+OH+43302">Get directions</a>
+            <a class="btn btn-line" href="tel:+17409436313">Call the shop</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Marion's Panini and Soup Shop</strong><br>151 S Main St, Marion, OH 43302</p>
+    <p><a href="tel:+17409436313">(740) 943-6313</a><br><a href="https://www.facebook.com/MarionPaniniSoup/">Follow the shop on Facebook</a></p>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a href="tel:+17409436313">Call</a>
+  <a href="#visit">Hours and location</a>
+</div>
+</body>
+</html>
